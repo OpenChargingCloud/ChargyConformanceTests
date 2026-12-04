@@ -154,11 +154,18 @@ const context = await browser.newContext({ locale: "en-US", timezoneId: "UTC" })
 
 // Nothing leaves this machine: a verifier that phones home would make the
 // result depend on the network, and the corpus contains live links.
-await context.route("**/*", route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
+// blob: and data: URLs never leave the page (WebKit routes them too: the core
+// rasterises SVG QR codes through a blob: URL).
+await context.route("**/*", route => {
+    const url = route.request().url();
+    return url.startsWith(origin) || url.startsWith("blob:") || url.startsWith("data:") ? route.continue() : route.abort();
+});
 
 const page = await context.newPage();
 const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(String(error)));
+if (process.env.CHARGY_RUNNER_CONSOLE)
+    page.on("console", message => console.error(`[${values.browser}] ${message.type()}: ${message.text()}`));
 
 await page.goto(origin + "/");
 await page.waitForFunction(() => window.__chargyReady === true, null, { timeout: 60_000 });
