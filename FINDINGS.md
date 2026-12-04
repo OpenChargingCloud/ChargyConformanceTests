@@ -9,7 +9,7 @@ commits as recorded in this repository.
 | Platform | = reference | known | **differs** | n/a | golden |
 |---|---:|---:|---:|---:|---|
 | ts-core (reference) | — | — | — | 0 | 38/38 |
-| **dotnet** (ChargyCore.NET `07f294c`) | 238 | 45 | **0** | 0 | 38/38 |
+| **dotnet** (ChargyCore.NET `b872560`) | 238 | 45 | **0** | 0 | 38/38 |
 | ts-core-chromium | 280 | 3 | 0 | 0 | 38/38 |
 | ts-core-firefox | 280 | 3 | 0 | 0 | 38/38 |
 | ts-core-webkit | 280 | 3 | 0 | 0 | 38/38 |
@@ -30,10 +30,10 @@ anything else (a public key file, a URL, an error) with HTTP 400.
 
 ## ChargyCore.NET
 
-Ported from ChargyCore.TS `c87d282` to `238934d` (branches `port/hardening`
-and `port/ctr-ev` in the submodule, merged and fast-forwarded into its local
-`master`, not pushed). .NET now gives the same result as ChargyCore.TS on
-every vector. The 45 "known" entries are two documented differences:
+Ported from ChargyCore.TS `c87d282` to `238934d` (`07f294c`), then followed to
+`813079b`, v0.21.0 (`b872560`). Its three fixes were already how .NET behaves, so
+that step adds a test and the upstream documentation only. .NET gives the same
+result as ChargyCore.TS on every vector. The 45 "known" entries are two documented differences:
 
 * 3 × EDL40 raw XML: only the error message differs, and that comes from the
   Node reference's DOM parser, not from .NET (every browser says the same as
