@@ -2,9 +2,9 @@ name: Conformance
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   pull_request:
-    branches: [ main ]
+    branches: [ master ]
   # Nightly: the submodules move independently, and a platform drifting away
   # from the others should be noticed without anybody pushing here.
   schedule:
