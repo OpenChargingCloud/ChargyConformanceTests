@@ -1,0 +1,6 @@
+_wt/
+node_modules/
+results/
+npmci-*.log
+runners/dotnet/**/bin/
+runners/dotnet/**/obj/

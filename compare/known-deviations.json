@@ -1,0 +1,27 @@
+{
+  "$comment": [
+    "Differences that are understood and accepted. Each entry matches a platform, a vector id and a JSON path",
+    "of the canonical result (all regular expressions); 'golden' as path matches the golden report check.",
+    "A matched difference is listed in the report but does not fail the run. Keep this list short: every entry",
+    "is a place where two Chargy installations tell a user two different things."
+  ],
+  "deviations": [
+    {
+      "platform": "chromium|webkit|firefox|dotnet",
+      "vector": "^fixture:EDL40/edl-40-0[123]\\.xml$",
+      "path": "^/message$",
+      "reason": "Reference artefact, not a platform difference: in Node, ChargyCore.TS parses XML with @oozcitak/dom (as its own test suite does), which throws 'The operation is not supported' on these files. Every real platform reports the generic 'Unknown or invalid charging session format!'. The status (InvalidSessionFormat) is the same everywhere."
+    },
+    {
+      "platform": "dotnet",
+      "referenceResult": "^{\"kind\":\"error\",\"error\":\"no result\"}$",
+      "path": "^/(kind|error|status|message)$",
+      "reason": "API difference, user-visible effect equal: for a file that is no charge transparency data at all (scripts, private keys, raw signatures), ChargyCore.TS DetectAndConvertContentFormat() resolves to undefined - the InvalidSessionFormat fallback in chargy.ts is commented out - while ChargyCore.NET returns SessionCryptoResult(InvalidSessionFormat, 'Unknown or invalid charge transparency record!'). Fix belongs in ChargyCore.TS (return the documented ISessionCryptoResult)."
+    },
+    {
+      "platform": "^desktop-electron-http$",
+      "referenceResult": "^{\"kind\":\"(?!ctr\"|live-link\")",
+      "reason": "By design of the DesktopApp HTTP API: QUERY /convert only answers charge transparency records and live links. Anything else (a public key file, a URL, an error) is answered with HTTP 400 and a message, so there is no status to compare."
+    }
+  ]
+}

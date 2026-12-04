@@ -1,0 +1,24 @@
+[submodule "ChargyCore.TS"]
+	path = ChargyCore.TS
+	url = https://github.com/OpenChargingCloud/ChargyCore.TS.git
+[submodule "ChargyGUI.TS"]
+	path = ChargyGUI.TS
+	url = https://github.com/OpenChargingCloud/ChargyGUI.TS.git
+[submodule "ChargyWebApp"]
+	path = ChargyWebApp
+	url = https://github.com/OpenChargingCloud/ChargyWebApp.git
+[submodule "ChargyDesktopApp"]
+	path = ChargyDesktopApp
+	url = https://github.com/OpenChargingCloud/ChargyDesktopApp.git
+[submodule "ChargyMobileApp"]
+	path = ChargyMobileApp
+	url = https://github.com/OpenChargingCloud/ChargyMobileApp.git
+[submodule "ChargyCore.NET"]
+	path = ChargyCore.NET
+	url = https://github.com/OpenChargingCloud/ChargyCore.NET.git
+[submodule "Styx"]
+	path = Styx
+	url = https://github.com/Vanaheimr/Styx.git
+[submodule "Hermod"]
+	path = Hermod
+	url = https://github.com/Vanaheimr/Hermod.git

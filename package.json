@@ -1,0 +1,26 @@
+{
+  "name": "chargy-conformance-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-platform conformance tests: Chargy Web, Desktop, Mobile and ChargyCore.NET must reach the same verification results.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "corpus": "node corpus/build-manifest.mjs",
+    "run:ts-core": "node runners/node/run-core.mjs --platform ts-core --core ChargyCore.TS",
+    "run:browser": "node runners/browser/run-browser.mjs",
+    "run:dotnet": "node runners/dotnet/run-dotnet.mjs",
+    "run:desktop-cli": "node runners/desktop/run-desktop-cli.mjs",
+    "compare": "node compare/compare.mjs",
+    "test": "node scripts/run-all.mjs",
+    "test:quick": "node scripts/run-all.mjs --quick"
+  },
+  "devDependencies": {
+    "@oozcitak/dom": "3.0.0",
+    "esbuild": "^0.28.2",
+    "playwright": "1.65.1"
+  }
+}

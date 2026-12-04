@@ -1,0 +1,59 @@
+name: Conformance
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  # Nightly: the submodules move independently, and a platform drifting away
+  # from the others should be noticed without anybody pushing here.
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      update-submodules:
+        description: 'Test the master/main branch of every submodule instead of the pinned commits'
+        type: boolean
+        default: false
+
+jobs:
+  conformance:
+    # Windows: the platform whose default checkout rewrites line endings, and
+    # the corpus consists of signed records whose bytes are the thing under test.
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+
+      - name: Move submodules to their default branches
+        if: ${{ github.event_name == 'schedule' || inputs.update-submodules }}
+        shell: bash
+        run: git submodule update --remote --recursive
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Setup
+        run: node scripts/run-all.mjs --setup --only ts-core
+
+      - name: Conformance
+        run: node scripts/run-all.mjs
+
+      - name: Report
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: cat results/conformance-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: conformance-results
+          path: results/
