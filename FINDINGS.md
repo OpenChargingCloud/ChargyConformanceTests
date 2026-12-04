@@ -1,10 +1,12 @@
 # Findings — first full conformance run (2026-12-04)
 
 Reference: ChargyCore.TS master in Node.js. Rows marked † were re-run with
-ChargyCore.TS `8f732fc` (v0.20.0 + both browser fixes below) on 283 vectors,
-38 with a golden report; the others are from the first run with `238934d` on
-282 vectors, 37 golden (WebKit rows re-run with `c2d78b6`). Submodule commits
-as recorded in this repository.
+ChargyCore.TS v0.20.0 plus the three fixes below (SVG QR codes, empty XML
+namespace, links in the result) on 283 vectors, 38 with a golden report. The
+DesktopApp row (‡) is the app with its own fix (item 3), measured with the released
+chargy-core 0.19.2. The others are from the first run with `238934d` on 282
+vectors, 37 golden (WebKit rows re-run with `c2d78b6`). Submodule commits as
+recorded in this repository.
 
 | Platform | = reference | known | **differs** | n/a | golden |
 |---|---:|---:|---:|---:|---|
@@ -17,7 +19,7 @@ as recorded in this repository.
 | web-firefox | 268 | 3 | 4 | 7 | 35/37 |
 | web-webkit | 270 | 3 | 2 | 7 | 36/37 |
 | desktop-chromium | 270 | 3 | 2 | 7 | 36/37 |
-| desktop-electron-http (real app) | 178 | 88 | 4 | 7 | 30/32 |
+| desktop-electron-http (real app) ‡ | 181 | 88 | 2 | 7 | 32/33 |
 | mobile-android-chromium | 270 | 3 | 2 | 7 | 36/37 |
 | mobile-ios-webkit | 270 | 3 | 2 | 7 | 36/37 |
 
@@ -61,10 +63,20 @@ every vector. The 45 "known" entries are two documented differences:
    `case ""` that also handed valid SAFE results to the XML container parser.
    **Fixed in ChargyCore.TS `8f732fc`** (`ts-core-firefox` above). The WebApp
    still ships npm 0.19.2 without the fix.
-3. **DesktopApp hangs on `KEBA/KEBA_container.xml`** via its HTTP API: no answer,
-   connection dropped after 30 s — reproducible. The same chargy-core verifies
-   the file in milliseconds in Node and Chromium, so the cause is in the
-   application, not in the core.
+3. **DesktopApp timed out on `KEBA/KEBA_container.xml`** via its HTTP API: no
+   answer, connection dropped after the app's 30 s request timeout (on the
+   GitHub runner it answered just in time, after 21 s). Verification itself
+   takes milliseconds; the time went into serialising the result for HTTP.
+   chargy-core linked each reading to its verifier (`method`), the verifier to
+   the `Chargy` instance, and that to the current record. The DesktopApp's
+   cycle-tolerant `safe-stable-stringify` therefore wrote the whole record
+   again for each of the 285 readings: 238 MB. **Fixed twice:**
+   * ChargyCore.TS `3e2ad80` no longer enumerates these links (`setInternalReference`):
+     771 KB, and plain `JSON.stringify` now works on every result of the corpus.
+   * ChargyDesktopApp `7b1f020` serialises HTTP results as data only (`src/ts/httpResult.ts`),
+     so it is fast with released chargy-core versions as well (measured with
+     0.19.2: 0.3 s). Since `3e93ec1` the app uses chargy-core 0.20.0 from npm,
+     which has none of the three fixes yet.
 4. **Self-asserted per-reading results are shown** (ChargyCore.TS, now also
    ChargyCore.NET to stay conformant): station readings in a CTR JSON whose
    session names no signature format are not verified, but the
