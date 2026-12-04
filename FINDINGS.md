@@ -1,30 +1,32 @@
-# Findings — first full conformance run (2026-12-04)
+# Findings — full conformance run (2026-12-04)
 
-Reference: ChargyCore.TS master in Node.js. Rows marked † were re-run with
-ChargyCore.TS v0.20.0 plus the three fixes below (SVG QR codes, empty XML
-namespace, links in the result) on 283 vectors, 38 with a golden report. The
-DesktopApp row (‡) is the app with its own fix (item 3), measured with the released
-chargy-core 0.19.2. The others are from the first run with `238934d` on 282
-vectors, 37 golden (WebKit rows re-run with `c2d78b6`). Submodule commits as
-recorded in this repository.
+Reference: ChargyCore.TS `813079b` (v0.21.0) in Node.js. Every platform was run
+with the released packages the applications now ship: chargy-core 0.21.0 and
+chargy-gui 0.4.1 from npm (ChargyWebApp `1e9aa53`, ChargyMobileApp `1d8ad83`,
+ChargyDesktopApp `c80182d`). 283 vectors, 38 with a golden report. Submodule
+commits as recorded in this repository.
 
 | Platform | = reference | known | **differs** | n/a | golden |
 |---|---:|---:|---:|---:|---|
-| ts-core (reference) † | — | — | — | 0 | 38/38 |
-| **dotnet** (ChargyCore.NET `07f294c`) † | 238 | 45 | **0** | 0 | 38/38 |
-| ts-core-chromium † | 280 | 3 | 0 | 0 | 38/38 |
-| ts-core-firefox † | 280 | 3 | 0 | 0 | 38/38 |
-| ts-core-webkit † | 280 | 3 | 0 | 0 | 38/38 |
-| web-chromium | 270 | 3 | 2 | 7 | 36/37 |
-| web-firefox | 268 | 3 | 4 | 7 | 35/37 |
-| web-webkit | 270 | 3 | 2 | 7 | 36/37 |
-| desktop-chromium | 270 | 3 | 2 | 7 | 36/37 |
-| desktop-electron-http (real app) ‡ | 181 | 88 | 2 | 7 | 32/33 |
-| mobile-android-chromium | 270 | 3 | 2 | 7 | 36/37 |
-| mobile-ios-webkit | 270 | 3 | 2 | 7 | 36/37 |
+| ts-core (reference) | — | — | — | 0 | 38/38 |
+| **dotnet** (ChargyCore.NET `07f294c`) | 238 | 45 | **0** | 0 | 38/38 |
+| ts-core-chromium | 280 | 3 | 0 | 0 | 38/38 |
+| ts-core-firefox | 280 | 3 | 0 | 0 | 38/38 |
+| ts-core-webkit | 280 | 3 | 0 | 0 | 38/38 |
+| web-chromium | 280 | 3 | 0 | 0 | 38/38 |
+| web-firefox | 280 | 3 | 0 | 0 | 38/38 |
+| web-webkit | 280 | 3 | 0 | 0 | 38/38 |
+| desktop-chromium | 280 | 3 | 0 | 0 | 38/38 |
+| desktop-electron-http (real app) | 189 | 89 | 0 | 0 | 33/33 |
+| mobile-android-chromium | 280 | 3 | 0 | 0 | 38/38 |
+| mobile-ios-webkit | 280 | 3 | 0 | 0 | 38/38 |
 
-*n/a* = the 7 CTR-EV vectors: Web, Desktop and Mobile ship the released
-chargy-core 0.19.2 from npm, which has no CTR-EV support yet.
+No platform differs from the reference. The first run (ChargyCore.TS `238934d`,
+apps on chargy-core 0.19.2) had 2–4 differences on every app platform and could
+not run the 7 CTR-EV vectors there; items 1–3 below were the cause. The real
+DesktopApp has more "known" entries and fewer golden comparisons by design of
+its HTTP API: it answers only charge transparency records and live links, and
+anything else (a public key file, a URL, an error) with HTTP 400.
 
 ## ChargyCore.NET
 
@@ -51,8 +53,7 @@ every vector. The 45 "known" entries are two documented differences:
    `src/qrcode/browser.ts` drew them at the browser's default size, which jsQR
    cannot read. **Fixed in ChargyCore.TS `c2d78b6`** (browser adapter rasterises
    SVGs like the Node adapter; Chromium, Firefox and WebKit all give the
-   reference result on the 5 SVG vectors). The apps still ship npm 0.19.2 without the fix, hence their 2
-   remaining differences.
+   reference result on the 5 SVG vectors). Released in chargy-core 0.21.0.
    *Correction:* a first run reported every SVG QR code failing in WebKit. That
    was the browser runner's network block aborting the `blob:` URL the core
    loads the image from; the runner now lets `blob:`/`data:` URLs through.
@@ -61,8 +62,7 @@ every vector. The 45 "known" entries are two documented differences:
    `<values xmlns="">` Firefox's `lookupNamespaceURI(null)` returns `""`, the DOM
    specification (and Chromium, WebKit, Node) `null`; `chargy.ts` had a separate
    `case ""` that also handed valid SAFE results to the XML container parser.
-   **Fixed in ChargyCore.TS `8f732fc`** (`ts-core-firefox` above). The WebApp
-   still ships npm 0.19.2 without the fix.
+   **Fixed in ChargyCore.TS `8f732fc`**, released in chargy-core 0.21.0.
 3. **DesktopApp timed out on `KEBA/KEBA_container.xml`** via its HTTP API: no
    answer, connection dropped after the app's 30 s request timeout (on the
    GitHub runner it answered just in time, after 21 s). Verification itself
@@ -75,8 +75,11 @@ every vector. The 45 "known" entries are two documented differences:
      771 KB, and plain `JSON.stringify` now works on every result of the corpus.
    * ChargyDesktopApp `7b1f020` serialises HTTP results as data only (`src/ts/httpResult.ts`),
      so it is fast with released chargy-core versions as well (measured with
-     0.19.2: 0.3 s). Since `3e93ec1` the app uses chargy-core 0.20.0 from npm,
-     which has none of the three fixes yet.
+     0.19.2: 0.3 s).
+
+   The core change is released in chargy-core 0.21.0 and listed there as
+   breaking: an object spread of a verified record no longer copies these
+   links.
 4. **Self-asserted per-reading results are shown** (ChargyCore.TS, now also
    ChargyCore.NET to stay conformant): station readings in a CTR JSON whose
    session names no signature format are not verified, but the
@@ -87,12 +90,12 @@ every vector. The 45 "known" entries are two documented differences:
 
 ## Build state of the application repositories
 
-* **ChargyGUI.TS** master does not build from a clean clone: it uses CTR-EV types
-  (`IEVConfirmation`, `EVVerificationStatus`, …) that the chargy-core its
-  lockfile pins (0.19.2 from npm) does not export.
-* **ChargyWebApp** master does not build for the same reason
-  (`src/ts/evSessionPanel.ts`).
-* ChargyDesktopApp and ChargyMobileApp build.
+The first run found ChargyGUI.TS and ChargyWebApp master unbuildable: both used
+CTR-EV types that the chargy-core in their lockfile (0.19.2) did not export.
+With chargy-core 0.21.0 and chargy-gui 0.4.1 all three apps pass typecheck,
+lint, tests and bundle (Web 636, Mobile 600, Desktop 796 tests).
 
-A chargy-core release with CTR-EV, followed by chargy-gui and the apps, resolves
-both and lets the 7 CTR-EV vectors run on every platform.
+chargy-gui 0.4.0 went to npm with a stale `dist/core/package.json` (it reported
+chargy-core 0.20.0 while depending on 0.21.0), so the apps would have shown the
+wrong core version. 0.4.1 corrects it, and its build now stops when the
+installed chargy-core is not the one in the lockfile (ChargyGUI.TS `41fa623`).
