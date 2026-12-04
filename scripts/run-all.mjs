@@ -73,8 +73,10 @@ if (values.setup) {
 const platforms = [
     // reference: ChargyCore.TS master, Node.js
     { name: "ts-core",                  quick: true,  cmd: [ "runners/node/run-core.mjs",       "--platform", "ts-core",                 "--core", "ChargyCore.TS" ] },
-    // ChargyCore.TS master, browser build
+    // ChargyCore.TS master, browser build, in all three engines
     { name: "ts-core-chromium",         quick: true,  cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-chromium",        "--core", "ChargyCore.TS",            "--browser", "chromium" ] },
+    { name: "ts-core-firefox",          quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-firefox",         "--core", "ChargyCore.TS",            "--browser", "firefox"  ] },
+    { name: "ts-core-webkit",           quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-webkit",          "--core", "ChargyCore.TS",            "--browser", "webkit"   ] },
     // what the applications ship, in the engines they run in
     { name: "web-chromium",             quick: true,  cmd: [ "runners/browser/run-browser.mjs", "--platform", "web-chromium",            "--core", core("ChargyWebApp"),       "--browser", "chromium" ] },
     { name: "web-firefox",              quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "web-firefox",             "--core", core("ChargyWebApp"),       "--browser", "firefox"  ] },

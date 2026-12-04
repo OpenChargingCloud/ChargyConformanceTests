@@ -46,7 +46,7 @@ copied, so no checkout can touch the signed bytes):
 | Platform | What runs | Why |
 |---|---|---|
 | `ts-core` (**reference**) | ChargyCore.TS submodule (master), Node build | the reference implementation |
-| `ts-core-chromium` | ChargyCore.TS master, browser build, Chromium | Node vs. browser build of the same commit |
+| `ts-core-chromium`, `ts-core-firefox`, `ts-core-webkit` | ChargyCore.TS master, browser build, in three browser engines | Node vs. browser build of the same commit; engine differences show up before a release |
 | `web-chromium`, `web-firefox`, `web-webkit` | the chargy-core **ChargyWebApp ships** (its `node_modules`), bundled like its webpack config, in three browser engines | WebApp users bring their own browser |
 | `desktop-chromium` | the chargy-core ChargyDesktopApp ships, Chromium (= Electron renderer) | |
 | `desktop-electron-http` | **the real DesktopApp**: Electron started with `--nogui --http`, every vector sent to `QUERY /convert` | black-box test of the application |

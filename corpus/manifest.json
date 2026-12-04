@@ -342,6 +342,22 @@
       ]
     },
     {
+      "id": "golden:SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml#2",
+      "source": "ChargyCore.TS/tests/SAFE.tests.ts",
+      "kind": "golden",
+      "mode": "text",
+      "files": [
+        {
+          "name": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+          "path": "ChargyCore.TS/tests/fixtures/SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml"
+        }
+      ],
+      "expected": "ChargyCore.TS/tests/fixtures/SAFE/SAFE-Testdata-02.expected.txt",
+      "tags": [
+        "SAFE"
+      ]
+    },
+    {
       "id": "golden:SAFE/SAFE-Testdata-02_withoutXMLNamespace.xml",
       "source": "ChargyCore.TS/tests/SAFE.tests.ts",
       "kind": "golden",

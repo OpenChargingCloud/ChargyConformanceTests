@@ -1,14 +1,18 @@
 # Findings — first full conformance run (2026-12-04)
 
-Reference: ChargyCore.TS `238934d` (master) in Node.js; `ts-core-chromium` and the
-WebKit rows re-run with ChargyCore.TS `c2d78b6`. 282 vectors, 37 with a
-golden report. Submodule commits as recorded in this repository.
+Reference: ChargyCore.TS master in Node.js. Rows marked † were re-run with
+ChargyCore.TS `8f732fc` (v0.20.0 + both browser fixes below) on 283 vectors,
+38 with a golden report; the others are from the first run with `238934d` on
+282 vectors, 37 golden (WebKit rows re-run with `c2d78b6`). Submodule commits
+as recorded in this repository.
 
 | Platform | = reference | known | **differs** | n/a | golden |
 |---|---:|---:|---:|---:|---|
-| ts-core (reference) | — | — | — | 0 | 37/37 |
-| **dotnet** (ChargyCore.NET `07f294c`) | 237 | 45 | **0** | 0 | 37/37 |
-| ts-core-chromium | 279 | 3 | 0 | 0 | 37/37 |
+| ts-core (reference) † | — | — | — | 0 | 38/38 |
+| **dotnet** (ChargyCore.NET `07f294c`) † | 238 | 45 | **0** | 0 | 38/38 |
+| ts-core-chromium † | 280 | 3 | 0 | 0 | 38/38 |
+| ts-core-firefox † | 280 | 3 | 0 | 0 | 38/38 |
+| ts-core-webkit † | 280 | 3 | 0 | 0 | 38/38 |
 | web-chromium | 270 | 3 | 2 | 7 | 36/37 |
 | web-firefox | 268 | 3 | 4 | 7 | 35/37 |
 | web-webkit | 270 | 3 | 2 | 7 | 36/37 |
@@ -44,16 +48,19 @@ every vector. The 45 "known" entries are two documented differences:
    (101×101). `src/qrcode/node.ts` rasterises SVGs at ≥ 1024 px,
    `src/qrcode/browser.ts` drew them at the browser's default size, which jsQR
    cannot read. **Fixed in ChargyCore.TS `c2d78b6`** (browser adapter rasterises
-   SVGs like the Node adapter; `ts-core-chromium` above is that commit, and
-   Chromium, Firefox and WebKit all give the reference result on the 5 SVG
-   vectors). The apps still ship npm 0.19.2 without the fix, hence their 2
+   SVGs like the Node adapter; Chromium, Firefox and WebKit all give the
+   reference result on the 5 SVG vectors). The apps still ship npm 0.19.2 without the fix, hence their 2
    remaining differences.
    *Correction:* a first run reported every SVG QR code failing in WebKit. That
    was the browser runner's network block aborting the `blob:` URL the core
    loads the image from; the runner now lets `blob:`/`data:` URLs through.
-2. **Firefox rejects `SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml`**
-   (InvalidSessionFormat; every other platform: ValidSignature). Firefox's
-   DOMParser treats the empty default namespace differently.
+2. **Firefox rejected `SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml`**
+   (InvalidSessionFormat; every other platform: ValidSignature). For
+   `<values xmlns="">` Firefox's `lookupNamespaceURI(null)` returns `""`, the DOM
+   specification (and Chromium, WebKit, Node) `null`; `chargy.ts` had a separate
+   `case ""` that also handed valid SAFE results to the XML container parser.
+   **Fixed in ChargyCore.TS `8f732fc`** (`ts-core-firefox` above). The WebApp
+   still ships npm 0.19.2 without the fix.
 3. **DesktopApp hangs on `KEBA/KEBA_container.xml`** via its HTTP API: no answer,
    connection dropped after 30 s — reproducible. The same chargy-core verifies
    the file in milliseconds in Node and Chromium, so the cause is in the
