@@ -1,15 +1,15 @@
-# Findings — full conformance run (2026-12-04)
+# Findings — full conformance run (2026-12-05)
 
-Reference: ChargyCore.TS `813079b` (v0.21.0) in Node.js. Every platform was run
-with the released packages the applications now ship: chargy-core 0.21.0 and
-chargy-gui 0.4.1 from npm (ChargyWebApp `1e9aa53`, ChargyMobileApp `1d8ad83`,
-ChargyDesktopApp `c80182d`). 283 vectors, 38 with a golden report. Submodule
+Reference: ChargyCore.TS `9613049` (v0.21.1) in Node.js. Every platform was run
+with the released packages the applications now ship: chargy-core 0.21.1 and
+chargy-gui 0.4.2 from npm (ChargyWebApp `07dfcbc`, ChargyMobileApp `5f49add`,
+ChargyDesktopApp `7bbcef7`). 283 vectors, 38 with a golden report. Submodule
 commits as recorded in this repository.
 
 | Platform | = reference | known | **differs** | n/a | golden |
 |---|---:|---:|---:|---:|---|
 | ts-core (reference) | — | — | — | 0 | 38/38 |
-| **dotnet** (ChargyCore.NET `b872560`) | 238 | 45 | **0** | 0 | 38/38 |
+| **dotnet** (ChargyCore.NET `303e166`) | 238 | 45 | **0** | 0 | 38/38 |
 | ts-core-chromium | 280 | 3 | 0 | 0 | 38/38 |
 | ts-core-firefox | 280 | 3 | 0 | 0 | 38/38 |
 | ts-core-webkit | 280 | 3 | 0 | 0 | 38/38 |
@@ -23,7 +23,9 @@ commits as recorded in this repository.
 
 No platform differs from the reference. The first run (ChargyCore.TS `238934d`,
 apps on chargy-core 0.19.2) had 2–4 differences on every app platform and could
-not run the 7 CTR-EV vectors there; items 1–3 below were the cause. The real
+not run the 7 CTR-EV vectors there; items 1–3 below were the cause. Item 4 is
+fixed and released in chargy-core 0.21.1, which the applications ship through
+chargy-gui 0.4.2. The real
 DesktopApp has more "known" entries and fewer golden comparisons by design of
 its HTTP API: it answers only charge transparency records and live links, and
 anything else (a public key file, a URL, an error) with HTTP 400.
@@ -32,7 +34,8 @@ anything else (a public key file, a URL, an error) with HTTP 400.
 
 Ported from ChargyCore.TS `c87d282` to `238934d` (`07f294c`), then followed to
 `813079b`, v0.21.0 (`b872560`). Its three fixes were already how .NET behaves, so
-that step adds a test and the upstream documentation only. .NET gives the same
+that step adds a test and the upstream documentation only. Item 4 below was
+fixed on both sides together (`303e166`, matching ChargyCore.TS v0.21.1). .NET gives the same
 result as ChargyCore.TS on every vector. The 45 "known" entries are two documented differences:
 
 * 3 × EDL40 raw XML: only the error message differs, and that comes from the
@@ -89,21 +92,23 @@ result as ChargyCore.TS on every vector. The 45 "known" entries are two document
    verifier recomputes nothing and takes each reading's result as the one the OCMF
    parser gave it, so a hand-written CTR JSON with an OCMF session and two readings
    claiming `ValidSignature`, without signature, key or OCMF document, verified as a
-   **`ValidSignature`** session (certainty 0.5). **Fixed in both, not yet
-   released:** ChargyCore.TS `e8b2343` drops every reading's `result` when it
+   **`ValidSignature`** session (certainty 0.5). **Fixed in both:**
+   ChargyCore.TS `e8b2343` drops every reading's `result` when it
    accepts a CTR read as JSON (`withoutStoredReadingResults`); the parsers' own
    results are kept. ChargyCore.NET `303e166` no longer reads it
    (`MeasurementValue.TryParse`). Such a
    session is now `Unvalidated` on both sides; three new tests on each side pin it.
-   Until chargy-core is released with the fix, the app platforms differ from the
-   reference on the 4 CTR-EV vectors with stored station results.
+   Released in chargy-core 0.21.1 (listed under *Security*) and chargy-gui 0.4.2;
+   all three applications ship it (ChargyWebApp `07dfcbc`, ChargyMobileApp
+   `5f49add`, ChargyDesktopApp `7bbcef7`).
 
 ## Build state of the application repositories
 
 The first run found ChargyGUI.TS and ChargyWebApp master unbuildable: both used
 CTR-EV types that the chargy-core in their lockfile (0.19.2) did not export.
 With chargy-core 0.21.0 and chargy-gui 0.4.1 all three apps pass typecheck,
-lint, tests and bundle (Web 636, Mobile 600, Desktop 796 tests).
+lint, tests and bundle (Web 636, Mobile 600, Desktop 796 tests); the same
+holds with chargy-core 0.21.1 and chargy-gui 0.4.2.
 
 chargy-gui 0.4.0 went to npm with a stale `dist/core/package.json` (it reported
 chargy-core 0.20.0 while depending on 0.21.0), so the apps would have shown the
