@@ -16,7 +16,7 @@
       "platform": "dotnet",
       "referenceResult": "^{\"kind\":\"error\",\"error\":\"no result\"}$",
       "path": "^/(kind|error|status|message)$",
-      "reason": "API difference, user-visible effect equal: for a file that is no charge transparency data at all (scripts, private keys, raw signatures), ChargyCore.TS DetectAndConvertContentFormat() resolves to undefined - the InvalidSessionFormat fallback in chargy.ts is commented out - while ChargyCore.NET returns SessionCryptoResult(InvalidSessionFormat, 'Unknown or invalid charge transparency record!'). Fix belongs in ChargyCore.TS (return the documented ISessionCryptoResult)."
+      "reason": "API difference, user-visible effect equal: for a file that is no charge transparency data at all (scripts, private keys, raw signatures), ChargyCore.TS DetectAndConvertContentFormat() resolves to undefined - the InvalidSessionFormat fallback in chargy.ts is commented out - while ChargyCore.NET returns SessionCryptoResult(InvalidSessionFormat, 'Unknown or invalid charge transparency record!'). Nothing is verified either way; no change needed."
     },
     {
       "platform": "^desktop-electron-http$",

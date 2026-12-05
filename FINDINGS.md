@@ -42,7 +42,8 @@ result as ChargyCore.TS on every vector. The 45 "known" entries are two document
   raw `.sign` files, a bare `.cose`): ChargyCore.TS resolves
   `DetectAndConvertContentFormat()` to `undefined` (the InvalidSessionFormat
   fallback is commented out in `chargy.ts`), .NET returns `InvalidSessionFormat`.
-  → **Fix in ChargyCore.TS** recommended.
+  Only the form of the refusal differs; nothing is verified either way, and public
+  key files given alone are recognised alike. No change needed.
 
 ## Differences between the platforms (bugs)
 
@@ -80,13 +81,22 @@ result as ChargyCore.TS on every vector. The 45 "known" entries are two document
    The core change is released in chargy-core 0.21.0 and listed there as
    breaking: an object spread of a verified record no longer copies these
    links.
-4. **Self-asserted per-reading results are shown** (ChargyCore.TS, now also
-   ChargyCore.NET to stay conformant): station readings in a CTR JSON whose
-   session names no signature format are not verified, but the
-   `"result": {"status": "ValidSignature"}` stored in the file is kept and
-   displayed per reading. The session verdict is not affected. Found in the
-   CTR-EV fixtures. → should be dropped upstream, the way TS already drops stored
-   EV results; .NET will follow.
+4. **Stored per-reading results were trusted — up to a valid OCMF session without
+   any signature** (ChargyCore.TS ≤ 0.21.0, ChargyCore.NET to stay conformant).
+   Found in the CTR-EV fixtures: station readings whose session names no signature
+   format are not verified, yet showed the `"result": {"status": "ValidSignature"}`
+   stored in the file. Following it up showed it is not cosmetic. The OCMF session
+   verifier recomputes nothing and takes each reading's result as the one the OCMF
+   parser gave it, so a hand-written CTR JSON with an OCMF session and two readings
+   claiming `ValidSignature`, without signature, key or OCMF document, verified as a
+   **`ValidSignature`** session (certainty 0.5). **Fixed in both, not yet
+   released:** ChargyCore.TS `e8b2343` drops every reading's `result` when it
+   accepts a CTR read as JSON (`withoutStoredReadingResults`); the parsers' own
+   results are kept. ChargyCore.NET `303e166` no longer reads it
+   (`MeasurementValue.TryParse`). Such a
+   session is now `Unvalidated` on both sides; three new tests on each side pin it.
+   Until chargy-core is released with the fix, the app platforms differ from the
+   reference on the 4 CTR-EV vectors with stored station results.
 
 ## Build state of the application repositories
 
