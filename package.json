@@ -19,7 +19,7 @@
     "test:quick": "node scripts/run-all.mjs --quick"
   },
   "devDependencies": {
-    "@oozcitak/dom": "3.0.0",
+    "@oozcitak/dom": "5.1.0",
     "esbuild": "^0.28.2",
     "playwright": "1.65.2"
   }
