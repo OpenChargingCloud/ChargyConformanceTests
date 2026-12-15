@@ -34,11 +34,11 @@ import { join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root         = fileURLToPath(new URL("..", import.meta.url));
-const testsDir     = join(root, "ChargyCore.TS", "tests");
+const testsDir     = join(root, "libs", "ChargyCore.TS", "tests");
 const fixturesDir  = join(testsDir, "fixtures");
 const extraDir     = join(root, "corpus", "vectors");
 
-const fixtureRoot  = "ChargyCore.TS/tests/fixtures";
+const fixtureRoot  = "libs/ChargyCore.TS/tests/fixtures";
 
 function walk(dir) {
     const files = [];
@@ -133,7 +133,7 @@ for (const testFile of readdirSync(testsDir).filter(name => name.endsWith(".ts")
 
         addVector({
             id:       "golden:" + inputs.join("+") + (validationRules ? "@" + validationRules : ""),
-            source:   `ChargyCore.TS/tests/${testFile}`,
+            source:   `libs/ChargyCore.TS/tests/${testFile}`,
             kind:     "golden",
             // "text": the TS test helper reads the fixture as UTF-8 and trims it
             // before verifying it; "binary": the bytes go in exactly as stored.

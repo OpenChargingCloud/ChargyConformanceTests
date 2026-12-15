@@ -11,9 +11,10 @@ vectors, and fails as soon as two platforms disagree.
 ## Layout
 
 ```
-ChargyCore.TS/  ChargyGUI.TS/  ChargyWebApp/      git submodules: the code under test
-ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/
-Styx/  Hermod/                                     git submodules: ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod
+libs/                         git submodules
+  ChargyCore.TS/  ChargyGUI.TS/  ChargyWebApp/   the code under test
+  ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/
+  Styx/  Hermod/                                 ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)
 corpus/vectors/*.vector.json  vectors that exist only here (optional)

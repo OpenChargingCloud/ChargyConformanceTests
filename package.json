@@ -10,7 +10,7 @@
   },
   "scripts": {
     "corpus": "node corpus/build-manifest.mjs",
-    "run:ts-core": "node runners/node/run-core.mjs --platform ts-core --core ChargyCore.TS",
+    "run:ts-core": "node runners/node/run-core.mjs --platform ts-core --core libs/ChargyCore.TS",
     "run:browser": "node runners/browser/run-browser.mjs",
     "run:dotnet": "node runners/dotnet/run-dotnet.mjs",
     "run:desktop-cli": "node runners/desktop/run-desktop-cli.mjs",

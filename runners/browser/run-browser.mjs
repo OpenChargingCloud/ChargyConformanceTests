@@ -13,7 +13,7 @@
 // a real browser engine (Playwright).
 //
 //     node runners/browser/run-browser.mjs --platform web-chromium \
-//          --core ChargyWebApp/node_modules/@open-charging-cloud/chargy-core --browser chromium
+//          --core libs/ChargyWebApp/node_modules/@open-charging-cloud/chargy-core --browser chromium
 //
 // This is where the applications actually verify: the WebApp in the user's
 // browser, the DesktopApp in Electron's Chromium renderer, the MobileApp in the

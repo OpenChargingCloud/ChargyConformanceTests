@@ -37,7 +37,7 @@ const { values } = parseArgs({
 
 const npm  = process.platform === "win32" ? "npm.cmd" : "npm";
 const npx  = process.platform === "win32" ? "npx.cmd" : "npx";
-const core = app => `${app}/node_modules/@open-charging-cloud/chargy-core`;
+const core = app => `libs/${app}/node_modules/@open-charging-cloud/chargy-core`;
 
 function run(command, args, cwd = root) {
     console.log(`\n> ${command} ${args.join(" ")}${cwd !== root ? `   (in ${cwd})` : ""}`);
@@ -56,15 +56,15 @@ if (values.setup) {
     run(npx, [ "playwright", "install", "chromium", "webkit", "firefox" ]);
 
     // ChargyCore.TS: its dist/ is what the reference runs.
-    run(npm, [ "ci", "--no-audit", "--no-fund" ], join(root, "ChargyCore.TS"));
-    run(npm, [ "run", "build" ],                  join(root, "ChargyCore.TS"));
+    run(npm, [ "ci", "--no-audit", "--no-fund" ], join(root, "libs", "ChargyCore.TS"));
+    run(npm, [ "run", "build" ],                  join(root, "libs", "ChargyCore.TS"));
 
     // The applications: their node_modules hold the chargy-core they ship.
     for (const app of [ "ChargyWebApp", "ChargyDesktopApp", "ChargyMobileApp" ])
-        run(npm, [ "ci", "--no-audit", "--no-fund" ], join(root, app));
+        run(npm, [ "ci", "--no-audit", "--no-fund" ], join(root, "libs", app));
 
     // The DesktopApp is also tested as a black box, which needs its renderer.
-    run(npx, [ "webpack", "-c", "webpack.config.cjs" ], join(root, "ChargyDesktopApp"));
+    run(npx, [ "webpack", "-c", "webpack.config.cjs" ], join(root, "libs", "ChargyDesktopApp"));
 
 }
 
@@ -72,11 +72,11 @@ if (values.setup) {
 
 const platforms = [
     // reference: ChargyCore.TS master, Node.js
-    { name: "ts-core",                  quick: true,  cmd: [ "runners/node/run-core.mjs",       "--platform", "ts-core",                 "--core", "ChargyCore.TS" ] },
+    { name: "ts-core",                  quick: true,  cmd: [ "runners/node/run-core.mjs",       "--platform", "ts-core",                 "--core", "libs/ChargyCore.TS" ] },
     // ChargyCore.TS master, browser build, in all three engines
-    { name: "ts-core-chromium",         quick: true,  cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-chromium",        "--core", "ChargyCore.TS",            "--browser", "chromium" ] },
-    { name: "ts-core-firefox",          quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-firefox",         "--core", "ChargyCore.TS",            "--browser", "firefox"  ] },
-    { name: "ts-core-webkit",           quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-webkit",          "--core", "ChargyCore.TS",            "--browser", "webkit"   ] },
+    { name: "ts-core-chromium",         quick: true,  cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-chromium",        "--core", "libs/ChargyCore.TS",       "--browser", "chromium" ] },
+    { name: "ts-core-firefox",          quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-firefox",         "--core", "libs/ChargyCore.TS",       "--browser", "firefox"  ] },
+    { name: "ts-core-webkit",           quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "ts-core-webkit",          "--core", "libs/ChargyCore.TS",       "--browser", "webkit"   ] },
     // what the applications ship, in the engines they run in
     { name: "web-chromium",             quick: true,  cmd: [ "runners/browser/run-browser.mjs", "--platform", "web-chromium",            "--core", core("ChargyWebApp"),       "--browser", "chromium" ] },
     { name: "web-firefox",              quick: false, cmd: [ "runners/browser/run-browser.mjs", "--platform", "web-firefox",             "--core", core("ChargyWebApp"),       "--browser", "firefox"  ] },

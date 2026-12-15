@@ -4,7 +4,7 @@
     Runs the conformance corpus against ChargyCore.NET.
 
     ChargyCoreNETDir points at the ChargyCore.NET checkout to test. It defaults
-    to the submodule; run-dotnet.mjs passes another one to test a branch from a
+    to the libs/ChargyCore.NET submodule; run-dotnet.mjs passes another one to test a branch from a
     worktree, e.g. -p:ChargyCoreNETDir=..\..\..\_wt\ctr-ev\ChargyCore.NET
   -->
 
@@ -17,7 +17,7 @@
     <RootNamespace>cloud.charging.open.chargy.conformance</RootNamespace>
     <AssemblyName>chargy-conformance-runner</AssemblyName>
     <InvariantGlobalization>false</InvariantGlobalization>
-    <ChargyCoreNETDir Condition="'$(ChargyCoreNETDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\ChargyCore.NET</ChargyCoreNETDir>
+    <ChargyCoreNETDir Condition="'$(ChargyCoreNETDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\libs\ChargyCore.NET</ChargyCoreNETDir>
   </PropertyGroup>
 
   <ItemGroup>

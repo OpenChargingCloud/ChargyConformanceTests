@@ -13,7 +13,7 @@
 //
 //     node runners/dotnet/run-dotnet.mjs [--platform dotnet] [--chargycore-net <dir>] [--filter <regex>]
 //
-// --chargycore-net defaults to the ChargyCore.NET submodule. Any other checkout
+// --chargycore-net defaults to the libs/ChargyCore.NET submodule. Any other checkout
 // works, as long as Styx and Hermod sit next to it (its projects reference
 // ..\..\Styx and ..\..\Hermod).
 
@@ -27,7 +27,7 @@ const root = fileURLToPath(new URL("../..", import.meta.url));
 const { values } = parseArgs({
     options: {
         "platform":        { type: "string", default: "dotnet" },
-        "chargycore-net":  { type: "string", default: "ChargyCore.NET" },
+        "chargycore-net":  { type: "string", default: "libs/ChargyCore.NET" },
         "filter":          { type: "string" },
         "out":             { type: "string" }
     }

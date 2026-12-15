@@ -11,9 +11,9 @@
 
 // Runs the corpus against a ChargyCore.TS package in Node.js.
 //
-//     node runners/node/run-core.mjs --platform ts-core --core ChargyCore.TS
+//     node runners/node/run-core.mjs --platform ts-core --core libs/ChargyCore.TS
 //     node runners/node/run-core.mjs --platform desktop-node \
-//          --core ChargyDesktopApp/node_modules/@open-charging-cloud/chargy-core
+//          --core libs/ChargyDesktopApp/node_modules/@open-charging-cloud/chargy-core
 //
 // --core is a package directory (the one holding package.json). Its Node build
 // (dist/node/index.js) is imported directly, so its dependencies resolve from

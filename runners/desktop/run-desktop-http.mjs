@@ -11,7 +11,7 @@
 
 // Black-box test of the real Chargy DesktopApp: starts the Electron application
 // itself, headless, with its HTTP API (`--nogui --http=127.0.0.1:<port>`, see
-// ChargyDesktopApp/CLI-README.md) and sends every single-file vector to
+// libs/ChargyDesktopApp/CLI-README.md) and sends every single-file vector to
 // `QUERY /convert`. That endpoint answers with the very record the renderer
 // verified - the same object the window would render - so it can be reduced to
 // the canonical result and compared with all other platforms.
@@ -19,7 +19,7 @@
 //     node runners/desktop/run-desktop-http.mjs [--filter <regex>]
 //
 // Needs the renderer bundle: `npx webpack -c webpack.config.cjs` in
-// ChargyDesktopApp (scripts/run-all.mjs does that).
+// libs/ChargyDesktopApp (scripts/run-all.mjs does that).
 //
 // What this path cannot do, by design of the HTTP API: several files at once
 // (vectors with a separate public key are skipped) and file names (the
@@ -39,7 +39,7 @@ import { canonicalize, CANONICAL_VERSION } from "../common/canonical.mjs";
 import { mimeTypeOf, prepareInput } from "../common/execute.mjs";
 
 const root       = fileURLToPath(new URL("../..", import.meta.url));
-const appDir     = join(root, "ChargyDesktopApp");
+const appDir     = join(root, "libs", "ChargyDesktopApp");
 
 const { values } = parseArgs({
     options: {
@@ -50,7 +50,7 @@ const { values } = parseArgs({
 });
 
 if (!existsSync(join(appDir, "src", "build", "chargyApp-bundle.js"))) {
-    console.error("ChargyDesktopApp/src/build/chargyApp-bundle.js is missing - run `npx webpack -c webpack.config.cjs` in ChargyDesktopApp first.");
+    console.error("libs/ChargyDesktopApp/src/build/chargyApp-bundle.js is missing - run `npx webpack -c webpack.config.cjs` in libs/ChargyDesktopApp first.");
     process.exit(2);
 }
 
