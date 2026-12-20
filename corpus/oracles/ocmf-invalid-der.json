@@ -1,0 +1,26 @@
+{
+  "id": "ocmf-invalid-der",
+  "steps": {
+    "range": [
+      5,
+      356
+    ],
+    "payloadBytes": 351,
+    "payloadSha256": "31af82d0af2ff38401fa200affadab370f375e3adcf58d60c462a237bfb786c8",
+    "spkiSha256": "2b962414375e956285e716022444a15bc6e394b39cd80db6c1d62c77bab899aa",
+    "signatureSha256": "981296fe33cf1734dc3547a832bc7ca01de74bf4eb376d454bbe9c196a24a11f",
+    "der": false,
+    "trust": "unproven"
+  },
+  "semantic": {
+    "readings": [
+      "268.978"
+    ],
+    "digests": [
+      "31af82d0af2ff38401fa200affadab370f375e3adcf58d60c462a237bfb786c8"
+    ],
+    "statuses": [
+      "InvalidSignature"
+    ]
+  }
+}

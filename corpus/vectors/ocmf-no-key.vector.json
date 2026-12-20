@@ -1,0 +1,45 @@
+{
+  "id": "ocmf-no-key",
+  "profile": "ocmf",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 public fixtures",
+  "reason": "A missing key cannot prove a signature.",
+  "keyOrigin": "absent",
+  "derivation": "Raw OCMF/1.0 payload [5,356), SD hex",
+  "algorithm": "ECDSA-P256 / SHA-256 message / DER / hex SPKI / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "name": "OCMF-Testdata-01.ocmf",
+      "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01.ocmf",
+      "mediaType": "application/ocmf",
+      "bytes": 507,
+      "sha256": "f7be535e9276daf940285626867166e601eb4a9261e13e8f83bbb6747d2b365d"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ocmf-no-key.json",
+  "mutation": {
+    "parent": "ocmf-p256-01-valid",
+    "change": "remove key",
+    "index": 1,
+    "offset": 0,
+    "before": "33303539333031333036303732413836343843453344303230313036303832413836343843453344303330313037303334323030303434313731434142363238303530413232384441314433333132393639364439454341353046443530414646303441424132434531453545424242314634353739363342303641364132443339313735414237433542323536383542454133303732313937443030343434433944434531393438313743323146333541344143330a",
+    "after": "",
+    "firstError": "key",
+    "unaffected": [
+      "payload",
+      "signature bytes"
+    ]
+  }
+}

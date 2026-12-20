@@ -1,0 +1,53 @@
+{
+  "id": "trust-expired",
+  "steps": {
+    "spkiSha256": "0cfefc81f7537db1d2b85ae423bfa45835e664d6f4e77021f6adbc5b83c7e89c",
+    "documents": [
+      {
+        "range": [
+          5,
+          421
+        ],
+        "algorithm": "ECDSA-secp256r1-SHA256",
+        "payloadSha256": "020122367b7dd37ba8a953c1c6b3d0d0df6dfcff13d9f1f8164d34fdbf58a3bc",
+        "signatureSha256": "8e704a2ce33ea3c04a3f24d1e7e1d62f8bc79e1e3a56efb8926f8b52f6834a2c",
+        "valid": true
+      },
+      {
+        "range": [
+          5,
+          421
+        ],
+        "algorithm": "ECDSA-secp256r1-SHA256",
+        "payloadSha256": "c7dcdaf6af94c9ce20fe554c1d8269c13999fd553f14656c3be6a8654b2e5fd0",
+        "signatureSha256": "fe3d0949b4e164c5d0e5fd2cf3885fbe1978f846158411da034e6768ca32ba08",
+        "valid": true
+      }
+    ],
+    "path": {
+      "evseHash": "92acf757908fdb310fd9eb13d128b20dd2399913864325fe42a6986a64cfe3d2",
+      "stationHash": "0dca463727920634bbe3a9a76be6d205474611036409e042eb93c6feaa3096b6",
+      "sibling": "a7d05e753cfb57b4bb7f4a8d07ef8eac911319738c446d0ce43806a1bbedd9fb",
+      "stationRoot": "156dd39d1ab7e6228225717d373c2225150e37033bde94438cfe5afb0ba0056c",
+      "poolHash": "00bec76808e5526f52c15373762933a76b04ecbe336ef2b249d65b6b15ef8cbc",
+      "tariffHash": "9b1ec036c1110d2f766d377f3ab080ccec1949d12e09ef281b2f47d8bd52da8f",
+      "operatorHash": "a9924bdba077618768475f54ed42f9b7853125b24b1f4622d127d219ff0e0f51",
+      "effectiveTree": "b169f5595b6797e21497b0aee261b00eadac6d182bcbade28d39071b01da619c",
+      "commitRoot": "c9414854ee6e2847065aa18e027f0a72d4f63af034269b856ce8afcf37511bab"
+    },
+    "published": true,
+    "witnesses": [],
+    "coseKeyId": "6a6bd5873a23a0eeb02d986504b6705df8584533e0135da9df52f790276efee7"
+  },
+  "semantic": {
+    "readings": [
+      "1000",
+      "1011"
+    ],
+    "statuses": [
+      "ValidSignature",
+      "ValidSignature"
+    ],
+    "keyTrust": "evidence-expired"
+  }
+}

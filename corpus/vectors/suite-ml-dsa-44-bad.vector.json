@@ -1,0 +1,46 @@
+{
+  "id": "suite-ml-dsa-44-bad",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ML-DSA-44 message raw after a signature bit flip",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ML-DSA-44 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ml-dsa-44-bad.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 7592,
+      "sha256": "5806746f2a2fcdee26d475d4bb0f326ff0b719a8977bf721ced43ae42340e9b7"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ml-dsa-44-bad.json",
+  "mutation": {
+    "parent": "suite-ml-dsa-44",
+    "change": "flip last signature bit",
+    "index": 0,
+    "offset": 7588,
+    "before": "63",
+    "after": "64",
+    "firstError": "signature",
+    "unaffected": [
+      "message",
+      "key",
+      "context"
+    ]
+  }
+}

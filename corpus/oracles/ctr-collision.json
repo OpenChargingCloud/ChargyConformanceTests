@@ -1,0 +1,25 @@
+{
+  "id": "ctr-collision",
+  "steps": {
+    "pipeline": [
+      "SubjectPublicKeyInfo",
+      "DER",
+      "SHA-256",
+      "hex"
+    ],
+    "ids": [
+      "821a0b7af4e14e4d7eb22b254ae50d720d158e5d7caa68ff3bb24048e9ec516d",
+      "a84f013b976c4c55c743f6b21d092631c722399c64f5bdbef0c8e6015247080a"
+    ],
+    "spkiSha256": [
+      "821a0b7af4e14e4d7eb22b254ae50d720d158e5d7caa68ff3bb24048e9ec516d",
+      "a84f013b976c4c55c743f6b21d092631c722399c64f5bdbef0c8e6015247080a"
+    ],
+    "payloadSha256": "8cac81a5715c8352fab45e03bc9f386cb8b328b70a0cd316bcf51f61941b2473",
+    "signatureSha256": "afe09b550bed866e042ca84d8460c8ec3df357a9242350e24325b0c75bdf7c27",
+    "matchingKeys": 2
+  },
+  "semantic": {
+    "status": "ambiguousPublicKey"
+  }
+}

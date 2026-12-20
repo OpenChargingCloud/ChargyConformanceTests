@@ -1,0 +1,32 @@
+{
+  "id": "suite-ecdsa-p256",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ECDSA-P256 sha256 message DER",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ECDSA-P256 sha256 message DER",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ecdsa-p256.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 401,
+      "sha256": "7341d2caa69fd0da835529fa173fc63cc7a0791925ce1592071a00c6bc48ca87"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ecdsa-p256.json"
+}

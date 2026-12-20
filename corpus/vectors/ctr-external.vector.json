@@ -1,0 +1,40 @@
+{
+  "id": "ctr-external",
+  "profile": "ctr",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic CTR signature object",
+  "reason": "Select a unique key before verifying. Case external.",
+  "keyOrigin": "Synthetic SPKI, fixture only",
+  "derivation": "JCS of document excluding top-level signatures. Key IDs use the recorded pipeline or default SPKI DER SHA-256 hex.",
+  "algorithm": "ECDSA-P256 SHA-256 DER base64",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "document",
+      "path": "corpus/bytes/ctr-external.json",
+      "name": "record.json",
+      "mediaType": "application/json",
+      "bytes": 464,
+      "sha256": "93ea1d501295ae55e13fa7fe625db39b97cccc60d16db99f0fbd14dbfb9893da"
+    },
+    {
+      "role": "keys",
+      "path": "corpus/bytes/external-keys.json",
+      "name": "external-keys.json",
+      "mediaType": "application/json",
+      "bytes": 322,
+      "sha256": "080098bc713f15a5cd6aaff974a62ff9edb3cdc00b45dac8668cfff708ca08d4"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-external.json"
+}

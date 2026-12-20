@@ -1,0 +1,46 @@
+{
+  "id": "suite-ed448-bad",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check Ed448 message raw after a signature bit flip",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "Ed448 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ed448-bad.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 466,
+      "sha256": "6c129d87da43a673e6143063225faa386ecc00065acc80507a026837d5dc9181"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ed448-bad.json",
+  "mutation": {
+    "parent": "suite-ed448",
+    "change": "flip last signature bit",
+    "index": 0,
+    "offset": 462,
+    "before": "30",
+    "after": "31",
+    "firstError": "signature",
+    "unaffected": [
+      "message",
+      "key",
+      "context"
+    ]
+  }
+}

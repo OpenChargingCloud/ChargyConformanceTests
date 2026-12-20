@@ -1,0 +1,32 @@
+{
+  "id": "ctr-default",
+  "profile": "ctr",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic CTR signature object",
+  "reason": "Select a unique key before verifying. Case default.",
+  "keyOrigin": "Synthetic SPKI, fixture only",
+  "derivation": "JCS of document excluding top-level signatures. Key IDs use the recorded pipeline or default SPKI DER SHA-256 hex.",
+  "algorithm": "ECDSA-P256 SHA-256 DER base64",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "document",
+      "path": "corpus/bytes/ctr-default.json",
+      "name": "record.json",
+      "mediaType": "application/json",
+      "bytes": 720,
+      "sha256": "43f58c28e60faf26b390ba5a0e7b5ff4c4886e298c7ee9be8008eef365f7d995"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-default.json"
+}

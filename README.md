@@ -17,7 +17,7 @@ libs/                         git submodules
   Styx/  Hermod/                                 ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)
-corpus/vectors/*.vector.json  vectors that exist only here (optional)
+corpus/vectors/*.vector.json  independent binary profiles, validated against versioned schemas
 runners/common/canonical.mjs  THE canonical result - the one shape every runner produces
 runners/common/execute.mjs    how a vector is handed to ChargyCore.TS (Node and browser alike)
 runners/node/                 ChargyCore.TS in Node.js
@@ -32,8 +32,8 @@ scripts/run-all.mjs           everything in one go
 
 ## The corpus
 
-`corpus/manifest.json` is generated from the ChargyCore.TS test suite, which is
-the single source of truth for fixtures (they are referenced in place, never
+`corpus/manifest.json` combines independent reference vectors with the ChargyCore.TS suite,
+the source for the two regression categories (they are referenced in place, never
 copied, so no checkout can touch the signed bytes):
 
 * **golden vectors** – every `expect…VerificationReport…()` call of the TS tests,
@@ -71,18 +71,18 @@ fail the run; every other difference does (exit code 1).
 
 ## Running
 
-Requirements: Node.js ≥ 22, .NET SDK 11, git.
+For the full suite, follow the [preparation instructions](#prepare-once-with-network-access). For regressions only, use Node.js ≥ 22, .NET SDK 11 and Git.
 
 ```powershell
 git clone --recurse-submodules <this repository>
 ```
 
 ```powershell
-node scripts/run-all.mjs --setup
+node scripts/run-all.mjs --setup --only ts-core
 ```
 
 ```powershell
-node scripts/run-all.mjs
+node scripts/run-all.mjs --quick
 ```
 
 `--quick` runs only Node, Chromium and .NET (under a minute); `--only dotnet,web-webkit`
@@ -115,3 +115,51 @@ The canonical shape is documented at the top of `runners/common/canonical.mjs`;
 ## License
 
 AGPL-3.0-only, like Chargy itself.
+
+## Independent reference verification (P1.4)
+
+See [P14.md](P14.md) for the German and English reviewer records, byte derivations, profile limits and outstanding Core work. The independent suite has its own expectations. The TS golden output and `compare/known-deviations.json` only apply to regressions.
+
+### Prepare once with network access
+
+Use a clean checkout at the reviewed revision with the recorded gitlinks. Do not update to remote branch tips. Use Node 24 or 26, Git, OpenSSL 3.5.9 with the default provider and .NET SDK 11. Set `OPENSSL_BIN` to an absolute executable path if needed. Windows automatically prefers Git's native UCRT64 executable. The CI workflow pins the Linux OpenSSL source.
+
+For the isolated run only the root npm dependencies, the TS fixture checkout, Git, Node and OpenSSL are needed. No Core build or application is loaded.
+
+```sh
+git submodule update --init libs/ChargyCore.TS
+npm ci --ignore-scripts
+node scripts/run-all.mjs --reference
+```
+
+For all platforms, also prepare the following from the repository root in Bash or Git Bash. The two additional checkouts supply report APIs and the WWCP verifier without changing either submodule. Keep the prebuilt trees, installed npm packages, NuGet cache and restore assets, Electron and Playwright binaries available on the target machine. Run the restore in the target checkout. Install browser OS dependencies during provisioning on Linux.
+
+```sh
+git submodule update --init --recursive
+git clone https://github.com/OpenChargingCloud/ChargyCore.TS.git _wt/report-ts
+git -C _wt/report-ts checkout --detach 2940f13859a7b8b88bcfbae3f756d04f6dfd7903
+git clone https://github.com/OpenChargingCloud/WWCP_POI.TS.git _wt/poi
+git -C _wt/poi checkout --detach 9a34ab33e8a0ef15217d4a175f8189a243b9451b
+(cd _wt/poi && npm ci --ignore-scripts && npm run build && npm pack --ignore-scripts)
+(cd _wt/report-ts && npm ci --ignore-scripts && npm install --no-save --ignore-scripts ../poi/*.tgz && npm run build)
+node scripts/run-all.mjs --setup --only ts-core
+dotnet restore runners/dotnet/ChargyConformanceRunner
+```
+
+### Repeat offline
+
+Disconnect external networking and allow loopback for local browser and desktop runners. Set `CHARGY_OFFLINE=1` in the environment (`$env:CHARGY_OFFLINE='1'` in PowerShell). This suppresses the legacy .NET restore. Use the same user and caches as during preparation. The flag does not enforce a network sandbox.
+
+| Command | Scope | Output under results/ |
+|---|---|---|
+| `node scripts/run-all.mjs --reference` | All independent checks, including negative cases | isolated/report.{json,md} |
+| `node scripts/run-all.mjs --differential` | Independent checks, both TS revisions on Node and Chromium, .NET | reference/report.{json,md} |
+| `node scripts/run-all.mjs` | Legacy platforms plus differential checks, also report TS on Firefox and WebKit | full/report.{json,md} and conformance-report.md |
+| `node scripts/run-all.mjs --quick` | Existing quick regressions | conformance-report.md |
+| `node scripts/run-all.mjs --only dotnet,ts-core` | Existing two-platform comparison | conformance-report.md |
+
+On headless Linux prefix the complete run with `xvfb-run -a`. CI compares both OS artifacts using `node compare/cross-os.mjs <windows-report.json> <linux-report.json>`. It checks input hashes, commits and every comparison row. Runtime versions and paths remain in each individual report.
+
+`corpus/required.json` and the matching vector lists declare mandatory runners before execution. The isolated run requires OpenSSL for every vector. Full runs apply report-chromium requirements to Firefox and WebKit as well. Unsupported combinations are counted separately. Missing required platforms, cases, algorithms, schema failures, incorrect results and runner failures fail the command. An expected rejection passes. The legacy comparison can print PASSED before an overall failure. Check the process exit status.
+
+Each report directory contains native platform outputs and the comparison projection. JSON Pointer paths are relative to the row's expected and actual objects. The empty pointer identifies a whole-result failure. The first difference follows the oracle's recorded field order and array order. The Markdown table abbreviates long values. Use the JSON for complete traces. The report lists unprojected intermediate fields explicitly. A matching semantic field does not prove that the Core exposed the corresponding internal bytes.

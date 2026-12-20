@@ -14,6 +14,7 @@
 // input in exactly the same way. No imports: the core module, the i18n
 // dictionary and the file bytes are passed in.
 
+import { executeReference } from "./reference.mjs";
 import { canonicalize, canonicalError } from "./canonical.mjs";
 
 export function mimeTypeOf(fileName) {
@@ -64,15 +65,18 @@ export async function executeVector(core, i18n, vector, files, validationRules) 
         const chargy = new core.Chargy(
                            i18n,
                            [ "en" ],
-                           validationRules ?? undefined,
+                           vector.oracle && !validationRules?.chargingSession ? undefined : validationRules ?? undefined,
                            false
                        );
 
-        const fileInfos = files.map(file => ({
+        const fileInfos = files.map((file,index) => ({
                               name:  file.name,
-                              type:  mimeTypeOf(file.name),
+                              type:  vector.files[index].mediaType ?? mimeTypeOf(file.name),
                               data:  prepareInput(vector, file, file.data)
                           }));
+
+        if (vector.oracle)
+            return await executeReference(core, chargy, vector, fileInfos);
 
         const result = await chargy.DetectAndConvertContentFormat(fileInfos);
 
@@ -84,6 +88,7 @@ export async function executeVector(core, i18n, vector, files, validationRules) 
 
     }
     catch (error) {
+        if (vector.oracle) return { id:vector.id, error:String(error), result:canonicalError(error) };
         return {
             id:        vector.id,
             ms:        Date.now() - started,

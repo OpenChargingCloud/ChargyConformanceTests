@@ -1,0 +1,33 @@
+{
+  "id": "energy-bidirectional",
+  "steps": {
+    "registers": [
+      {
+        "obis": "1-0:1.8.0",
+        "scale": "-1",
+        "values": [
+          "110281",
+          "116765"
+        ],
+        "issue": null
+      },
+      {
+        "obis": "1-0:2.8.0",
+        "scale": "-1",
+        "values": [
+          "0",
+          "10000"
+        ],
+        "issue": null
+      }
+    ],
+    "joules": [
+      "2334240",
+      "3600000"
+    ]
+  },
+  "semantic": {
+    "charge": "0.6484 kWh",
+    "discharge": "1 kWh"
+  }
+}

@@ -28,6 +28,7 @@ const { values } = parseArgs({
     options: {
         "platform":        { type: "string", default: "dotnet" },
         "chargycore-net":  { type: "string", default: "libs/ChargyCore.NET" },
+        "reference": { type:"boolean" },
         "filter":          { type: "string" },
         "out":             { type: "string" }
     }
@@ -38,11 +39,14 @@ const coreDir   = resolve(root, values["chargycore-net"]);
 const outputDir = join(root, "runners", "dotnet", "ChargyConformanceRunner", "bin", values.platform);
 
 execFileSync("dotnet", [ "build", project, "-c", "Release", "-nologo", "-v", "quiet",
+                         "--disable-build-servers", "-m:1",
+                         ...(values.reference || process.env.CHARGY_OFFLINE ? ["--no-restore"] : []),
                          `-p:ChargyCoreNETDir=${coreDir}`, "-o", outputDir ],
-             { stdio: [ "ignore", "inherit", "inherit" ] });
+             { stdio: [ "ignore", "inherit", "inherit" ], env: { ...process.env, DOTNET_CLI_TELEMETRY_OPTOUT:"1" } });
 
 execFileSync("dotnet", [ join(outputDir, "chargy-conformance-runner.dll"),
                          "--root", root, "--platform", values.platform,
+                         ...(values.reference ? ["--reference","true"] : []),
                          ...(values.filter ? [ "--filter", values.filter ] : []),
                          ...(values.out    ? [ "--out",    values.out    ] : []) ],
              { stdio: [ "ignore", "inherit", "inherit" ] });

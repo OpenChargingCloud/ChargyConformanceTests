@@ -1,0 +1,187 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "scope",
+    "commits",
+    "runtimes",
+    "inputs",
+    "rows",
+    "failures",
+    "optionalGaps"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "scope": {
+      "enum": ["isolated", "differential"]
+    },
+    "commits": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "runtimes": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "profile",
+          "algorithm",
+          "required",
+          "evaluatedAt",
+          "files",
+          "descriptorSha256",
+          "oracleSha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "profile": {
+            "type": "string",
+            "minLength": 1
+          },
+          "algorithm": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required": {
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "evaluatedAt": { "type": "string", "minLength": 1 },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "role",
+                "name",
+                "path",
+                "mediaType",
+                "bytes",
+                "sha256"
+              ],
+              "properties": {
+                "role": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "mediaType": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "bytes": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          "descriptorSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "oracleSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "profile",
+          "platform",
+          "status",
+          "first",
+          "actual",
+          "expected"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "profile": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platform": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "unsupported"
+            ]
+          },
+          "first": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "step": { "type": "string", "minLength": 1 },
+              "pointer": {
+                "type": "string"
+              },
+              "expected": {},
+              "actual": {}
+            },
+            "required": [
+              "step",
+              "pointer",
+              "expected",
+              "actual"
+            ]
+          },
+          "unprojectedSteps": { "type": "array", "items": { "type": "string" } },
+          "actual": {},
+          "expected": {}
+        }
+      }
+    },
+    "failures": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "optionalGaps": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

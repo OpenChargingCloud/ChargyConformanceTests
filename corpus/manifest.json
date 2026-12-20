@@ -3832,6 +3832,111 @@
       ]
     },
     {
+      "id": "fixture:POISession/composite/MLDSA44-Ed25519-SHA512.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/MLDSA44-Ed25519-SHA512.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/MLDSA44-Ed25519-SHA512.chargy"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/MLDSA65-ECDSA-P384-SHA512.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/MLDSA65-ECDSA-P384-SHA512.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/MLDSA65-ECDSA-P384-SHA512.chargy"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/MLDSA65-Ed25519-SHA512.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/MLDSA65-Ed25519-SHA512.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/MLDSA65-Ed25519-SHA512.chargy"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/MLDSA87-ECDSA-P384-SHA512.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/MLDSA87-ECDSA-P384-SHA512.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/MLDSA87-ECDSA-P384-SHA512.chargy"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/MLDSA87-Ed448-SHAKE256.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/MLDSA87-Ed448-SHAKE256.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/MLDSA87-Ed448-SHAKE256.chargy"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/manifest.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/manifest.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/manifest.json"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
+      "id": "fixture:POISession/composite/policy.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "POISession/composite/policy.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/POISession/composite/policy.json"
+        }
+      ],
+      "tags": [
+        "POISession"
+      ]
+    },
+    {
       "id": "fixture:POISession/historical-session.chargy",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -4117,6 +4222,126 @@
       ]
     },
     {
+      "id": "fixture:VerificationReport/historical.embedded.report.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/historical.embedded.report.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/historical.embedded.report.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/historical.key-policy.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/historical.key-policy.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/historical.key-policy.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/historical.report.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/historical.report.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/historical.report.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/poi-trust.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/poi-trust.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/poi-trust.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/ptb.cose",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/ptb.cose",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/ptb.cose"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/ptb.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/ptb.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/ptb.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/ptb.mcbor",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/ptb.mcbor",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/ptb.mcbor"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReport/signer-public.cose",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/signer-public.cose",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/signer-public.cose"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
       "id": "fixture:chargeIT/bsm/bsm-ws36a-good.json",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -4297,6 +4522,36 @@
       ]
     },
     {
+      "id": "fixture:format-audit/edl.xml",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "format-audit/edl.xml",
+          "path": "libs/ChargyCore.TS/tests/fixtures/format-audit/edl.xml"
+        }
+      ],
+      "tags": [
+        "format-audit"
+      ]
+    },
+    {
+      "id": "fixture:format-audit/gdf.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "format-audit/gdf.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/format-audit/gdf.json"
+        }
+      ],
+      "tags": [
+        "format-audit"
+      ]
+    },
+    {
       "id": "fixture:jsonld-sample.json",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -4309,6 +4564,1982 @@
       ],
       "tags": [
         "jsonld-sample.json"
+      ]
+    },
+    {
+      "id": "fixture:time/alfen.vep",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/alfen.vep",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/alfen.vep"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/ec-request.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/ec-request.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/ec-request.json"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/ec-response.tsr",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/ec-response.tsr",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/ec-response.tsr"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/ec-tsa.der",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/ec-tsa.der",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/ec-tsa.der"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/request.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/request.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/request.json"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/request.tsq",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/request.tsq",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/request.tsq"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/response.tsr",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/response.tsr",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/response.tsr"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/tsa.der",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/tsa.der",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/tsa.der"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-eq",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-eq.vector.json",
+      "descriptorSha256": "98550459e8574345d54c7ab9ebeb2022116a5c8dbd5b253342a90dc42330e412",
+      "oracleSha256": "d6cd7d85ee46f887bf898d33202acee0fd2bcbc19cd0b9a90ba860adecfd0e29",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-eq2",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-eq2.vector.json",
+      "descriptorSha256": "63fad0fa32a667bfba76f7c72677fe3b8b36e79a6a50809e9263f5884093c531",
+      "oracleSha256": "e4694a21b55e319539538518fe8a161d41cf20db65d33feec48789d10a0bda02",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-ge",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-ge.vector.json",
+      "descriptorSha256": "e4444662634244bc564481b01333d1425bed69765e8f1f8be781554f00114abb",
+      "oracleSha256": "c5e6fbd6ce1dc86770c59a0c5d57072a2df3666ae5466e9efe8d8d2cb68fa3e7",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-gt",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-gt.vector.json",
+      "descriptorSha256": "e14a772226abe1b8f33e5a9b8484aff5714229990e311f474d5ac4dae2679b50",
+      "oracleSha256": "0630431fec346e33c64f7e2bf858fc055cbdf00fb28eccc71229d22b2b4678f7",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-le",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-le.vector.json",
+      "descriptorSha256": "12b61fa154f5cdc7f62f86b4490c4912479dcbb037f427bc6e228b5209a6f080",
+      "oracleSha256": "d75bd9f50b943f93a8ee4fa17eb63bcd4b3cca33283ba5e4bd0e54d25a2b9a7d",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "chargeit-lt",
+      "mode": "binary",
+      "profile": "chargeit",
+      "descriptor": "corpus/vectors/chargeit-lt.vector.json",
+      "descriptorSha256": "2439a5614d0df3145aa428e29114cb17c24eacd26dce98b886a2cc71dd8c3716",
+      "oracleSha256": "c464d9f6f9e383dc243a31dae149552af3f8e6cc39184340f17ba574ed521fa6",
+      "files": [
+        {
+          "role": "record",
+          "name": "chargeIT-Testdata-02.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 2944,
+          "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+        }
+      ],
+      "tags": [
+        "chargeit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-collision",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-collision.vector.json",
+      "descriptorSha256": "121618a5ad3a59cfe90255eef69ee1c219923fbd19d78585e1f1063152a7b5f9",
+      "oracleSha256": "808efd1b51eaa99683e723d1ffc06ca2ed0bcc27af8b05001d3f1febedffa1a4",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-collision.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 1164,
+          "sha256": "3c0e0ceb56f1e225575d1257267de1d864f4c7ae6d0c979dea4c541773740786"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-default",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-default.vector.json",
+      "descriptorSha256": "e91fa8bfb5f908ca882d2d882d2c12e0a9869d0fe01f6a3d9f5573540d98dfac",
+      "oracleSha256": "da91683c1aed8b617a23bf73a5e605ba18a5cdb6f5a22038261eb312b19ec37d",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-default.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 720,
+          "sha256": "43f58c28e60faf26b390ba5a0e7b5ff4c4886e298c7ee9be8008eef365f7d995"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-ev-counter",
+      "mode": "binary",
+      "profile": "cose",
+      "descriptor": "corpus/vectors/ctr-ev-counter.vector.json",
+      "descriptorSha256": "adadc507f46869503319ce7532f1077b2eb2e602e779d772b50bd9362f3364da",
+      "oracleSha256": "0629f59ad7b5447a616378429746de4b88bac091be59d8c07fdc15fb58e9a16f",
+      "files": [
+        {
+          "role": "confirmation",
+          "path": "corpus/bytes/counter.cose",
+          "name": "confirmation.cose",
+          "mediaType": "application/cose",
+          "bytes": 667,
+          "sha256": "f9243b55ae27c4bd97c40a8eced25d9ad717b83e536be5297e7e10e356e13bd1"
+        },
+        {
+          "role": "keys",
+          "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.keys.json",
+          "name": "confirmation-countersigned.keys.json",
+          "mediaType": "application/json",
+          "bytes": 460,
+          "sha256": "cc81db5e40f9b202031a7f22985c246ef1827133a176c01f4e13300e74258033"
+        }
+      ],
+      "tags": [
+        "cose"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-ev-primary",
+      "mode": "binary",
+      "profile": "cose",
+      "descriptor": "corpus/vectors/ctr-ev-primary.vector.json",
+      "descriptorSha256": "31079633616aba72b25c94c65dec3821c53f2c3416f3c6d56c8587d657d6be22",
+      "oracleSha256": "22318760992c6320bc6ec61a9a7ed90b1919369d990b89843c4288e267c0c501",
+      "files": [
+        {
+          "role": "confirmation",
+          "path": "corpus/bytes/primary.cose",
+          "name": "confirmation.cose",
+          "mediaType": "application/cose",
+          "bytes": 667,
+          "sha256": "f7b54e99e8cebba9845c58085c6112cb763392d35545d25e321f0fb0007f52d6"
+        },
+        {
+          "role": "keys",
+          "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.keys.json",
+          "name": "confirmation-countersigned.keys.json",
+          "mediaType": "application/json",
+          "bytes": 460,
+          "sha256": "cc81db5e40f9b202031a7f22985c246ef1827133a176c01f4e13300e74258033"
+        }
+      ],
+      "tags": [
+        "cose"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-ev-valid",
+      "mode": "binary",
+      "profile": "cose",
+      "descriptor": "corpus/vectors/ctr-ev-valid.vector.json",
+      "descriptorSha256": "5049b483b78e9d3e89a4f98a4090da0a31cf297a2706060472dbf8572f4c2b67",
+      "oracleSha256": "2eea4d3c24c02f435f3ba5576a6aaa87144614f1215d46b5f786aa6ede0115d0",
+      "files": [
+        {
+          "role": "confirmation",
+          "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.cose",
+          "name": "confirmation.cose",
+          "mediaType": "application/cose",
+          "bytes": 667,
+          "sha256": "99579fafe2a5078ea7da1ba8374b241208aeee0eac3d5bb271331ec52829fa0e"
+        },
+        {
+          "role": "keys",
+          "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.keys.json",
+          "name": "confirmation-countersigned.keys.json",
+          "mediaType": "application/json",
+          "bytes": 460,
+          "sha256": "cc81db5e40f9b202031a7f22985c246ef1827133a176c01f4e13300e74258033"
+        }
+      ],
+      "tags": [
+        "cose"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-explicit",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-explicit.vector.json",
+      "descriptorSha256": "43f9451ca45b252ba0042e957245d8b5e5dc0886824297e80ba38b5dfe163fea",
+      "oracleSha256": "56effb72ba9746cab595d2bcc80c1c7bc8ffff48259f3f53083306e1c871f6fb",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-explicit.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 785,
+          "sha256": "dd52ac1eac46b40a4091477bd90fc652154c66612d91b7f7e4e2a8942ca929ce"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-external-conflict-reversed",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-external-conflict-reversed.vector.json",
+      "descriptorSha256": "5d9c4106cdd0cf7903eb09ec364edbfd1f1f7ce34e886f7c0a2b72a4f123e04a",
+      "oracleSha256": "2bd8a8c8273ccb71114befaa797e196b517a957422cb35e05c98abb38b23e128",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-external.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 464,
+          "sha256": "93ea1d501295ae55e13fa7fe625db39b97cccc60d16db99f0fbd14dbfb9893da"
+        },
+        {
+          "role": "keys",
+          "path": "corpus/bytes/ctr-external-conflict-reversed.json",
+          "name": "external-keys.json",
+          "mediaType": "application/json",
+          "bytes": 701,
+          "sha256": "2705e005411d7e22aa3d5bd8193ce13469ee0ff39edf2b5a863c58c92378d9f8"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-external-conflict",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-external-conflict.vector.json",
+      "descriptorSha256": "a8eabde8b267213f9ff1fbdb97a8ae84eb286fbe2ee6693693370c1c8557cc07",
+      "oracleSha256": "88e41a13d29c532671412d7d9c313eaa985dadbc5c5f5ad509250d8bbf1b6d32",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-external.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 464,
+          "sha256": "93ea1d501295ae55e13fa7fe625db39b97cccc60d16db99f0fbd14dbfb9893da"
+        },
+        {
+          "role": "keys",
+          "path": "corpus/bytes/ctr-external-conflict.json",
+          "name": "external-keys.json",
+          "mediaType": "application/json",
+          "bytes": 701,
+          "sha256": "3cb32ce113fe246aa21870ed52c73949e0fe7027bedb9d3e81bd4be8155e52d2"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-external",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-external.vector.json",
+      "descriptorSha256": "7c89a93f3f6b6c383eee19720be12958fd8f3de654fc2ad69d2bd0cbe4592353",
+      "oracleSha256": "90f918b07157e11f05974b8ce34c6b0e30bfa6a3dee8ba8db72a8d5d5f91d54a",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-external.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 464,
+          "sha256": "93ea1d501295ae55e13fa7fe625db39b97cccc60d16db99f0fbd14dbfb9893da"
+        },
+        {
+          "role": "keys",
+          "path": "corpus/bytes/external-keys.json",
+          "name": "external-keys.json",
+          "mediaType": "application/json",
+          "bytes": 322,
+          "sha256": "080098bc713f15a5cd6aaff974a62ff9edb3cdc00b45dac8668cfff708ca08d4"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-mismatch",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-mismatch.vector.json",
+      "descriptorSha256": "c59bdec21c536430985fbb47ff91677680b4b2561c28378f2b9c0a90d6ecbf90",
+      "oracleSha256": "a901ebb602fd389527643806285687ff4918d302858a5b097d592b04f470fedb",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-mismatch.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 785,
+          "sha256": "90e1ae14bfaf066ba045b03519f9a175cd6185ee72bd44a4c5d75fcf97102625"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ctr-reverse",
+      "mode": "binary",
+      "profile": "ctr",
+      "descriptor": "corpus/vectors/ctr-reverse.vector.json",
+      "descriptorSha256": "482f81ec47ce2ceac990b6362c3d80c6979d3b17ed23c8bc29cb50a5cb8ba651",
+      "oracleSha256": "54df6fd074d3ba77afc74b38e32483593a961297a7b07d03788bee8bc2b4851f",
+      "files": [
+        {
+          "role": "document",
+          "path": "corpus/bytes/ctr-reverse.json",
+          "name": "record.json",
+          "mediaType": "application/json",
+          "bytes": 1164,
+          "sha256": "85c2d660ebfec57d0f343db1a89b228c88c16bd392b96ac14f2013ad5543bf53"
+        }
+      ],
+      "tags": [
+        "ctr"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "energy-bidirectional",
+      "mode": "binary",
+      "profile": "energy",
+      "descriptor": "corpus/vectors/energy-bidirectional.vector.json",
+      "descriptorSha256": "f1c5a9a7344ee7efc756380e4239b4076ca4092d4a0bfcb81bb29829f8e9ab9d",
+      "oracleSha256": "dd2eace44008c672b77e817806fc712fa29e30e8b6455c70903e9d93eb91d2c5",
+      "files": [
+        {
+          "role": "registers",
+          "path": "corpus/bytes/energy-bidirectional.json",
+          "name": "session.json",
+          "mediaType": "application/json",
+          "bytes": 1281,
+          "sha256": "298e49bcbcb916c46dd76910bf713482a0cb47659f515f0850cd6608858c0014"
+        }
+      ],
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "energy-conflict",
+      "mode": "binary",
+      "profile": "energy",
+      "descriptor": "corpus/vectors/energy-conflict.vector.json",
+      "descriptorSha256": "4f6292cdb51b535b8c6ee5bc2a19dc3593879672f0b15aeac825784d77f2f7b1",
+      "oracleSha256": "641ec4461883a4ba3792a47fd6870490e2978149b8e07d0a0d388d1aa56d41f6",
+      "files": [
+        {
+          "role": "registers",
+          "path": "corpus/bytes/energy-conflict.json",
+          "name": "session.json",
+          "mediaType": "application/json",
+          "bytes": 881,
+          "sha256": "5b935d3d393d2918b85d7fc02f154e21034a320738290058c18d536fa892549c"
+        }
+      ],
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "energy-large",
+      "mode": "binary",
+      "profile": "energy",
+      "descriptor": "corpus/vectors/energy-large.vector.json",
+      "descriptorSha256": "f5e48329dcc89fdaefd3172e99535158f0418ba40f9606895714ca126b7bffd1",
+      "oracleSha256": "c444f768f932a09eb9eada1b0f98441ab24221f72341a87a823726f470a6b251",
+      "files": [
+        {
+          "role": "registers",
+          "path": "corpus/bytes/energy-large.json",
+          "name": "session.json",
+          "mediaType": "application/json",
+          "bytes": 882,
+          "sha256": "6610357c1488ddd4f703708d6c9d10a61c0ca93f0f99ef396cfe0f0ee12413e2"
+        }
+      ],
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "energy-scaled",
+      "mode": "binary",
+      "profile": "energy",
+      "descriptor": "corpus/vectors/energy-scaled.vector.json",
+      "descriptorSha256": "a556798a16136b216c6c75b4de33ff47de8d6d7839c7e647d2304749c4d004be",
+      "oracleSha256": "fa618ad711711bde647fc04c8fdd727b620f175fbf2594f5a00311c6ae515859",
+      "files": [
+        {
+          "role": "registers",
+          "path": "corpus/bytes/energy-scaled.json",
+          "name": "session.json",
+          "mediaType": "application/json",
+          "bytes": 911,
+          "sha256": "d54c9cafbe9badfd11d5b6c499d60bfefc0d30eab6e5debc3c591ef696ed45bf"
+        }
+      ],
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512-classical",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-classical.vector.json",
+      "descriptorSha256": "dbc1533d7bbdc0de90c8832258eb47809128635b7bcdcb864ba9b8cbf18e35c1",
+      "oracleSha256": "6bf2c4b8e990135f1b578f44287377a7830b07aaf277432f47d8438f5ac2077a",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512-classical.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 37528,
+          "sha256": "8b806337873ad0e257efbd16e3a31defc9a5f9d53c0b758a9ccbd453e07ab0ce"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512-path",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-path.vector.json",
+      "descriptorSha256": "59137359dce27156cd197a256f6182bc089842d29a4aa7024dd3807b2b4205e5",
+      "oracleSha256": "7e8df5dcbfc92d15a5413aac6bd3fbf48ee123a19235798557e1dcc4b7146ad5",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512-path.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 37528,
+          "sha256": "f56eb80f93575c6971207de39c0b39d21ef621b664da70c743413236e8e26218"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512-pq",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-pq.vector.json",
+      "descriptorSha256": "fe68e2ad73d351be04f059edcb736c4bc970387d0f39ea7d586e7986f766ac5c",
+      "oracleSha256": "a6386afd118024e111566ac021281597c456a27d1b45993ffedc68561525e6a6",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512-pq.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 37528,
+          "sha256": "c047526f4440890a7a333c6eb082bd71e89ae1acd71ee9665b702986e743b15b"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512-publication",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-publication.vector.json",
+      "descriptorSha256": "286ba65accda07acdc39ffe8b59b153c06cb1d5dc1f0d2d23b834b434addd874",
+      "oracleSha256": "60e7a53c72251466d16dafc97c3c208a025272c29c2d8570c39d67c43f049342",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512-publication.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 29855,
+          "sha256": "86fc7a0ab4c33956984b2c5c5b48d2c904424706a00ac217bb2768f9081d51a8"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512-quorum",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-quorum.vector.json",
+      "descriptorSha256": "cdb1ba8276931098297579904a9d4fdf053d9250e00bc5372bd2ef10eadb970b",
+      "oracleSha256": "4dcfced2a2d9ad253e83b49ab63f7a4e2466f62764809c37bf718d6d384422f5",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 37528,
+          "sha256": "ca8fee1a0df85064cd91ee1ceaa6f833751ed5c7e51d16d23330b75b1d1f4dbe"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa44-ed25519-sha512",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512.vector.json",
+      "descriptorSha256": "0babc52df82cbb34ae1aff13adc1518902825b99a59c4bc7e7ac13e54711d9a7",
+      "oracleSha256": "ac6182d0abf296ffbb80da5b2325620b3843f495bc05e025c3ca9597a27a4dc6",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa44-ed25519-sha512.chargy",
+          "name": "MLDSA44-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 37528,
+          "sha256": "ca8fee1a0df85064cd91ee1ceaa6f833751ed5c7e51d16d23330b75b1d1f4dbe"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ecdsa-p384-sha512-classical",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512-classical.vector.json",
+      "descriptorSha256": "892cd86aaf2df944997eb97a4c4c851716d18dc32ea3e5703410f1180238c0f8",
+      "oracleSha256": "10dc3b96c80b01ca5887a4e3e8a543a7aae42d5db1df0c3b04da31d21b5c6592",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ecdsa-p384-sha512-classical.chargy",
+          "name": "MLDSA65-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41890,
+          "sha256": "782e4426fd5581ae6f52ca5ad9a6e19eaf2be65258029c7d89f58cd6bc51a2c7"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ecdsa-p384-sha512-pq",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512-pq.vector.json",
+      "descriptorSha256": "c60b131d3d4eb157072a8a9a23553d7dcc416c7d0f3b926a0998f21e2cf1ee46",
+      "oracleSha256": "25660058e1b0df8ef90b2e44c7ddc40231a0ee1047db9cd21050a4eb056e4447",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ecdsa-p384-sha512-pq.chargy",
+          "name": "MLDSA65-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41890,
+          "sha256": "2d0587c76cf78f2b03db526e91ff2fb36f46daa477de5a7047ea84576097a254"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ecdsa-p384-sha512",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512.vector.json",
+      "descriptorSha256": "65eed7cac0af4925a163fca9d419ea238b9e2f81c7f286ad185866beed2cd684",
+      "oracleSha256": "2e46352dbb517828ea0235cb574d20055beb8b8f89785ca7bc11e5f5a827fa7b",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ecdsa-p384-sha512.chargy",
+          "name": "MLDSA65-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41890,
+          "sha256": "d5353d3389c08c46d7393623988b8a98f64e57c924eb6d2a8c74e443a19d6163"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ed25519-sha512-classical",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512-classical.vector.json",
+      "descriptorSha256": "d3a97a0ccbe5bba3774c84faf4907dbbce046d8478bb2ec5c97431ea28250cac",
+      "oracleSha256": "a1c441acb008ba969de66c2cad01db72a77868529290aa5cb1e21a08a8814b6f",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ed25519-sha512-classical.chargy",
+          "name": "MLDSA65-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41616,
+          "sha256": "86162b3749fb6d7b085634e26ca82e3ead3957194a1e18e5a75b91ed0465dc0f"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ed25519-sha512-pq",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512-pq.vector.json",
+      "descriptorSha256": "680f8fa6849019bb1c0d8ab3c7df3e538118928123d094323bf27ad69026abb9",
+      "oracleSha256": "12d56b7bd13811ad09d6582c01b29084825632b68c37bfc5fc47a0aa029ffdb8",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ed25519-sha512-pq.chargy",
+          "name": "MLDSA65-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41616,
+          "sha256": "3db7b84999cec530b02a7102c4dd7e1256b1dfcdd7257fd76cf9d71d3ad6c119"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa65-ed25519-sha512",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512.vector.json",
+      "descriptorSha256": "697faf29e113f16a49ab7a24060e65324c6d67c93215dd7afca9dc2866ec3a63",
+      "oracleSha256": "de641750f3eef3a607a64a028fa0b2ff2ec7d8a8330cde46511b9b47fc70183e",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa65-ed25519-sha512.chargy",
+          "name": "MLDSA65-Ed25519-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 41616,
+          "sha256": "b3bb90301c96b4189113141aec9beff7e24152b27f76d75fa2c70c2c51445903"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ecdsa-p384-sha512-classical",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512-classical.vector.json",
+      "descriptorSha256": "46c7a55acd1a801e4210e893123ec87baab55082a6652fdec48935b9969962d2",
+      "oracleSha256": "8ff2a87e1f66b0a07cfccf8995a3396a5d951fd147b5e35240dcae539a077131",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ecdsa-p384-sha512-classical.chargy",
+          "name": "MLDSA87-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47118,
+          "sha256": "7dddb02605b70d12986e0330457e3a6ea5a043b2ce69da9bdd6e2f7a10829694"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ecdsa-p384-sha512-pq",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512-pq.vector.json",
+      "descriptorSha256": "c1967052871cefba6be82085f9fde674975019c21d2ce8e0a4f3e1fdc073d7c5",
+      "oracleSha256": "a57e58615169c394915e59ff007da02c4896f85b69d4808d0ddcae57c3894efc",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ecdsa-p384-sha512-pq.chargy",
+          "name": "MLDSA87-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47118,
+          "sha256": "c18c2b1c8b86a2416f24fc09e7cefe66019acbe58d62cb26c29b367fabba7f3a"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ecdsa-p384-sha512",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512.vector.json",
+      "descriptorSha256": "de0baec0d7ffb920318761b5e851e6ccc78c1c8b3063a9240e40120b7bab7f1b",
+      "oracleSha256": "32a817ab773c9089aeb431f1911695d8f8940c4de9859173276e844672268187",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ecdsa-p384-sha512.chargy",
+          "name": "MLDSA87-ECDSA-P384-SHA512.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47118,
+          "sha256": "6eeac4ab52ec158099e99df0b1ff8ca0909113eaebe00ce7da95f2744b2fd4b5"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ed448-shake256-classical",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256-classical.vector.json",
+      "descriptorSha256": "80f45336bec6a935578016551a4bdb50d2b0be4dc8e5e43f2e0da410f6140a51",
+      "oracleSha256": "323da3293f73bbc8b20be3ff8ce6b6872a4ee8ee2c9cd1a52433e2634072c32b",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ed448-shake256-classical.chargy",
+          "name": "MLDSA87-Ed448-SHAKE256.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47032,
+          "sha256": "bd3ea3d754ac7265366ba46e58a2c0112d49bbcee09dd0f81cf7c875a71088bd"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ed448-shake256-pq",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256-pq.vector.json",
+      "descriptorSha256": "aed0916ba5f5f07c6dd54a7da8bcca72d74bcb5836049f27a51a3af1e572816c",
+      "oracleSha256": "388be3a03bee972603b5f3b0dee327ea4ad334d7a077fc931dba3a3500224afc",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ed448-shake256-pq.chargy",
+          "name": "MLDSA87-Ed448-SHAKE256.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47032,
+          "sha256": "0b34b4334df47ed568b61dd10c8dac654940851c960f8b329d6bd97936a2fc3a"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "hybrid-mldsa87-ed448-shake256",
+      "mode": "binary",
+      "profile": "composite",
+      "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256.vector.json",
+      "descriptorSha256": "c195c2a4358bbf07a42c219b855674d20fc30c11afbf1d1f0d1621e5179bea86",
+      "oracleSha256": "58f296b0cda7e7adaa7578d7289e53ca9710907d4658d529ecd1ed41d6ab2225",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/hybrid-mldsa87-ed448-shake256.chargy",
+          "name": "MLDSA87-Ed448-SHAKE256.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 47032,
+          "sha256": "c2466b1bc8f1222f3a54a6c082557b4da596bda8f79bb01f199cb36d25585fd8"
+        }
+      ],
+      "tags": [
+        "composite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-invalid-der",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-invalid-der.vector.json",
+      "descriptorSha256": "35afd15bfe34e15e509f21985c749c29e320cf1b69bbf39449ff6ffb4065ffef",
+      "oracleSha256": "eb4c8407d18cff4acebb3675b9e04ddf070634813447a274a77f94ae8e0364aa",
+      "files": [
+        {
+          "role": "record",
+          "name": "OCMF-Testdata-01.ocmf",
+          "path": "corpus/bytes/ocmf-invalid-der.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 507,
+          "sha256": "47c46c6051166afb8f3e087d24f9582492daad0aaddb0378371bc0a1156b0310"
+        },
+        {
+          "role": "key",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "cb0deec74f09b29a8a54b93507dd1c82e399d596f39f42144519e32603fba046"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-no-key",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-no-key.vector.json",
+      "descriptorSha256": "f171172083ad1036c5e351a33b2f05a527dad0adfd04a0383a3a2d20944d2bae",
+      "oracleSha256": "d9f32c8b61ffd729deecd9d7636ac86f184d3db2740395aebcc94107643ad430",
+      "files": [
+        {
+          "role": "record",
+          "name": "OCMF-Testdata-01.ocmf",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 507,
+          "sha256": "f7be535e9276daf940285626867166e601eb4a9261e13e8f83bbb6747d2b365d"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-p256-01-changed-reading",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-p256-01-changed-reading.vector.json",
+      "descriptorSha256": "8223798a16c2c8536019539bb90533b5c2847c582d8ea1261a034f0ba2ba5939",
+      "oracleSha256": "3dbe1987d56f8b77d4de195fb07b596ce13c285128ba31da7602f4e733ca7ee9",
+      "files": [
+        {
+          "role": "record",
+          "name": "OCMF-Testdata-01.ocmf",
+          "path": "corpus/bytes/ocmf-p256-01-changed-reading.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 507,
+          "sha256": "7a26c0717ef146b497e03101163cc1f71a393ee106869aab6a0c51cad78fad57"
+        },
+        {
+          "role": "key",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "cb0deec74f09b29a8a54b93507dd1c82e399d596f39f42144519e32603fba046"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-p256-01-valid",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-p256-01-valid.vector.json",
+      "descriptorSha256": "3a2ffa2f6c99bcaeb4c87bd1602641c593215f5303689b3338f54dcca27d545d",
+      "oracleSha256": "8b33ae5c72d6105fe0ec020e836e1d25727715b81db2ab26fde6e321c2655ac4",
+      "files": [
+        {
+          "role": "record",
+          "name": "OCMF-Testdata-01.ocmf",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 507,
+          "sha256": "f7be535e9276daf940285626867166e601eb4a9261e13e8f83bbb6747d2b365d"
+        },
+        {
+          "role": "key",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "cb0deec74f09b29a8a54b93507dd1c82e399d596f39f42144519e32603fba046"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-space-changed",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-space-changed.vector.json",
+      "descriptorSha256": "ebcaa88b34b473b793945024e0bfaa5146379631cf3275206a35a20da7778427",
+      "oracleSha256": "5fead2c2e662b11b710d308347f103a50b9404f0d41f750c25e19885fd49c044",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/space-change.ocmf",
+          "name": "OCMF-Testdata-01.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 511,
+          "sha256": "be9332241f2b91473b96afb38c3778d539eab7ff895daf3657324b3a5c2be654"
+        },
+        {
+          "role": "key",
+          "path": "corpus/bytes/test-publicKey.txt",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "4422571637331144796a227cb1314de0724fadd67027b2706e75ee0018841e55"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-space",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-space.vector.json",
+      "descriptorSha256": "9f4bd0edbe7d48929572134e839d9c76835d74f13c1f8262d3171ff5076a20a3",
+      "oracleSha256": "723958ac13ebd7cd5b67775f1907b97b20e45d7fc309b792a5ff263aafcdcb32",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/space.ocmf",
+          "name": "OCMF-Testdata-01.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 510,
+          "sha256": "682c1652be72a17a37e6bac3aaa2f8d42cfd3c122e517765f02fef174addd209"
+        },
+        {
+          "role": "key",
+          "path": "corpus/bytes/test-publicKey.txt",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "4422571637331144796a227cb1314de0724fadd67027b2706e75ee0018841e55"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "ocmf-wrong-key",
+      "mode": "binary",
+      "profile": "ocmf",
+      "descriptor": "corpus/vectors/ocmf-wrong-key.vector.json",
+      "descriptorSha256": "76e51b6ff48ec7217c717d5fac10bed4ed601aedf438c36e60ff1d353e1ba4ed",
+      "oracleSha256": "b0aebcb3cc5297c9b205bfb996adeb92b850089824a219c5b93b07e8f08ba707",
+      "files": [
+        {
+          "role": "record",
+          "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01.ocmf",
+          "name": "OCMF-Testdata-01.ocmf",
+          "mediaType": "application/ocmf",
+          "bytes": 507,
+          "sha256": "f7be535e9276daf940285626867166e601eb4a9261e13e8f83bbb6747d2b365d"
+        },
+        {
+          "role": "key",
+          "path": "corpus/bytes/test-publicKey.txt",
+          "name": "OCMF-Testdata-01_publicKey.txt",
+          "mediaType": "text/plain",
+          "bytes": 183,
+          "sha256": "4422571637331144796a227cb1314de0724fadd67027b2706e75ee0018841e55"
+        }
+      ],
+      "tags": [
+        "ocmf"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p256-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p256-bad.vector.json",
+      "descriptorSha256": "49d05b0efd693ed1863e34c97215d1daeb2310a52c10ef267ea4cbae471669f2",
+      "oracleSha256": "2a1de40154d70f3e1fb42eaf79da8f2d478acafe975e849ebba0891fa44fe39a",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p256-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 401,
+          "sha256": "ce65e3a50a9ae32b82ff3b4c5cedbbd1c11ddd32d2ef65209fd093804fa7d8eb"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p256",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p256.vector.json",
+      "descriptorSha256": "23bfc6d9aa6f1b56a68450131fcac3f4bce275812fab12a586e060174df00933",
+      "oracleSha256": "2bba47dd184fdb8eb60d8c13ccf1feda6cc35d293809b2d5cdc29bb3975523c4",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p256.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 401,
+          "sha256": "7341d2caa69fd0da835529fa173fc63cc7a0791925ce1592071a00c6bc48ca87"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p384-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p384-bad.vector.json",
+      "descriptorSha256": "c523d5d5e28d911e4fa94b842c3af7c991e0f3bacee30d094a82a3fdd2180130",
+      "oracleSha256": "49e17e49222469e3246e46ec3794a42be7dfe7fcf8ffd2fc42c1469df7e5e510",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p384-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 531,
+          "sha256": "20ed931a1e205a09167a4077d0a2d95212f713fcf29d3a5420e981a24f274b27"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p384",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p384.vector.json",
+      "descriptorSha256": "9e4faaa47589d937f51792020f1c5e121b0763824ac15cc910f50b148cb696a4",
+      "oracleSha256": "9b0632326881894246f727d39ea793d1e0bb99e9cc506dd3d5dbebd14b178fc4",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p384.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 531,
+          "sha256": "81a7d22985f4a910622e69cc2d5164a73853e0bb592ac055956492330da9e475"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p521-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p521-bad.vector.json",
+      "descriptorSha256": "ce92a40aefb2c4ddde3dd75ab0189bb9acae04891e3adce385d62dd6dcf1a789",
+      "oracleSha256": "d1e7cef992272a4cea2377f53f29dc0a074e03f91c62faa7a6488c50e708383e",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p521-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 671,
+          "sha256": "2ef63fcf3b9c381bf622f7a6e4d6a23adeadd906b0595429d44c8b16146a0730"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ecdsa-p521",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ecdsa-p521.vector.json",
+      "descriptorSha256": "60bb7bb85d576d06da248cba2338225e753e89c17da8fe6fc533c6c2ad0f16b0",
+      "oracleSha256": "a8372f346d2afce9e5104d23afe0f8b0c4b63eb3d71b3b60d7207962d68748a0",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ecdsa-p521.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 671,
+          "sha256": "423491c72a1fc014a496f914aacedd7319dff163308585537bcb1ab76114d9e3"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519-bad.vector.json",
+      "descriptorSha256": "08b1fe0813f3031847f2e2b3135be3b66db49d491cc9528f882ecb6b50d34ed8",
+      "oracleSha256": "6fac7b85c2695936df752af622731206339ef507f7ef4fc38b0b8a7313ba3758",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 318,
+          "sha256": "8f65c95a5f82bbe9fc18bba8e09efabc01c849947168777e17c62dd9f3a02a0d"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519.vector.json",
+      "descriptorSha256": "aace7112d93d3b97465f897497b6605fbeed5c0c4e06df54b1602b289b79ff84",
+      "oracleSha256": "29a441aed5ed59cde521f886fc9b72e595600874b3e5fe87172f40d55a8dbe6b",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 318,
+          "sha256": "94693b5690c913e864294c930e54942ff448391095c4dfbd95837a23ebdc1ea2"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519ctx-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519ctx-bad.vector.json",
+      "descriptorSha256": "ddb35535389e6feaf600fe8ec9a6afc93faf518a5cd42a5be5b12a8f45520f89",
+      "oracleSha256": "ff69402687c3972dccd839335b71ac47430395fbfae96e62c963c48fbd34f982",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519ctx-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 333,
+          "sha256": "fefc9aeab7c415e29705109b26e37856926bf6f2c7c98e0c3d10d0d8ed37d808"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519ctx",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519ctx.vector.json",
+      "descriptorSha256": "52e4a41e849925c36474b625d8b5ed16e9ff9f9ac640f78a7d9965d95933cc55",
+      "oracleSha256": "7e818b4b1146a7cd495be733ff1e771bdac346711b8b8e4d83eb4b6792ae6f47",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519ctx.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 333,
+          "sha256": "ab92a1737a0ce521e425d5a8bd0059caf522127c23e8c08c37588e06e4a7d4a6"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519ph-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519ph-bad.vector.json",
+      "descriptorSha256": "6bc73c412776e73de81d1128a9b6d112dfd772c2f9dbcf327ff250510d0742f7",
+      "oracleSha256": "9e44ca43fde7549b46e52292a5485d78e27809805d105c1751e8b65d4d562288",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519ph-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 320,
+          "sha256": "dfcdec526a331c278d2138f52d138f7d14f8502b051878b6f4794da66446b154"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed25519ph",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed25519ph.vector.json",
+      "descriptorSha256": "59867e793f20f9a05cdb7671d84990bc0a4a9d0e30eb81c1c47811f993a94a93",
+      "oracleSha256": "a56c4a170d138f651cd6740f0d72c082d0d0370fe445b0bd753a6737a0398f78",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed25519ph.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 320,
+          "sha256": "b50e9d42b05c66f08ccd8e53f51b70f212a0fff08d94f43b81bcba6d41047dc1"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed448-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed448-bad.vector.json",
+      "descriptorSha256": "7b85d7e143fd91ae6852fff6bcb791b69e951c8f3b970e94dc565e5ca7980194",
+      "oracleSha256": "391c4365c2f3a0f2e744f1fa35f7917eea1779d682bd4a8fdfa785cb24623f9d",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed448-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 466,
+          "sha256": "6c129d87da43a673e6143063225faa386ecc00065acc80507a026837d5dc9181"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed448",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed448.vector.json",
+      "descriptorSha256": "edcea16a090e8baa9a77450211e1d7fa720a4209891c688f80922144a98f62fd",
+      "oracleSha256": "fe4f6412d4b3b58af38cb9eb00c2fce0ba8332b07e2931fb3b995cd81575f8d3",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed448.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 466,
+          "sha256": "88f0ce3d7d0d4c7f301c83f7b4c8b5b604d4c442a2cba2376169ea59be9ce796"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed448ph-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed448ph-bad.vector.json",
+      "descriptorSha256": "46c5fc206c5f6debfeed6091170edb43d702ee14ab303be33950d0f7004ab966",
+      "oracleSha256": "1fd8996b3bd581f47203cb9c2f2d17165b617ac4b594285562df8ab4c08b6643",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed448ph-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 468,
+          "sha256": "4fcfa78e0dfac5787215b025233b64ecc3b2c21df1687829b9f3de533d6f3b00"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ed448ph",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ed448ph.vector.json",
+      "descriptorSha256": "3aea4aa01035713eb04d574e3773dcb04a5d5a550cdd198ad2af1f3a8caac9df",
+      "oracleSha256": "b60f1dbc4f5d07c00afea48d8148470de203bc806958a362d87b3fd2853ac0c3",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ed448ph.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 468,
+          "sha256": "62c4e7399823a612e252ac6bf9f956b41ad57f5a953b03f66c77215de0a85003"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-44-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-44-bad.vector.json",
+      "descriptorSha256": "91dc6e960f12201e600db356b59a78b7d9bc24e6a127b7300a875146f953368c",
+      "oracleSha256": "785b7ad72a9b22f86212132c310bee03a216052ccbe27b45317f143a37125960",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-44-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 7592,
+          "sha256": "5806746f2a2fcdee26d475d4bb0f326ff0b719a8977bf721ced43ae42340e9b7"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-44",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-44.vector.json",
+      "descriptorSha256": "7bf95a785bc3f94ee8985c40ab4e308aff77f182268956e817476bab0a692242",
+      "oracleSha256": "ff91e2cbae92252c74c1d7c26c17bf1c21a844224dd63729da71018555c816e7",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-44.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 7592,
+          "sha256": "4c88bdd957d047164fc18c9fbe1b9f849c764ef5a6d3aa6600b4ba8076348319"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-65-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-65-bad.vector.json",
+      "descriptorSha256": "26f00e7f67f912818ab0340603ce305ea4c24e1510e259401afa9f4eae34cbd8",
+      "oracleSha256": "be005eb40b70b15888e6b1ca4861e11319592f29142f5a42523dabe7305d8173",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-65-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 10650,
+          "sha256": "e79b1a6038f28f6d6c9f1900adc5de7578f080ac26564be2e4b2cd9040d05c55"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-65",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-65.vector.json",
+      "descriptorSha256": "46038fd08a113e394adcff07a2a3a7582848d92e3a4d272452752577cdb559b2",
+      "oracleSha256": "396df16671a33152873a544125f3c78494af3db8031ba3d30657bcc9999a56a9",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-65.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 10650,
+          "sha256": "06bed8a036035e82fde4b6efde35b0ab3e359d0975c13aba2832ba8850ce86df"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-87-bad",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-87-bad.vector.json",
+      "descriptorSha256": "2a8f837b687df40cce534337cc3345112e50750c94dda63063ff4f21223dcaad",
+      "oracleSha256": "a64e4b104f0c8c951d2a97d35389983719f2625d6a41fd1fd8829dac928f1a89",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-87-bad.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 14566,
+          "sha256": "8da0c487385af9bb6115f0bdb2ab099dca9c4b49569fc23afb103029e6c2343d"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "suite-ml-dsa-87",
+      "mode": "binary",
+      "profile": "suite",
+      "descriptor": "corpus/vectors/suite-ml-dsa-87.vector.json",
+      "descriptorSha256": "c597ae70aceb84721e48ecf4ac1b98655968b4d9b1599a306d8667739653b895",
+      "oracleSha256": "7f3f4dcda4fca9d3189666df8c4dfef56029e591e65262670647f36a725b217c",
+      "files": [
+        {
+          "role": "suite",
+          "path": "corpus/bytes/suite-ml-dsa-87.json",
+          "name": "suite.json",
+          "mediaType": "application/json",
+          "bytes": 14566,
+          "sha256": "4f3af106483b965b589107bdc3384d939ca9aa0cd6dc15abda9431b1814aff2f"
+        }
+      ],
+      "tags": [
+        "suite"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "trust-current",
+      "mode": "binary",
+      "profile": "trust",
+      "descriptor": "corpus/vectors/trust-current.vector.json",
+      "descriptorSha256": "8b9e783a72f660014d89a86472c6564e524cd64b0897ba0bbc889428f9da3cb6",
+      "oracleSha256": "3a9b6e80e3c98919352b3307e8e287a6186af273beb67d580ea8d069b5787938",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/historical-session.chargy",
+          "name": "historical-session.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 27244,
+          "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+        }
+      ],
+      "tags": [
+        "trust"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "trust-expired",
+      "mode": "binary",
+      "profile": "trust",
+      "descriptor": "corpus/vectors/trust-expired.vector.json",
+      "descriptorSha256": "26e5a4dca1d925a4eecd45abdf4980859cac7f185b6691def5ac5f22428cfa72",
+      "oracleSha256": "2560f28662f57a2bd0b8e19ea314752f50dc2faf1e5a0a5c79b1e403db4928f4",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/historical-session.chargy",
+          "name": "historical-session.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 27244,
+          "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+        }
+      ],
+      "tags": [
+        "trust"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "trust-historical",
+      "mode": "binary",
+      "profile": "trust",
+      "descriptor": "corpus/vectors/trust-historical.vector.json",
+      "descriptorSha256": "5e837a79fd8b0e5bbace7b455fd08a357ba424cbd378207fa9d2466e749b3097",
+      "oracleSha256": "955d201a72c0a5a752b4a620fc2d8ea5926020691e9639343212d7b7bb13f0d8",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/historical-session.chargy",
+          "name": "historical-session.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 27244,
+          "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+        }
+      ],
+      "tags": [
+        "trust"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "trust-published",
+      "mode": "binary",
+      "profile": "trust",
+      "descriptor": "corpus/vectors/trust-published.vector.json",
+      "descriptorSha256": "725953cd90994647541667a24bffce407b8b592b6b8ee93f14b26b21c5838536",
+      "oracleSha256": "ff15843100ad747861c0c449037897dd1a1a5d6ffe74aaa3ef4129eb1a131acd",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/historical-session.chargy",
+          "name": "historical-session.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 27244,
+          "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+        }
+      ],
+      "tags": [
+        "trust"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "trust-wrong-anchor",
+      "mode": "binary",
+      "profile": "trust",
+      "descriptor": "corpus/vectors/trust-wrong-anchor.vector.json",
+      "descriptorSha256": "09783df0ab6d129087b300aceee172e6c0d3a9503b24002e10dbc9fcd454f883",
+      "oracleSha256": "c2472b1216a271a83b2433880ea4898dc6ed771ef563b4d8d3e850e8fe14e4e2",
+      "files": [
+        {
+          "role": "record",
+          "path": "corpus/bytes/historical-session.chargy",
+          "name": "historical-session.chargy",
+          "mediaType": "application/chargy",
+          "bytes": 27244,
+          "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+        }
+      ],
+      "tags": [
+        "trust"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-exchanged",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-exchanged.vector.json",
+      "descriptorSha256": "9947466f3703af0bf4e03c0403e40ffcbf6667b3796af489d8c9f236793c8a65",
+      "oracleSha256": "8f0d960a12011c0a593703221699ac732f01ad8529949a51ca801673dbfa7a5b",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-exchanged.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16282,
+          "sha256": "f5cc150e1800a3a212d0bfe011c3af789d942549ea81064faa35ca7469afd4a9"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-input",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-input.vector.json",
+      "descriptorSha256": "049c7a24a5a477c21b8125b1f2e768e432b4eb9d7d99fa2f079cba2cb35caac1",
+      "oracleSha256": "1e20dce5fc1f201d458722a5e69d86f1bc2b6ad8a1414e084deee6fcdd79c31b",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-input.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16520,
+          "sha256": "ac3c9db75ddb29c68ce3aedf0bbb80b594a3ddd4d290523294b8459a6c7866bc"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-log",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-log.vector.json",
+      "descriptorSha256": "2d2dc2843c1b04dee6989390a7787668e9f4311fb38f9edd041305bf56e4df77",
+      "oracleSha256": "158fe91780fe75e0d5fada07bdd47cd7d8caab47bfa674b36db950898a5ba8c1",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-log.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16800,
+          "sha256": "261732a8489cb2e34d59eca5e2607748f5bb4ac643cd01e1f64881cc1bb2c20f"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-missing",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-missing.vector.json",
+      "descriptorSha256": "e52e34833926e2117d3b90d11bfbdc806d34fe83117aa82362927cdd82a5b5b1",
+      "oracleSha256": "2bbe8426d02758226f43078efef3b94d1bc6d1f8acac2d6e957c260f9b724e19",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-missing.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 14808,
+          "sha256": "cbfdf86dda0ddf90707a9ba2e74729b4774faa83186f26ea07d4819555de52d0"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-negative",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-negative.vector.json",
+      "descriptorSha256": "fb9bea4dc22daa5148867bd6c7a5fb6dd92a9c434997371c60d316d7790e23a1",
+      "oracleSha256": "17762424146d5330f7e84bfbbbea08024be278fbf88c6929bc547eb220d47387",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-negative.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16076,
+          "sha256": "0e7d6c92025211ac627e912425eba6b28f8f064a3127d39a61a6031a9bc87339"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-policy",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-policy.vector.json",
+      "descriptorSha256": "9cd0aca8cc570e28d9e7968a1ac3b18be89fbd41acf0779df2429a42d49162b8",
+      "oracleSha256": "6a63046bba2302c1467b319e0239b1e7ced0e09866d4fb5b78b8c35b3cccf7f0",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-valid.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16520,
+          "sha256": "4b04b9b2a4950a0fb049cfe5bccf2ba33d8f8731873e0bff64a206ca56f4cb60"
+        }
+      ],
+      "tags": [
+        "audit"
+      ]
+    },
+    {
+      "kind": "reference",
+      "id": "vep-valid",
+      "mode": "binary",
+      "profile": "audit",
+      "descriptor": "corpus/vectors/vep-valid.vector.json",
+      "descriptorSha256": "36fa6bf7cf966fd72c1b06c486392f82f00d793febe720ed275ed56f3cddaaa2",
+      "oracleSha256": "5ef4c616ae159931c0621d0542ef68a4e5669b0ddb9391b83914cc384d0395fb",
+      "files": [
+        {
+          "role": "archive",
+          "path": "corpus/bytes/vep-valid.vep",
+          "name": "session.vep",
+          "mediaType": "application/octet-stream",
+          "bytes": 16520,
+          "sha256": "4b04b9b2a4950a0fb049cfe5bccf2ba33d8f8731873e0bff64a206ca56f4cb60"
+        }
+      ],
+      "tags": [
+        "audit"
       ]
     }
   ]

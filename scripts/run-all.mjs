@@ -18,8 +18,8 @@
 //
 // Exit code: that of compare/compare.mjs (0 = all platforms conform).
 
-import { execFileSync, spawnSync } from "node:child_process";
-import { existsSync, rmSync, mkdirSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { rmSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
@@ -28,6 +28,8 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 
 const { values } = parseArgs({
     options: {
+        reference: { type:"boolean" },
+        differential: { type:"boolean" },
         quick:  { type: "boolean", default: false },
         setup:  { type: "boolean", default: false },
         only:   { type: "string" },
@@ -48,11 +50,20 @@ function run(command, args, cwd = root) {
         throw new Error(`${command} ${args.join(" ")} failed with exit code ${result.status}`);
 }
 
+if([values.reference,values.differential,values.quick,values.only].filter(Boolean).length>1)
+    throw Error("Choose one run mode");
+if(values.reference || values.differential) {
+    run(process.execPath,["corpus/build-manifest.mjs"]);
+    run(process.execPath,["--test","compare/reference.test.mjs"]);
+    const suite=spawnSync(process.execPath,["scripts/reference.mjs",...(values.reference?["--isolated"]:[])],{cwd:root,stdio:"inherit"});
+    process.exit(suite.status??2);
+}
+
 // --- Setup -----------------------------------------------------------------------
 
 if (values.setup) {
 
-    run(npm, [ "install", "--no-audit", "--no-fund" ]);
+    run(npm, [ "ci", "--no-audit", "--no-fund" ]);
     run(npx, [ "playwright", "install", "chromium", "webkit", "firefox" ]);
 
     // ChargyCore.TS: its dist/ is what the reference runs.
@@ -91,9 +102,12 @@ const platforms = [
 ];
 
 const only = values.only?.split(",").map(name => name.trim());
+if (only?.some(name => !platforms.some(p => p.name === name)))
+    throw new Error("Unknown platform in --only " + values.only);
 
 if (!values.keep) {
-    rmSync(join(root, "results"), { recursive: true, force: true });
+    for (const { name } of platforms)
+        rmSync(join(root, "results", name+".json"), { force: true });
     mkdirSync(join(root, "results"), { recursive: true });
 }
 
@@ -118,7 +132,14 @@ for (const platform of platforms) {
 
 const compare = spawnSync(process.execPath, [ "compare/compare.mjs" ], { cwd: root, stdio: "inherit" });
 
+let referenceStatus=0;
+if (!only && !values.quick) {
+    try {
+        run(process.execPath,["--test","compare/reference.test.mjs"]);
+        referenceStatus=spawnSync(process.execPath,["scripts/reference.mjs","--all-engines"],{cwd:root,stdio:"inherit"}).status??2;
+    } catch { failures.push("reference"); }
+}
 if (failures.length > 0)
     console.error(`\nRunners that did not finish: ${failures.join(", ")}`);
 
-process.exit(failures.length > 0 ? 2 : compare.status ?? 1);
+process.exit(failures.length > 0 ? 2 : Math.max(referenceStatus,compare.status??1));

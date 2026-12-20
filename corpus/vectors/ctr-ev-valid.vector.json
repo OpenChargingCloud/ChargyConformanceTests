@@ -1,0 +1,40 @@
+{
+  "id": "ctr-ev-valid",
+  "profile": "cose",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 CTR-EV fixture",
+  "reason": "CounterSignatureV2 binds the original primary signature.",
+  "keyOrigin": "Public test COSE keys by role",
+  "derivation": "Sign1 and CounterSignatureV2 CBOR structures, protected headers [2,6),[9,13), empty AAD, payload [83,601), counter [16,80), EV [603,667).",
+  "algorithm": "ES256 / P-256 SHA-256 / fixed 32+32 / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "confirmation",
+      "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.cose",
+      "name": "confirmation.cose",
+      "mediaType": "application/cose",
+      "bytes": 667,
+      "sha256": "99579fafe2a5078ea7da1ba8374b241208aeee0eac3d5bb271331ec52829fa0e"
+    },
+    {
+      "role": "keys",
+      "path": "libs/ChargyCore.TS/tests/fixtures/CTR-EV/confirmation-countersigned.keys.json",
+      "name": "confirmation-countersigned.keys.json",
+      "mediaType": "application/json",
+      "bytes": 460,
+      "sha256": "cc81db5e40f9b202031a7f22985c246ef1827133a176c01f4e13300e74258033"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-ev-valid.json"
+}

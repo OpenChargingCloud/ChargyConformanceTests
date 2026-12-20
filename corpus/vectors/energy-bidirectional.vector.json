@@ -1,0 +1,32 @@
+{
+  "id": "energy-bidirectional",
+  "profile": "energy",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic unsigned unit tests",
+  "reason": "Check energy-bidirectional without rounding or netting.",
+  "keyOrigin": "none, arithmetic only",
+  "derivation": "Decimal strings, scale applied once, 1 Wh = 3600 J. DLMS code 30 requires Wh.",
+  "algorithm": "No signature. Exact integer arithmetic.",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "registers",
+      "path": "corpus/bytes/energy-bidirectional.json",
+      "name": "session.json",
+      "mediaType": "application/json",
+      "bytes": 1281,
+      "sha256": "298e49bcbcb916c46dd76910bf713482a0cb47659f515f0850cd6608858c0014"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/energy-bidirectional.json"
+}

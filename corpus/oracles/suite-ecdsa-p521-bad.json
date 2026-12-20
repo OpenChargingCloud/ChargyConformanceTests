@@ -1,0 +1,13 @@
+{
+  "id": "suite-ecdsa-p521-bad",
+  "steps": {
+    "algorithm": "ECDSA-P521",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "36f236b4feea72a402a415521e5454daaa3ef45ae5c2048c8be78a1d134b1533",
+    "signatureSha256": "9ef6a88216bf5362438e054076ffe1915b967d17a9b666bc5de5de80a4f1c027"
+  },
+  "semantic": {
+    "verified": false
+  }
+}

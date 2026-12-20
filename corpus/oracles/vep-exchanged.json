@@ -1,0 +1,52 @@
+{
+  "id": "vep-exchanged",
+  "steps": {
+    "manifest": {
+      "spkiSha256": "7d09d470f579ec36b1fd764183084d2af4053181afb5c24c0fafbc1cb875d9be",
+      "messageSha256": "5f7a8fcd23a4afbc1e4e3c2e51ea01a168c754d222ac6e0f96ad37e9ebbaa7cf",
+      "signatureSha256": "d02a9d5ecae1ac37eaa1c1cb4cdf6e7a619593fe1b41dcf4d51f777d89992cc8",
+      "status": "verified"
+    },
+    "report": {
+      "status": "unbound"
+    },
+    "inventory": [
+      {
+        "path": "inputs/0001.bin",
+        "matches": true
+      },
+      {
+        "path": "inputs/0002.bin",
+        "matches": true
+      },
+      {
+        "path": "policies/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.mcbor",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/decisions.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.cose",
+        "matches": false
+      }
+    ],
+    "inputsBound": true,
+    "policyBound": true,
+    "logBound": true,
+    "reading": "ValidSignature"
+  },
+  "semantic": {
+    "accepted": false,
+    "failure": "report-signature"
+  }
+}

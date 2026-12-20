@@ -1,0 +1,55 @@
+{
+  "id": "vep-policy",
+  "steps": {
+    "manifest": {
+      "spkiSha256": "7d09d470f579ec36b1fd764183084d2af4053181afb5c24c0fafbc1cb875d9be",
+      "messageSha256": "5f7a8fcd23a4afbc1e4e3c2e51ea01a168c754d222ac6e0f96ad37e9ebbaa7cf",
+      "signatureSha256": "d02a9d5ecae1ac37eaa1c1cb4cdf6e7a619593fe1b41dcf4d51f777d89992cc8",
+      "status": "verified"
+    },
+    "report": {
+      "spkiSha256": "068fdebc1b82f5e758b0532f45af1c81bee481e873e010bbb4ec3f5c92b9432e",
+      "messageSha256": "39e298abdb62fe11adbc4a8e12144f41a7aae2b4dde56cf3c6e9d83d48fad292",
+      "signatureSha256": "7fc7e4f30a585b5cb18a300c9914bf035aed13a56a031cbb6adaed611d1644a4",
+      "status": "verified"
+    },
+    "inventory": [
+      {
+        "path": "inputs/0001.bin",
+        "matches": true
+      },
+      {
+        "path": "inputs/0002.bin",
+        "matches": true
+      },
+      {
+        "path": "policies/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.mcbor",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/decisions.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.cose",
+        "matches": true
+      }
+    ],
+    "inputsBound": true,
+    "policyBound": false,
+    "logBound": true,
+    "reading": "ValidSignature"
+  },
+  "semantic": {
+    "accepted": false,
+    "failure": "policy"
+  }
+}

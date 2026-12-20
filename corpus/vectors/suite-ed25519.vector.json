@@ -1,0 +1,32 @@
+{
+  "id": "suite-ed25519",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check Ed25519 message raw",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "Ed25519 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ed25519.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 318,
+      "sha256": "94693b5690c913e864294c930e54942ff448391095c4dfbd95837a23ebdc1ea2"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ed25519.json"
+}

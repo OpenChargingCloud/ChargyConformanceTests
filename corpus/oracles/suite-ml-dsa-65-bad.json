@@ -1,0 +1,13 @@
+{
+  "id": "suite-ml-dsa-65-bad",
+  "steps": {
+    "algorithm": "ML-DSA-65",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "c280d0e766317e44c0b54f733ffe1dcfdada38500bb71411bf599332842ca213",
+    "signatureSha256": "9b110ba9c04570882913a73d486c96c4ec767b8dc38b7705b3b6ef9895a3b40d"
+  },
+  "semantic": {
+    "verified": false
+  }
+}

@@ -1,0 +1,1 @@
+{"publicKeys":[{"algorithm":"ECDSA-secp256r1","encodings":["SubjectPublicKeyInfo","DER","hex"],"value":"3059301306072a8648ce3d020106082a8648ce3d03010703420004760693351116583db17af46a26142ed8bc26cfb2e251172a90f7959f7267c4810c8e92cee5b1b737f790a3ed0b55b509205395bf9efcb91b2d579068a5fc11c6","keyUsage":["signMeasurements"]}]}

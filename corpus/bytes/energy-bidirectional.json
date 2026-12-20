@@ -1,0 +1,61 @@
+{
+  "@id": "registers",
+  "measurements": [
+    {
+      "energyMeterId": "meter",
+      "name": "ENERGY_TOTAL",
+      "obis": "1-0:1.8.0",
+      "unit": "Wh",
+      "unitEncoded": 30,
+      "scale": "-1",
+      "values": [
+        {
+          "value": "110281",
+          "timestamp": "2026-01-01T00:00:00Z"
+        },
+        {
+          "value": "116765",
+          "timestamp": "2026-01-01T00:01:00Z"
+        }
+      ]
+    },
+    {
+      "energyMeterId": "meter",
+      "name": "ENERGY_TOTAL",
+      "obis": "1-0:2.8.0",
+      "unit": "Wh",
+      "unitEncoded": 30,
+      "scale": "-1",
+      "values": [
+        {
+          "value": "0",
+          "timestamp": "2026-01-01T00:00:00Z"
+        },
+        {
+          "value": "10000",
+          "timestamp": "2026-01-01T00:01:00Z"
+        }
+      ]
+    }
+  ],
+  "evMeasurements": [
+    {
+      "energyMeterId": "ev",
+      "name": "EV_ENERGY_CHARGED",
+      "obis": "1-0:1.8.0",
+      "measuringPoint": "inlet",
+      "independentOfEVSE": true,
+      "direction": "charge",
+      "values": []
+    },
+    {
+      "energyMeterId": "ev",
+      "name": "EV_ENERGY_DISCHARGED",
+      "obis": "1-0:2.8.0",
+      "measuringPoint": "inlet",
+      "independentOfEVSE": true,
+      "direction": "discharge",
+      "values": []
+    }
+  ]
+}

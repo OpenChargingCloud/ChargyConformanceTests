@@ -1,0 +1,40 @@
+{
+  "id": "ocmf-space",
+  "profile": "ocmf",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 public fixtures + synthetic key",
+  "reason": "Signed JSON contains a space.",
+  "keyOrigin": "synthetic, no authorization",
+  "derivation": "Single envelope, raw UTF-8 bytes between separators, SD hex",
+  "algorithm": "ECDSA-P256 / SHA-256 message / DER / hex SPKI / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "path": "corpus/bytes/space.ocmf",
+      "name": "OCMF-Testdata-01.ocmf",
+      "mediaType": "application/ocmf",
+      "bytes": 510,
+      "sha256": "682c1652be72a17a37e6bac3aaa2f8d42cfd3c122e517765f02fef174addd209"
+    },
+    {
+      "role": "key",
+      "path": "corpus/bytes/test-publicKey.txt",
+      "name": "OCMF-Testdata-01_publicKey.txt",
+      "mediaType": "text/plain",
+      "bytes": 183,
+      "sha256": "4422571637331144796a227cb1314de0724fadd67027b2706e75ee0018841e55"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ocmf-space.json"
+}

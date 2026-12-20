@@ -1,0 +1,46 @@
+{
+  "id": "suite-ecdsa-p256-bad",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ECDSA-P256 sha256 message DER after a signature bit flip",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ECDSA-P256 sha256 message DER",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ecdsa-p256-bad.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 401,
+      "sha256": "ce65e3a50a9ae32b82ff3b4c5cedbbd1c11ddd32d2ef65209fd093804fa7d8eb"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ecdsa-p256-bad.json",
+  "mutation": {
+    "parent": "suite-ecdsa-p256",
+    "change": "flip last signature bit",
+    "index": 0,
+    "offset": 397,
+    "before": "65",
+    "after": "66",
+    "firstError": "signature",
+    "unaffected": [
+      "message",
+      "key",
+      "context"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ocmf-invalid-der",
+  "profile": "ocmf",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 public fixtures + controlled mutation",
+  "reason": "The DER sequence tag must be 30.",
+  "keyOrigin": "Supplied test SPKI, unproven",
+  "derivation": "Raw OCMF/1.0 payload [5,356), SD hex",
+  "algorithm": "ECDSA-P256 / SHA-256 message / DER / hex SPKI / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "name": "OCMF-Testdata-01.ocmf",
+      "path": "corpus/bytes/ocmf-invalid-der.ocmf",
+      "mediaType": "application/ocmf",
+      "bytes": 507,
+      "sha256": "47c46c6051166afb8f3e087d24f9582492daad0aaddb0378371bc0a1156b0310"
+    },
+    {
+      "role": "key",
+      "name": "OCMF-Testdata-01_publicKey.txt",
+      "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01_publicKey.txt",
+      "mediaType": "text/plain",
+      "bytes": 183,
+      "sha256": "cb0deec74f09b29a8a54b93507dd1c82e399d596f39f42144519e32603fba046"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ocmf-invalid-der.json",
+  "mutation": {
+    "parent": "ocmf-p256-01-valid",
+    "change": "change DER sequence tag",
+    "index": 0,
+    "offset": 365,
+    "before": "30",
+    "after": "31",
+    "firstError": "der",
+    "unaffected": [
+      "payload",
+      "key"
+    ]
+  }
+}

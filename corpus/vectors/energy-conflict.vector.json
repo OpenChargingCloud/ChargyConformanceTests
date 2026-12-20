@@ -1,0 +1,43 @@
+{
+  "id": "energy-conflict",
+  "profile": "energy",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic unsigned unit tests",
+  "reason": "Check energy-conflict without rounding or netting.",
+  "keyOrigin": "none, arithmetic only",
+  "derivation": "Decimal strings, scale applied once, 1 Wh = 3600 J. DLMS code 30 requires Wh.",
+  "algorithm": "No signature. Exact integer arithmetic.",
+  "required": [
+    "openssl",
+    "dotnet",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "registers",
+      "path": "corpus/bytes/energy-conflict.json",
+      "name": "session.json",
+      "mediaType": "application/json",
+      "bytes": 881,
+      "sha256": "5b935d3d393d2918b85d7fc02f154e21034a320738290058c18d536fa892549c"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/energy-conflict.json",
+  "mutation": {
+    "parent": "energy-large",
+    "change": "change unit symbol to J",
+    "index": 0,
+    "offset": 154,
+    "before": "5768",
+    "after": "4a",
+    "firstError": "unit",
+    "unaffected": [
+      "register bytes",
+      "scale"
+    ]
+  }
+}

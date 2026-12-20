@@ -11,7 +11,7 @@
 
 // Builds corpus/manifest.json: the list of test vectors every platform runs.
 //
-// Two sources:
+// Three sources:
 //
 //  1. "golden" vectors: every expect*VerificationReport*(...) call in the
 //     ChargyCore.TS test suite. These carry the exact input files (some vectors
@@ -23,20 +23,19 @@
 //     bytes. Most have no golden report; there the platforms are only compared
 //     with each other.
 //
-// Fixtures are referenced in place (ChargyCore.TS/tests/fixtures is the single
-// source of truth); nothing is copied, so the bytes a signature covers can
-// never be touched by a copy.
+//  3. Reference vectors have immutable IDs and independent expectations.
+//     Preflight checks all IDs before adding any of them to the manifest.
 //
 //     node corpus/build-manifest.mjs
 
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { preflight } from "./preflight.mjs";
 
 const root         = fileURLToPath(new URL("..", import.meta.url));
 const testsDir     = join(root, "libs", "ChargyCore.TS", "tests");
 const fixturesDir  = join(testsDir, "fixtures");
-const extraDir     = join(root, "corpus", "vectors");
 
 const fixtureRoot  = "libs/ChargyCore.TS/tests/fixtures";
 
@@ -176,16 +175,9 @@ for (const file of walk(fixturesDir).map(file => posix(relative(fixturesDir, fil
 
 // --- 3. Vectors that exist only here ------------------------------------------
 
-try {
-    for (const file of walk(extraDir).map(file => posix(relative(extraDir, file))).sort()) {
-        if (file.endsWith(".vector.json")) {
-            const vector = JSON.parse(readFileSync(join(extraDir, file), "utf8"));
-            addVector({ kind: "extra", mode: "binary", tags: [], ...vector });
-        }
-    }
-} catch (error) {
-    if (error.code !== "ENOENT")
-        throw error;
+for (const { vector, path, descriptorSha256, oracleSha256 } of preflight(seenIds)) {
+    addVector({ kind:"reference", id:vector.id, mode:"binary", profile:vector.profile,
+                descriptor:path, descriptorSha256, oracleSha256, files:vector.files, tags:[vector.profile] });
 }
 
 function tagsOf(fixture) {
@@ -208,4 +200,4 @@ writeFileSync(join(root, "corpus", "manifest.json"), JSON.stringify(manifest, nu
 console.log(`corpus/manifest.json: ${vectors.length} vectors ` +
             `(${vectors.filter(v => v.kind === "golden").length} golden, ` +
             `${vectors.filter(v => v.kind === "fixture").length} fixture, ` +
-            `${vectors.filter(v => v.kind === "extra").length} extra)`);
+            `${vectors.filter(v => v.kind === "reference").length} reference)`);

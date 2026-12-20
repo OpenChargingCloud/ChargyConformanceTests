@@ -1,0 +1,26 @@
+{
+  "id": "ocmf-p256-01-valid",
+  "steps": {
+    "range": [
+      5,
+      356
+    ],
+    "payloadBytes": 351,
+    "payloadSha256": "31af82d0af2ff38401fa200affadab370f375e3adcf58d60c462a237bfb786c8",
+    "spkiSha256": "2b962414375e956285e716022444a15bc6e394b39cd80db6c1d62c77bab899aa",
+    "signatureSha256": "76f885d79e83cc0e07caabacf089e2b5f3f2abf1561191c56bc7ed9ad2b93577",
+    "der": true,
+    "trust": "unproven"
+  },
+  "semantic": {
+    "readings": [
+      "268.978"
+    ],
+    "digests": [
+      "31af82d0af2ff38401fa200affadab370f375e3adcf58d60c462a237bfb786c8"
+    ],
+    "statuses": [
+      "ValidSignature"
+    ]
+  }
+}

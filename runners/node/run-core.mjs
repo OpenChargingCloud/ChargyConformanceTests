@@ -56,6 +56,7 @@ const { values } = parseArgs({
     options: {
         platform: { type: "string" },
         core:     { type: "string" },
+        reference: { type: "boolean", default: false },
         filter:   { type: "string" },
         out:      { type: "string" }
     }
@@ -76,6 +77,9 @@ globalThis.DOMMatrix ??= class DOMMatrix { toString() { return "matrix(1, 0, 0, 
 const coreDir  = resolve(root, values.core);
 const pkg      = JSON.parse(readFileSync(join(coreDir, "package.json"), "utf8"));
 const core     = await import(pathToFileURL(join(coreDir, "dist", "node", "index.js")).href);
+const adapter = values.reference
+    ? { ...core, cose:await import(pathToFileURL(join(coreDir,"node_modules/@vanaheimr/cose/dist/index.js")).href) }
+    : core;
 const i18n     = JSON.parse(readFileSync(join(coreDir, "i18n.json"), "utf8"));
 const manifest = JSON.parse(readFileSync(join(root, "corpus", "manifest.json"), "utf8"));
 const filter   = values.filter ? new RegExp(values.filter) : null;
@@ -92,7 +96,10 @@ function capabilitiesOf(core) {
     return capabilities;
 }
 
-for (const vector of manifest.vectors) {
+for (const entry of manifest.vectors) {
+    if ((entry.kind === "reference") !== values.reference) continue;
+    const vector = values.reference ? JSON.parse(readFileSync(join(root,entry.descriptor),"utf8")) : entry;
+    if (values.reference && !vector.required.includes(values.platform)) continue;
 
     if (filter && !filter.test(vector.id))
         continue;
@@ -102,11 +109,11 @@ for (const vector of manifest.vectors) {
                       data: new Uint8Array(readFileSync(join(root, file.path)))
                   }));
 
-    const validationRules = vector.validationRules
+    const validationRules = values.reference ? vector.policy : vector.validationRules
                                 ? JSON.parse(readFileSync(join(root, vector.validationRules), "utf8"))
                                 : undefined;
 
-    results.push(await executeVector(core, i18n, vector, files, validationRules));
+    results.push(await executeVector(adapter, i18n, vector, files, validationRules));
 
 }
 

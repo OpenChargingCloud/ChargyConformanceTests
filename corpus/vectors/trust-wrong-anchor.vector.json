@@ -1,0 +1,54 @@
+{
+  "id": "trust-wrong-anchor",
+  "profile": "trust",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS 2940f13 / POISession and VerificationReport",
+  "reason": "Test wrong-anchor meter association.",
+  "keyOrigin": "Separate test policy from VerificationReport. No production trust.",
+  "derivation": "PTB ocmfBegin and ocmfEnd original UTF-8 payloads, SD hex, key ID SHA-256(SPKI)",
+  "algorithm": "ECDSA-P256 SHA-256 DER",
+  "required": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "path": "corpus/bytes/historical-session.chargy",
+      "name": "historical-session.chargy",
+      "mediaType": "application/chargy",
+      "bytes": 27244,
+      "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+    }
+  ],
+  "policy": {
+    "effectiveTree": "b169f5595b6797e21497b0aee261b00eadac6d182bcbade28d39071b01da619c",
+    "checkpointId": "ed2604cbb362c256a22a1cfcb1b0fde4ad5b6bb6451552d1fcd8697e1fc55845",
+    "provider": {
+      "trustAnchor": "WWCP/TA-2:P1LJ68GVCYM8RB8+09ZW521ANW5BY8T1A/PD-FFNLG344WMHA 5V75U0HNXFX:AYMA0 CXZHU%VAULQK5R7MRPE:Y23AR*64PPK93RB/6P07/BI1R7ZGNANHZ7CN0R:POE$PR8F1W487JJBI..DF$DZNK6VCQ8FLN8GECT3D$3421ANW50$C-3E QEVKEBWE-3E.245UA QEJQE29DNXOZQE: CJA51$CL8FLN8GECT3D$3421AC440$C-3E QEVKEBWE-3E.247WE QEJ44C$C6PEMVC.KE4REO8FA9DIWENPEJ/5S9EGDDB$CBECP9ESZCAIACPEYM8RB8+09ZW521ANW5BY8X1AD68-3E7WEBAFB9FA9DIWENPEJ/5/3E1$C+%5 8D$KEZED:1DRPC34E.TCUPCG/DB$CLWE10684F98E0LEBECZEDV2D7$CK4F-KE/:56LE QEAC8NPC04E006%G6J$DC.D-3ELQEF/D7%E20",
+      "trustedIdentityKeyIds": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "historical": {
+        "requirePublication": true
+      }
+    }
+  },
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/trust-wrong-anchor.json",
+  "mutation": {
+    "parent": "trust-published",
+    "change": "unapproved identity key",
+    "index": "policy",
+    "offset": 728,
+    "before": "35623861373732646562323865373836393737633862353666373533316136353430386363316663303361623664326232626166356337333365313566386437222c22643961326232643632333337313033373738393037633363316662386532386138653630346164356161633236396363353037383261323534353937386539",
+    "after": "303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030",
+    "firstError": "anchor",
+    "unaffected": [
+      "key",
+      "signatures"
+    ]
+  }
+}

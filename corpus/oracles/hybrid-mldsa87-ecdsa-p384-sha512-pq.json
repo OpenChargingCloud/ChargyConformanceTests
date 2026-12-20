@@ -1,0 +1,70 @@
+{
+  "id": "hybrid-mldsa87-ecdsa-p384-sha512-pq",
+  "steps": {
+    "spkiSha256": "4698d4003745307e7fc0d67a4dfaa98a421f6419fcaf2d40d08748c7393862bf",
+    "documents": [
+      {
+        "range": [
+          5,
+          421
+        ],
+        "algorithm": "MLDSA87-ECDSA-P384-SHA512",
+        "payloadSha256": "020122367b7dd37ba8a953c1c6b3d0d0df6dfcff13d9f1f8164d34fdbf58a3bc",
+        "signatureSha256": "2e6587c07dc59432a64e8a5be18eb238829d31716897c65ca7c8b84d9a9f3f35",
+        "context": "COMPSIG-MLDSA87-ECDSA-P384-SHA512",
+        "prehash": "aa739c2b997e2306160645b27a624b9d691d27a22b1969bbc1eb76b9b8b8b822d6e84974cd6f1b269b28d2a3274714756d6530c54e0241d23e1553f2c3a5da8e",
+        "representativeSha256": "450a0a87dbff29b98c820fb271e42fd023ac21e66cf6c7fc5243bb55186012c8",
+        "pqSpki": "10010af4b827cd1eabb0212cfd680f7c1ce8c2590c4ffcc9b05a68247397772d",
+        "classicalSpki": "5fb32617406de233b253c9a3018c6aea917ee4ba52a88c3e3538b8f1fc927686",
+        "pqSignature": "6dea9c0e98ba76cc19012c7200607c0dfb8e3cfc8da9886dadbc5bd19c1e4489",
+        "classicalSignature": "03c43e72bc9164285fc7ff036b06de664ef985d1a9db260de178ce08bc7fb4a6",
+        "pqValid": false,
+        "classicalValid": true
+      },
+      {
+        "range": [
+          5,
+          421
+        ],
+        "algorithm": "MLDSA87-ECDSA-P384-SHA512",
+        "payloadSha256": "c7dcdaf6af94c9ce20fe554c1d8269c13999fd553f14656c3be6a8654b2e5fd0",
+        "signatureSha256": "3597b11d69ef0e0afe659219cfd5facf0fa04e1d30980e2e12cd7bda6fa3e037",
+        "context": "COMPSIG-MLDSA87-ECDSA-P384-SHA512",
+        "prehash": "71691510612193b5ebd72de66d003f0f2de6fd4137f161b59f8aee55b8f6b59b8add75bf8c9a32d928acdb42abf6559a4e3fca0b7da917b3f449d35557072eb5",
+        "representativeSha256": "29fc8ca46f32cb703246f0d958c9c6fabfc521654a5074f95b0102c189dfd687",
+        "pqSpki": "10010af4b827cd1eabb0212cfd680f7c1ce8c2590c4ffcc9b05a68247397772d",
+        "classicalSpki": "5fb32617406de233b253c9a3018c6aea917ee4ba52a88c3e3538b8f1fc927686",
+        "pqSignature": "1da8dec4e5241dbc466435a332592911e4b0fd060e5dca45a3f3998718dd94c6",
+        "classicalSignature": "cfd6befb8d8a6e93fe4294c406c8132996dd2fa5b40bf4a57ac63660247cbcf7",
+        "pqValid": true,
+        "classicalValid": true
+      }
+    ],
+    "path": {
+      "evseHash": "552a7e3a3fb61ceeae1ba934d24a1f9659fd234cc2fc739f217a8d86575b4e57",
+      "stationHash": "5e0cfe0290848592c92f5ffbc3d8d82d6203b78cb3d415985adc607c2ec6bf09",
+      "sibling": "e71d407a89b26f623ca8015ec5f0039e26eab8bad0b045fc08add895738938db",
+      "stationRoot": "add9aaf6295f810a77c61867dd435ce0fd6a68314d4a1428a0107640a6572eec",
+      "poolHash": "b834523500f68c667b8018989a96cf9d8134b33adc03d1a3bcc57efd48c82ef7",
+      "tariffHash": "9b1ec036c1110d2f766d377f3ab080ccec1949d12e09ef281b2f47d8bd52da8f",
+      "operatorHash": "d5b1735abcfa6cca36520096a983f7a864de0a409dcb4a782b531da5c7fd9aa2",
+      "effectiveTree": "9e6658249043b4d2e004bf5848f44f68c12299294170417879318c16f1b80f15",
+      "commitRoot": "61c9bc35ad938dcabd05d7650fd90972a29c2dc9942223e5370e7fafe7e99695"
+    },
+    "published": true,
+    "witnesses": [
+      "CHARGY-DEMO-WITNESS"
+    ]
+  },
+  "semantic": {
+    "readings": [
+      "1000",
+      "1011"
+    ],
+    "statuses": [
+      "InvalidSignature",
+      "ValidSignature"
+    ],
+    "keyTrust": "invalid-signature"
+  }
+}

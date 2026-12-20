@@ -1,0 +1,32 @@
+{
+  "id": "ctr-explicit",
+  "profile": "ctr",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic CTR signature object",
+  "reason": "Select a unique key before verifying. Case explicit.",
+  "keyOrigin": "Synthetic SPKI, fixture only",
+  "derivation": "JCS of document excluding top-level signatures. Key IDs use the recorded pipeline or default SPKI DER SHA-256 hex.",
+  "algorithm": "ECDSA-P256 SHA-256 DER base64",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "document",
+      "path": "corpus/bytes/ctr-explicit.json",
+      "name": "record.json",
+      "mediaType": "application/json",
+      "bytes": 785,
+      "sha256": "dd52ac1eac46b40a4091477bd90fc652154c66612d91b7f7e4e2a8942ca929ce"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-explicit.json"
+}

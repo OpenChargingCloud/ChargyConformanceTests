@@ -1,0 +1,46 @@
+{
+  "id": "suite-ed25519-bad",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check Ed25519 message raw after a signature bit flip",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "Ed25519 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ed25519-bad.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 318,
+      "sha256": "8f65c95a5f82bbe9fc18bba8e09efabc01c849947168777e17c62dd9f3a02a0d"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ed25519-bad.json",
+  "mutation": {
+    "parent": "suite-ed25519",
+    "change": "flip last signature bit",
+    "index": 0,
+    "offset": 314,
+    "before": "66",
+    "after": "65",
+    "firstError": "signature",
+    "unaffected": [
+      "message",
+      "key",
+      "context"
+    ]
+  }
+}

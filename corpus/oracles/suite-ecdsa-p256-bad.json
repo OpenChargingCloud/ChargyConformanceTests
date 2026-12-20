@@ -1,0 +1,13 @@
+{
+  "id": "suite-ecdsa-p256-bad",
+  "steps": {
+    "algorithm": "ECDSA-P256",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "a956a8215a99c8c70f52549c6677b9bb71e9670e967b70e2117f5da9651271cd",
+    "signatureSha256": "78f258f2fc513384e3984a8670290be4a0ec92356ad702acd58bbd75eefcb89c"
+  },
+  "semantic": {
+    "verified": false
+  }
+}

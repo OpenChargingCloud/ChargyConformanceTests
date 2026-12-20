@@ -1,0 +1,20 @@
+{
+  "id": "ctr-ev-counter",
+  "steps": {
+    "payloadSha256": "d3ea68eb1b4727b364dc45a1aa5065809e9e477bf2864c62a65858b918880877",
+    "primarySha256": "4223292fe669f9a1cfc4be074341bb40b3a91117515c21b53d9b9106a5a272a9",
+    "counterSha256": "dd80798e4dc1f3a825d16f90763e48388598e9d78ecc486237a6ea7685bde875",
+    "keys": [
+      "7486f542deae649f0db4ecbaa6410e6b30cf3931ae635099d8400ae67577d7ea",
+      "f252919cefff8e435dff3ed04249964a0e7a93190c9a4940b76ab38005d95147"
+    ],
+    "signatures": [
+      "da6275127c251346e32cf6c2ea7f6a6057c6114fccb3e0e673ab8761526036a6",
+      "14d4473616244e4e75622d34930d85d8923e035c8871d6bb4249a81263850383"
+    ]
+  },
+  "semantic": {
+    "primaryVerified": true,
+    "countersignatureVerified": false
+  }
+}

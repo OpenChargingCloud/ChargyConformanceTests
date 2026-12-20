@@ -1,0 +1,13 @@
+{
+  "id": "suite-ecdsa-p521",
+  "steps": {
+    "algorithm": "ECDSA-P521",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "36f236b4feea72a402a415521e5454daaa3ef45ae5c2048c8be78a1d134b1533",
+    "signatureSha256": "aced640c28c7a9b28bf969776276a006372cf0c33ef99377498ad3588e6b904d"
+  },
+  "semantic": {
+    "verified": true
+  }
+}

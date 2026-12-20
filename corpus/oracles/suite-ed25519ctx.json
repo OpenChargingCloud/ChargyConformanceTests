@@ -1,0 +1,13 @@
+{
+  "id": "suite-ed25519ctx",
+  "steps": {
+    "algorithm": "Ed25519ctx",
+    "context": "436861726779",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "9921c021e7fe277537ddb02d3b790e0d5e216809fd76361fd085be3103568d4e",
+    "signatureSha256": "68fa25047c191df5f716e88c5efab8615d4e6622519707c115f9f3aa0006ba69"
+  },
+  "semantic": {
+    "verified": true
+  }
+}

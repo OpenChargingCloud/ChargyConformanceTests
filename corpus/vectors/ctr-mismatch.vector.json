@@ -1,0 +1,45 @@
+{
+  "id": "ctr-mismatch",
+  "profile": "ctr",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic CTR signature object",
+  "reason": "Select a unique key before verifying. Case mismatch.",
+  "keyOrigin": "Synthetic SPKI, fixture only",
+  "derivation": "JCS of document excluding top-level signatures. Key IDs use the recorded pipeline or default SPKI DER SHA-256 hex.",
+  "algorithm": "ECDSA-P256 SHA-256 DER base64",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "document",
+      "path": "corpus/bytes/ctr-mismatch.json",
+      "name": "record.json",
+      "mediaType": "application/json",
+      "bytes": 785,
+      "sha256": "90e1ae14bfaf066ba045b03519f9a175cd6185ee72bd44a4c5d75fcf97102625"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-mismatch.json",
+  "mutation": {
+    "parent": "ctr-explicit",
+    "change": "change key ID pipeline",
+    "index": 0,
+    "offset": 169,
+    "before": "323536",
+    "after": "333834",
+    "firstError": "key lookup",
+    "unaffected": [
+      "SPKI",
+      "signature bytes"
+    ]
+  }
+}

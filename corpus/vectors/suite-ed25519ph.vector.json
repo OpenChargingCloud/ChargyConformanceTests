@@ -1,0 +1,32 @@
+{
+  "id": "suite-ed25519ph",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check Ed25519ph prehash instance, raw",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "Ed25519ph prehash instance, raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ed25519ph.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 320,
+      "sha256": "b50e9d42b05c66f08ccd8e53f51b70f212a0fff08d94f43b81bcba6d41047dc1"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ed25519ph.json"
+}

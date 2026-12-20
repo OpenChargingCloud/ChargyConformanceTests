@@ -1,0 +1,32 @@
+{
+  "id": "suite-ecdsa-p384",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ECDSA-P384 sha384 message DER",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ECDSA-P384 sha384 message DER",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ecdsa-p384.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 531,
+      "sha256": "81a7d22985f4a910622e69cc2d5164a73853e0bb592ac055956492330da9e475"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ecdsa-p384.json"
+}

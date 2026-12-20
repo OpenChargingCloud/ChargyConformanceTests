@@ -1,0 +1,32 @@
+{
+  "id": "suite-ed448ph",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check Ed448ph prehash instance, raw",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "Ed448ph prehash instance, raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ed448ph.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 468,
+      "sha256": "62c4e7399823a612e252ac6bf9f956b41ad57f5a953b03f66c77215de0a85003"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ed448ph.json"
+}

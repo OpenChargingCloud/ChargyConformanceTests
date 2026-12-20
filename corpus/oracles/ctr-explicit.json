@@ -1,0 +1,23 @@
+{
+  "id": "ctr-explicit",
+  "steps": {
+    "pipeline": [
+      "SubjectPublicKeyInfo",
+      "DER",
+      "SHA-256",
+      "hex"
+    ],
+    "ids": [
+      "821a0b7af4e14e4d7eb22b254ae50d720d158e5d7caa68ff3bb24048e9ec516d"
+    ],
+    "spkiSha256": [
+      "821a0b7af4e14e4d7eb22b254ae50d720d158e5d7caa68ff3bb24048e9ec516d"
+    ],
+    "payloadSha256": "7163b3ca9d6a7a2266d84cd7b3cd3344a3f6bd81042d740a0dbb07e5a999abe3",
+    "signatureSha256": "afe09b550bed866e042ca84d8460c8ec3df357a9242350e24325b0c75bdf7c27",
+    "matchingKeys": 1
+  },
+  "semantic": {
+    "status": "validSignature"
+  }
+}

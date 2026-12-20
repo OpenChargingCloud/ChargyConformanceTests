@@ -1,0 +1,45 @@
+{
+  "id": "ctr-collision",
+  "profile": "ctr",
+  "version": 1,
+  "mode": "binary",
+  "source": "Synthetic CTR signature object",
+  "reason": "Select a unique key before verifying. Case collision.",
+  "keyOrigin": "Synthetic SPKI, fixture only",
+  "derivation": "JCS of document excluding top-level signatures. Key IDs use the recorded pipeline or default SPKI DER SHA-256 hex.",
+  "algorithm": "ECDSA-P256 SHA-256 DER base64",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "document",
+      "path": "corpus/bytes/ctr-collision.json",
+      "name": "record.json",
+      "mediaType": "application/json",
+      "bytes": 1164,
+      "sha256": "3c0e0ceb56f1e225575d1257267de1d864f4c7ae6d0c979dea4c541773740786"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ctr-collision.json",
+  "mutation": {
+    "parent": "ctr-explicit",
+    "change": "add conflicting explicit ID",
+    "index": 0,
+    "offset": 500,
+    "before": "",
+    "after": "2c7b22616c676f726974686d223a2245434453412d736563703235367231222c22656e636f64696e6773223a5b225375626a6563745075626c69634b6579496e666f222c22444552222c22686578225d2c2276616c7565223a223330353933303133303630373261383634386365336430323031303630383261383634386365336430333031303730333432303030346362663435613166326136626132353938336534396535393133393536663937333961356365343962336633333639363336336137376537353861376332623764313331343765363733643064306534626165356465313331313733383331323338653065386334303964396235353361663863333863323466386662313535222c226b65795573616765223a5b227369676e4d6561737572656d656e7473225d2c22406964223a2238323161306237616634653134653464376562323262323534616535306437323064313538653564376361613638666633626232343034386539656335313664227d",
+    "firstError": "ambiguity",
+    "unaffected": [
+      "first key",
+      "signature bytes"
+    ]
+  }
+}

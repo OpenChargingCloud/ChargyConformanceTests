@@ -1,0 +1,32 @@
+{
+  "id": "suite-ml-dsa-87",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ML-DSA-87 message raw",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ML-DSA-87 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ml-dsa-87.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 14566,
+      "sha256": "4f3af106483b965b589107bdc3384d939ca9aa0cd6dc15abda9431b1814aff2f"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ml-dsa-87.json"
+}

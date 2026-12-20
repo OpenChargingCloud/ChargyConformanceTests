@@ -1,0 +1,56 @@
+{
+  "id": "chargeit-ge",
+  "profile": "chargeit",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 public fixtures",
+  "reason": "Exclusion at equality for >= 648.4 Wh.",
+  "keyOrigin": "Embedded public test point, unproven",
+  "derivation": "EMH-320 v1 per README",
+  "algorithm": "ECDSA-P192 / SHA-256 message / fixed 24+24 / raw XY / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "name": "chargeIT-Testdata-02.chargy",
+      "path": "libs/ChargyCore.TS/tests/fixtures/chargeIT/chargeIT-Testdata-02.chargy",
+      "mediaType": "application/chargy",
+      "bytes": 2944,
+      "sha256": "67cb8bd5bb6ab0b99a53deec94384e70dcd2bfaa3e5d40a975a9b5971c05be65"
+    }
+  ],
+  "policy": {
+    "chargingSession": {
+      "totalEnergy": {
+        "rule": [
+          ">=",
+          "648.4",
+          "Wh"
+        ],
+        "level": "low"
+      }
+    }
+  },
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/chargeit-ge.json",
+  "mutation": {
+    "parent": "chargeit-gt",
+    "change": "change exclusion operator",
+    "index": "policy",
+    "offset": 44,
+    "before": "3e",
+    "after": "3e3d",
+    "firstError": "plausibility",
+    "unaffected": [
+      "readings",
+      "signature bytes"
+    ]
+  }
+}

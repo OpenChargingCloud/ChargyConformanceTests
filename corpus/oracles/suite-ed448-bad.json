@@ -1,0 +1,13 @@
+{
+  "id": "suite-ed448-bad",
+  "steps": {
+    "algorithm": "Ed448",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "97ff5806193751524d7205549f8740490a026f41bbf5b34e169d0e56ef84651f",
+    "signatureSha256": "5aacb40503ac049b83ddfe62f78c889013a2fab7fdbf1d50cb0c8d60164ae383"
+  },
+  "semantic": {
+    "verified": false
+  }
+}

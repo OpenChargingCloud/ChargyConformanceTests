@@ -1,0 +1,23 @@
+{
+  "id": "ctr-mismatch",
+  "steps": {
+    "pipeline": [
+      "SubjectPublicKeyInfo",
+      "DER",
+      "SHA-384",
+      "hex"
+    ],
+    "ids": [
+      "e259838c36039fe63bbdf844560aab8b327ef3b4bd8034b33f8ce95adad6a992005fe8e893ec2dd87d54297e9ef23fbd"
+    ],
+    "spkiSha256": [
+      "821a0b7af4e14e4d7eb22b254ae50d720d158e5d7caa68ff3bb24048e9ec516d"
+    ],
+    "payloadSha256": "684662efd3b5795ec725723c95290af2d4ce84e5938141db848d495aacad290b",
+    "signatureSha256": "afe09b550bed866e042ca84d8460c8ec3df357a9242350e24325b0c75bdf7c27",
+    "matchingKeys": 0
+  },
+  "semantic": {
+    "status": "unknownPublicKey"
+  }
+}

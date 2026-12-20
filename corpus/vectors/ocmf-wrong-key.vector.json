@@ -1,0 +1,53 @@
+{
+  "id": "ocmf-wrong-key",
+  "profile": "ocmf",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS b585f13 public fixtures + synthetic key",
+  "reason": "A different valid P-256 point cannot authorize this signature.",
+  "keyOrigin": "synthetic, no authorization",
+  "derivation": "Single envelope, raw UTF-8 bytes between separators, SD hex",
+  "algorithm": "ECDSA-P256 / SHA-256 message / DER / hex SPKI / no key ID",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "path": "libs/ChargyCore.TS/tests/fixtures/OCMF/OCMF-Testdata-01.ocmf",
+      "name": "OCMF-Testdata-01.ocmf",
+      "mediaType": "application/ocmf",
+      "bytes": 507,
+      "sha256": "f7be535e9276daf940285626867166e601eb4a9261e13e8f83bbb6747d2b365d"
+    },
+    {
+      "role": "key",
+      "path": "corpus/bytes/test-publicKey.txt",
+      "name": "OCMF-Testdata-01_publicKey.txt",
+      "mediaType": "text/plain",
+      "bytes": 183,
+      "sha256": "4422571637331144796a227cb1314de0724fadd67027b2706e75ee0018841e55"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/ocmf-wrong-key.json",
+  "mutation": {
+    "parent": "ocmf-p256-01-valid",
+    "change": "replace key",
+    "index": 1,
+    "offset": 54,
+    "before": "3431373143414236323830353041323238444131443333313239363936443945434135304644353041464630344142413243453145354542424231463435373936334230364136413244333931373541423743354232353638354245413330373231393744303034343443394443453139343831374332314633354134414333",
+    "after": "3137413939344439393136433144313133453130314145323641394345353843313141324142453939443031413041353036394345323945393332443738323537463035383333333037314133464644373742393846343045313537303532314638333737423334453835323834323846313636373739433634373932314531",
+    "firstError": "signature",
+    "unaffected": [
+      "payload",
+      "signature bytes"
+    ]
+  }
+}

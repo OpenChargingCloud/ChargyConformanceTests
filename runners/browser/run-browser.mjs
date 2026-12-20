@@ -42,6 +42,7 @@ const { values } = parseArgs({
         platform:  { type: "string" },
         core:      { type: "string" },
         browser:   { type: "string", default: "chromium" },
+        reference: { type: "boolean", default: false },
         filter:    { type: "string" },
         out:       { type: "string" },
         headed:    { type: "boolean", default: false }
@@ -70,6 +71,7 @@ const posix = path => path.replace(/\\/g, "/");
 
 const entry = `
 import * as core from ${JSON.stringify(posix(join(coreDir, "dist", "browser", "index.js")))};
+${values.reference ? 'import * as cose from '+JSON.stringify(posix(join(coreDir,"node_modules/@vanaheimr/cose/dist/index.js")))+';' : ''}
 import { executeVector } from ${JSON.stringify(posix(join(root, "runners", "common", "execute.mjs")))};
 
 function fromBase64(text) {
@@ -83,7 +85,7 @@ function fromBase64(text) {
 window.__chargyCapabilities = typeof core.verifySessionEVData === "function" ? [ "ctr-ev" ] : [];
 
 window.__chargyRun = (i18n, vector, files, validationRules) =>
-    executeVector(core, i18n, vector,
+    executeVector(${values.reference ? '{...core,cose}' : 'core'}, i18n, vector,
                   files.map(file => ({ name: file.name, data: fromBase64(file.base64) })),
                   validationRules);
 
@@ -174,7 +176,11 @@ const userAgent    = await page.evaluate(() => navigator.userAgent);
 const capabilities = await page.evaluate(() => window.__chargyCapabilities);
 const results      = [];
 
-for (const vector of manifest.vectors) {
+for (const entry of manifest.vectors) {
+    if ((entry.kind === "reference") !== values.reference) continue;
+    const vector = values.reference ? JSON.parse(readFileSync(join(root,entry.descriptor),"utf8")) : entry;
+    const capability = ["report-firefox","report-webkit"].includes(values.platform) ? "report-chromium" : values.platform;
+    if (values.reference && !vector.required.includes(capability)) continue;
 
     if (filter && !filter.test(vector.id))
         continue;
@@ -184,7 +190,7 @@ for (const vector of manifest.vectors) {
                       base64:  readFileSync(join(root, file.path)).toString("base64")
                   }));
 
-    const validationRules = vector.validationRules
+    const validationRules = values.reference ? vector.policy : vector.validationRules
                                 ? JSON.parse(readFileSync(join(root, vector.validationRules), "utf8"))
                                 : null;
 

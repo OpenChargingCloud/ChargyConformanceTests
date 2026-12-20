@@ -1,0 +1,26 @@
+{
+  "id": "ocmf-space-changed",
+  "steps": {
+    "range": [
+      5,
+      358
+    ],
+    "payloadBytes": 353,
+    "payloadSha256": "bc5d1c24b0bba5fe7f7b0fafb29d45909ff3eb631a0cd175dc45d5eefacc4708",
+    "spkiSha256": "d9a252f51bf62114fba673000961944a3c7266e17991bd3e5aa8f718b034dcfb",
+    "signatureSha256": "fcbc977f29b0a7a50531f5bae9be60dffbeec595b7f6f5f29b38f82f70aed08e",
+    "der": true,
+    "trust": "unproven"
+  },
+  "semantic": {
+    "readings": [
+      "268.978"
+    ],
+    "digests": [
+      "bc5d1c24b0bba5fe7f7b0fafb29d45909ff3eb631a0cd175dc45d5eefacc4708"
+    ],
+    "statuses": [
+      "InvalidSignature"
+    ]
+  }
+}

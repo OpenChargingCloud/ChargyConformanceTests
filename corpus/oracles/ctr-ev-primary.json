@@ -1,0 +1,20 @@
+{
+  "id": "ctr-ev-primary",
+  "steps": {
+    "payloadSha256": "d3ea68eb1b4727b364dc45a1aa5065809e9e477bf2864c62a65858b918880877",
+    "primarySha256": "4223292fe669f9a1cfc4be074341bb40b3a91117515c21b53d9b9106a5a272a9",
+    "counterSha256": "0df57b68c5925524d378bc52c2a7008bea17ad64ac13b3a42c6ba626abc51fec",
+    "keys": [
+      "7486f542deae649f0db4ecbaa6410e6b30cf3931ae635099d8400ae67577d7ea",
+      "f252919cefff8e435dff3ed04249964a0e7a93190c9a4940b76ab38005d95147"
+    ],
+    "signatures": [
+      "cbf5d6a591df22a5749e694fa3ebbb261495e4fad1bb5192a98b82d1ac6409e9",
+      "f5db2a4dfdc8aa771b24f2cd241222af586bb925b89e55636b3a19385583c9de"
+    ]
+  },
+  "semantic": {
+    "primaryVerified": false,
+    "countersignatureVerified": false
+  }
+}

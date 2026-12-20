@@ -1,0 +1,52 @@
+{
+  "id": "vep-missing",
+  "steps": {
+    "manifest": {
+      "status": "missing"
+    },
+    "report": {
+      "spkiSha256": "068fdebc1b82f5e758b0532f45af1c81bee481e873e010bbb4ec3f5c92b9432e",
+      "messageSha256": "39e298abdb62fe11adbc4a8e12144f41a7aae2b4dde56cf3c6e9d83d48fad292",
+      "signatureSha256": "7fc7e4f30a585b5cb18a300c9914bf035aed13a56a031cbb6adaed611d1644a4",
+      "status": "verified"
+    },
+    "inventory": [
+      {
+        "path": "inputs/0001.bin",
+        "matches": true
+      },
+      {
+        "path": "inputs/0002.bin",
+        "matches": true
+      },
+      {
+        "path": "policies/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.mcbor",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.json",
+        "matches": true
+      },
+      {
+        "path": "reports/decisions.json",
+        "matches": true
+      },
+      {
+        "path": "reports/verification.cose",
+        "matches": true
+      }
+    ],
+    "inputsBound": true,
+    "policyBound": true,
+    "logBound": true,
+    "reading": "ValidSignature"
+  },
+  "semantic": {
+    "accepted": false,
+    "failure": "manifest-signature"
+  }
+}

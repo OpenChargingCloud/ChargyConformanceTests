@@ -1,0 +1,13 @@
+{
+  "id": "suite-ed25519-bad",
+  "steps": {
+    "algorithm": "Ed25519",
+    "context": "",
+    "payloadSha256": "2c57c86a8818aa0771b867c2a2b5f0105fea735b71d453d31855ee2965f99bac",
+    "spkiSha256": "9b237e83734b2e6a13475dc9a7237e808194033bb224da0916d083f4b0cd953c",
+    "signatureSha256": "1baac9106a3207098a607eca1de820e8871874c0ee73a9738aba6c5364daebc4"
+  },
+  "semantic": {
+    "verified": false
+  }
+}

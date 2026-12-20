@@ -5,55 +5,110 @@ on:
     branches: [ master ]
   pull_request:
     branches: [ master ]
-  # Nightly: the submodules move independently, and a platform drifting away
-  # from the others should be noticed without anybody pushing here.
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
-    inputs:
-      update-submodules:
-        description: 'Test the master/main branch of every submodule instead of the pinned commits'
-        type: boolean
-        default: false
 
 jobs:
   conformance:
     # Windows: the platform whose default checkout rewrites line endings, and
     # the corpus consists of signed records whose bytes are the thing under test.
-    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
 
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           submodules: recursive
 
-      - name: Move submodules to their default branches
-        if: ${{ github.event_name == 'schedule' || inputs.update-submodules }}
-        shell: bash
-        run: git submodule update --remote --recursive
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: OpenChargingCloud/ChargyCore.TS
+          ref: 2940f13859a7b8b88bcfbae3f756d04f6dfd7903
+          path: _wt/report-ts
+          persist-credentials: false
 
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: OpenChargingCloud/WWCP_POI.TS
+          ref: 9a34ab33e8a0ef15217d4a175f8189a243b9451b
+          path: _wt/poi
+          persist-credentials: false
+
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24'
 
-      - uses: actions/setup-dotnet@v6
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
         with:
           dotnet-version: '11.0.x'
 
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: runner.os == 'Linux'
+        with:
+          repository: openssl/openssl
+          ref: 45e844fa2a14ec92d146bd8f5778ac130b6625fb
+          path: _wt/openssl
+          persist-credentials: false
+
+      - name: Build OpenSSL 3.5.9 with ML-DSA
+        if: runner.os == 'Linux'
+        working-directory: _wt/openssl
+        run: |
+          ./Configure no-shared no-tests
+          make -j"$(nproc)" build_sw
+          echo "OPENSSL_BIN=$PWD/apps/openssl" >> "$GITHUB_ENV"
+
       - name: Setup
-        run: node scripts/run-all.mjs --setup --only ts-core
+        shell: bash
+        run: |
+          npm ci
+          if [ "$RUNNER_OS" = Linux ]; then npx playwright install-deps; fi
+          (cd _wt/poi && npm ci --ignore-scripts && npm run build && npm pack --ignore-scripts)
+          (cd _wt/report-ts && npm ci --ignore-scripts && npm install --no-save --ignore-scripts ../poi/*.tgz && npm run build)
+          node scripts/run-all.mjs --setup --only ts-core
+          dotnet restore runners/dotnet/ChargyConformanceRunner
+          echo "CHARGY_OFFLINE=1" >> "$GITHUB_ENV"
+
+      - name: Isolated verification
+        run: node scripts/run-all.mjs --reference
 
       - name: Conformance
-        run: node scripts/run-all.mjs
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then
+            xvfb-run -a node scripts/run-all.mjs
+          else
+            node scripts/run-all.mjs
+          fi
 
       - name: Report
         if: ${{ !cancelled() }}
         shell: bash
         run: cat results/conformance-report.md >> "$GITHUB_STEP_SUMMARY"
 
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: ${{ !cancelled() }}
         with:
-          name: conformance-results
+          name: conformance-results-${{ matrix.os }}
           path: results/
+
+  compare-os:
+    needs: conformance
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          path: results
+      - run: npm ci --ignore-scripts
+      - run: node compare/cross-os.mjs results/conformance-results-windows-latest/full/report.json results/conformance-results-ubuntu-latest/full/report.json

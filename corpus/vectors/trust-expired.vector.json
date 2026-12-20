@@ -1,0 +1,138 @@
+{
+  "id": "trust-expired",
+  "profile": "trust",
+  "version": 1,
+  "mode": "binary",
+  "source": "ChargyCore.TS 2940f13 / POISession and VerificationReport",
+  "reason": "Test expired meter association.",
+  "keyOrigin": "Separate test policy from VerificationReport. No production trust.",
+  "derivation": "PTB ocmfBegin and ocmfEnd original UTF-8 payloads, SD hex, key ID SHA-256(SPKI)",
+  "algorithm": "ECDSA-P256 SHA-256 DER",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "record",
+      "path": "corpus/bytes/historical-session.chargy",
+      "name": "historical-session.chargy",
+      "mediaType": "application/chargy",
+      "bytes": 27244,
+      "sha256": "912ab64e52f5eab7d815759e488dfd046936542be80effb640f769f2604ab6b7"
+    }
+  ],
+  "policy": {
+    "effectiveTree": "b169f5595b6797e21497b0aee261b00eadac6d182bcbade28d39071b01da619c",
+    "checkpointId": "ed2604cbb362c256a22a1cfcb1b0fde4ad5b6bb6451552d1fcd8697e1fc55845",
+    "binding": {
+      "association": "historical-attestation",
+      "evaluatedAt": 1893456000001,
+      "bindings": [
+        {
+          "evseId": "DE*POI*E1*1",
+          "chargingStationId": "DE*POI*S1",
+          "meterSource": "evse-meter",
+          "meterId": "DE*POI*M1",
+          "meterSerialNumber": "CHARGY-POI-METER-001",
+          "signatureMethods": [
+            "OCMF"
+          ],
+          "certificateTrust": "none",
+          "key": {
+            "id": "0cfefc81f7537db1d2b85ae423bfa45835e664d6f4e77021f6adbc5b83c7e89c",
+            "idScheme": "sha256-spki",
+            "canonicalId": "6a6bd5873a23a0eeb02d986504b6705df8584533e0135da9df52f790276efee7",
+            "sourceFormat": "spki-der",
+            "value": "pAECIAEhWCDeP/XCjxLXmwJz5gARNJkoWgvLHbsxwy/xYYdgtY+LAiJYIH9FfvNaN7xI4M2W7YBnYNDOQoGOBNbaM/RMymcFXoEd",
+            "encodings": [
+              "COSE_Key",
+              "CBOR",
+              "base64"
+            ],
+            "algorithm": "ECDSA-secp256r1",
+            "certificateChain": [],
+            "certificateThumbprints": []
+          },
+          "evidence": {
+            "roamingNetworkId": "CHARGY-POI-DEMO",
+            "roamingNetworkOperatorId": "CHARGY-DEMO-RNO",
+            "commitId": "68760b654959ebc5f7828b056fcb3d50abab86f2a1e63def4de1d8d4868c8a18",
+            "revision": 0,
+            "treeRoot": "effectiveTree:sha256:hex:b169f5595b6797e21497b0aee261b00eadac6d182bcbade28d39071b01da619c",
+            "keyStatementDigest": "f6ca6f926bf309ccb0a97982f28b788237f1cd669dc702805c3776365ff775d8",
+            "verifiedAt": 1793492181000,
+            "validUntil": 1893456000000,
+            "association": "historical-attestation",
+            "historicalStatementDigest": "fb5d392b09a76f5354c114f7d3376268f041d46682f32ff645a3e041ce4a350d",
+            "attestationValidUntil": 1780311600000,
+            "measurementTimes": [
+              1780308000000
+            ]
+          }
+        },
+        {
+          "evseId": "DE*POI*E1*1",
+          "chargingStationId": "DE*POI*S1",
+          "meterSource": "evse-meter",
+          "meterId": "DE*POI*M1",
+          "meterSerialNumber": "CHARGY-POI-METER-001",
+          "signatureMethods": [
+            "OCMF"
+          ],
+          "certificateTrust": "none",
+          "key": {
+            "id": "0cfefc81f7537db1d2b85ae423bfa45835e664d6f4e77021f6adbc5b83c7e89c",
+            "idScheme": "sha256-spki",
+            "canonicalId": "6a6bd5873a23a0eeb02d986504b6705df8584533e0135da9df52f790276efee7",
+            "sourceFormat": "spki-der",
+            "value": "pAECIAEhWCDeP/XCjxLXmwJz5gARNJkoWgvLHbsxwy/xYYdgtY+LAiJYIH9FfvNaN7xI4M2W7YBnYNDOQoGOBNbaM/RMymcFXoEd",
+            "encodings": [
+              "COSE_Key",
+              "CBOR",
+              "base64"
+            ],
+            "algorithm": "ECDSA-secp256r1",
+            "certificateChain": [],
+            "certificateThumbprints": []
+          },
+          "evidence": {
+            "roamingNetworkId": "CHARGY-POI-DEMO",
+            "roamingNetworkOperatorId": "CHARGY-DEMO-RNO",
+            "commitId": "68760b654959ebc5f7828b056fcb3d50abab86f2a1e63def4de1d8d4868c8a18",
+            "revision": 0,
+            "treeRoot": "effectiveTree:sha256:hex:b169f5595b6797e21497b0aee261b00eadac6d182bcbade28d39071b01da619c",
+            "keyStatementDigest": "f6ca6f926bf309ccb0a97982f28b788237f1cd669dc702805c3776365ff775d8",
+            "verifiedAt": 1793492181000,
+            "validUntil": 1893456000000,
+            "association": "historical-attestation",
+            "historicalStatementDigest": "fb5d392b09a76f5354c114f7d3376268f041d46682f32ff645a3e041ce4a350d",
+            "attestationValidUntil": 1780311600000,
+            "measurementTimes": [
+              1780309800000
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/trust-expired.json",
+  "mutation": {
+    "parent": "trust-historical",
+    "change": "evaluation after validity",
+    "index": "policy",
+    "offset": 231,
+    "before": "373933343932313831303030",
+    "after": "383933343536303030303031",
+    "firstError": "time",
+    "unaffected": [
+      "key",
+      "signatures"
+    ]
+  }
+}

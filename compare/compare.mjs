@@ -49,6 +49,7 @@ const { values } = parseArgs({
 
 const resultsDir  = resolve(root, values.results);
 const manifest    = JSON.parse(readFileSync(join(root, "corpus", "manifest.json"), "utf8"));
+manifest.vectors = manifest.vectors.filter(v => v.kind !== "reference");
 const deviations  = existsSync(join(root, "compare", "known-deviations.json"))
                         ? JSON.parse(readFileSync(join(root, "compare", "known-deviations.json"), "utf8")).deviations
                         : [];

@@ -1,0 +1,46 @@
+{
+  "id": "suite-ecdsa-p521-bad",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ECDSA-P521 sha512 message DER after a signature bit flip",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ECDSA-P521 sha512 message DER",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ecdsa-p521-bad.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 671,
+      "sha256": "2ef63fcf3b9c381bf622f7a6e4d6a23adeadd906b0595429d44c8b16146a0730"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ecdsa-p521-bad.json",
+  "mutation": {
+    "parent": "suite-ecdsa-p521",
+    "change": "flip last signature bit",
+    "index": 0,
+    "offset": 667,
+    "before": "61",
+    "after": "62",
+    "firstError": "signature",
+    "unaffected": [
+      "message",
+      "key",
+      "context"
+    ]
+  }
+}

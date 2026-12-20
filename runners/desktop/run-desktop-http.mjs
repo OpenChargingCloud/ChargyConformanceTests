@@ -60,6 +60,7 @@ const corePkg   = JSON.parse(readFileSync(join(appDir, "node_modules", "@open-ch
 // The type guards of the core this application ships, to classify its answers.
 const core      = await import(pathToFileURL(join(appDir, "node_modules", "@open-charging-cloud", "chargy-core", "dist", "node", "index.js")).href);
 const manifest  = JSON.parse(readFileSync(join(root, "corpus", "manifest.json"), "utf8"));
+manifest.vectors = manifest.vectors.filter(v => v.kind !== "reference");
 const filter    = values.filter ? new RegExp(values.filter) : null;
 
 const port = await new Promise(done => {

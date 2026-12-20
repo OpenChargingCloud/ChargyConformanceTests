@@ -1,0 +1,555 @@
+{
+  "ocmf-p256-01-valid": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-p256-01-changed-reading": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-no-key": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-invalid-der": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-gt": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-ge": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-lt": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-le": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-eq": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "chargeit-eq2": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-wrong-key": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-space": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ocmf-space-changed": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p256": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p256-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p384": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p384-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p521": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ecdsa-p521-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519ctx": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519ctx-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519ph": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed25519ph-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed448": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed448-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed448ph": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ed448ph-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-44": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-44-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-65": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-65-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-87": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "suite-ml-dsa-87-bad": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512-pq": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512-classical": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512-path": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512-publication": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa44-ed25519-sha512-quorum": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ecdsa-p384-sha512": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ecdsa-p384-sha512-pq": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ecdsa-p384-sha512-classical": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ed25519-sha512": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ed25519-sha512-pq": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa65-ed25519-sha512-classical": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ecdsa-p384-sha512": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ecdsa-p384-sha512-pq": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ecdsa-p384-sha512-classical": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ed448-shake256": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ed448-shake256-pq": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "hybrid-mldsa87-ed448-shake256-classical": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "trust-historical": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "trust-current": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "trust-expired": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "trust-published": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "trust-wrong-anchor": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-ev-valid": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-ev-primary": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-ev-counter": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-explicit": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-default": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-external": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-mismatch": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-collision": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-reverse": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-valid": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-negative": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-input": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-missing": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-exchanged": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-policy": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "vep-log": [
+    "openssl",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-external-conflict": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "ctr-external-conflict-reversed": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "energy-large": [
+    "openssl",
+    "dotnet",
+    "report-ts",
+    "report-chromium"
+  ],
+  "energy-scaled": [
+    "openssl",
+    "dotnet",
+    "report-ts",
+    "report-chromium"
+  ],
+  "energy-conflict": [
+    "openssl",
+    "dotnet",
+    "report-ts",
+    "report-chromium"
+  ],
+  "energy-bidirectional": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ]
+}

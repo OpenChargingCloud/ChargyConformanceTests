@@ -1,0 +1,32 @@
+{
+  "id": "suite-ml-dsa-44",
+  "profile": "suite",
+  "version": 1,
+  "mode": "binary",
+  "source": "OpenSSL 3.5.9 pkeyutl synthetic test",
+  "reason": "Check ML-DSA-44 message raw",
+  "keyOrigin": "synthetic raw key, no key ID",
+  "derivation": "Strict hex decoding of message and signature. SPKI from algorithm and raw public key.",
+  "algorithm": "ML-DSA-44 message raw",
+  "required": [
+    "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
+    "report-ts",
+    "report-chromium"
+  ],
+  "files": [
+    {
+      "role": "suite",
+      "path": "corpus/bytes/suite-ml-dsa-44.json",
+      "name": "suite.json",
+      "mediaType": "application/json",
+      "bytes": 7592,
+      "sha256": "4c88bdd957d047164fc18c9fbe1b9f849c764ef5a6d3aa6600b4ba8076348319"
+    }
+  ],
+  "policy": {},
+  "evaluatedAt": "2026-11-01T00:16:21.000Z",
+  "oracle": "corpus/oracles/suite-ml-dsa-44.json"
+}
