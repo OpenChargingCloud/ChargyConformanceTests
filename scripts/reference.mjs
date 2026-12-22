@@ -17,7 +17,7 @@ mkdirSync(dir, { recursive: true });
 const save = (name, data) => writeFileSync(join(dir, name), JSON.stringify(data, null, 2) + "\n");
 const git = (cwd, ...args) => execFileSync("git", ["-C", join(root, cwd), ...args], { encoding: "utf8" }).trim();
 const commits = { repository: git(".", "rev-parse", "HEAD") };
-for (const name of ["ChargyCore.TS", "ChargyCore.NET", "Styx", "Hermod"]) {
+for (const name of ["ChargyCore.TS", "ChargyCore.NET", "Styx", "Hermod", "COSE.NET", "DCC.NET", "MetrologicalCBOR.NET"]) {
     const pin = git(".", "rev-parse", "HEAD:libs/" + name);
     commits[name] =
         scope === "isolated" && name !== "ChargyCore.TS" ? { pin } : { pin, head: git("libs/" + name, "rev-parse", "HEAD") };

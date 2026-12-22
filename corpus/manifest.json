@@ -2857,6 +2857,156 @@
       ]
     },
     {
+      "id": "fixture:DCC/dc-overbilling-60kwh/dcc-trust-policy.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/dc-overbilling-60kwh/dcc-trust-policy.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/dc-overbilling-60kwh/dcc-trust-policy.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/dc-overbilling-60kwh/ev-inlet-meter-dcc.xml",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/dc-overbilling-60kwh/ev-inlet-meter-dcc.xml",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/dc-overbilling-60kwh/ev-inlet-meter-dcc.xml"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/dc-overbilling-60kwh/session.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/dc-overbilling-60kwh/session.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/dc-overbilling-60kwh/session.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/dc-overbilling-60kwh/station-meter-dcc.xml",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/dc-overbilling-60kwh/station-meter-dcc.xml",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/dc-overbilling-60kwh/station-meter-dcc.xml"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/hpc-connector-degradation/dcc-trust-policy.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/hpc-connector-degradation/dcc-trust-policy.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/hpc-connector-degradation/dcc-trust-policy.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/hpc-connector-degradation/hpc-station-cable-dcc.xml",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/hpc-connector-degradation/hpc-station-cable-dcc.xml",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/hpc-connector-degradation/hpc-station-cable-dcc.xml"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/hpc-connector-degradation/session.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/hpc-connector-degradation/session.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/hpc-connector-degradation/session.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/v2g-asymmetric-bias/dcc-trust-policy.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/v2g-asymmetric-bias/dcc-trust-policy.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/v2g-asymmetric-bias/dcc-trust-policy.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/v2g-asymmetric-bias/session.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/v2g-asymmetric-bias/session.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/v2g-asymmetric-bias/session.json"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
+      "id": "fixture:DCC/v2g-asymmetric-bias/v2g-station-meter-dcc.xml",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "DCC/v2g-asymmetric-bias/v2g-station-meter-dcc.xml",
+          "path": "libs/ChargyCore.TS/tests/fixtures/DCC/v2g-asymmetric-bias/v2g-station-meter-dcc.xml"
+        }
+      ],
+      "tags": [
+        "DCC"
+      ]
+    },
+    {
       "id": "fixture:EDL40/edl-40-01.xml",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -4342,6 +4492,171 @@
       ]
     },
     {
+      "id": "fixture:VerificationReportFlow/expected.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/expected.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/expected.json"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/keys.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/keys.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/keys.json"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/record.chargy",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/record.chargy",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/record.chargy"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/release-reference.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/release-reference.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/release-reference.json"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step1-deviating.vep",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step1-deviating.vep",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step1-deviating.vep"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step1-export.vep",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step1-export.vep",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step1-export.vep"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step1-tampered.vep",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step1-tampered.vep",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step1-tampered.vep"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step2-endorsed.vepl",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step2-endorsed.vepl",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step2-endorsed.vepl"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step2-refused.vepl",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step2-refused.vepl",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step2-refused.vepl"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step2-unknown-service.vepl",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step2-unknown-service.vepl",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step2-unknown-service.vepl"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
+      "id": "fixture:VerificationReportFlow/step2-wrong-package.vepl",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReportFlow/step2-wrong-package.vepl",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReportFlow/step2-wrong-package.vepl"
+        }
+      ],
+      "tags": [
+        "VerificationReportFlow"
+      ]
+    },
+    {
       "id": "fixture:chargeIT/bsm/bsm-ws36a-good.json",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -4620,6 +4935,21 @@
         {
           "name": "time/ec-tsa.der",
           "path": "libs/ChargyCore.TS/tests/fixtures/time/ec-tsa.der"
+        }
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "fixture:time/endorsing-tsa.der",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time/endorsing-tsa.der",
+          "path": "libs/ChargyCore.TS/tests/fixtures/time/endorsing-tsa.der"
         }
       ],
       "tags": [

@@ -14,6 +14,7 @@
 using System.Diagnostics;
 using cloud.charging.open.chargy.Crypto;
 using cloud.charging.open.chargy.EV;
+using org.GraphDefined.Vanaheimr.COSE;
 using org.GraphDefined.Vanaheimr.Illias;
 using cloud.charging.open.chargy.Formats.OCMF;
 using cloud.charging.open.chargy.Formats.EMH;

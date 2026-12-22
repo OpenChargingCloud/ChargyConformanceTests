@@ -22,3 +22,12 @@
 [submodule "Hermod"]
 	path = libs/Hermod
 	url = https://github.com/Vanaheimr/Hermod.git
+[submodule "COSE.NET"]
+	path = libs/COSE.NET
+	url = https://github.com/Vanaheimr/COSE.NET.git
+[submodule "DCC.NET"]
+	path = libs/DCC.NET
+	url = https://github.com/Vanaheimr/DCC.NET.git
+[submodule "MetrologicalCBOR.NET"]
+	path = libs/MetrologicalCBOR.NET
+	url = https://github.com/Vanaheimr/MetrologicalCBOR.NET.git

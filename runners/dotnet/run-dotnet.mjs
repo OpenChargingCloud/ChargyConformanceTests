@@ -14,10 +14,11 @@
 //     node runners/dotnet/run-dotnet.mjs [--platform dotnet] [--chargycore-net <dir>] [--filter <regex>]
 //
 // --chargycore-net defaults to the libs/ChargyCore.NET submodule. Any other checkout
-// works, as long as Styx and Hermod sit next to it (its projects reference
-// ..\..\Styx and ..\..\Hermod).
+// works, as long as the repositories its projects reference sit next to it:
+// Styx, Hermod, COSE.NET, DCC.NET and MetrologicalCBOR.NET.
 
 import { execFileSync } from "node:child_process";
+import { existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
@@ -36,6 +37,11 @@ const { values } = parseArgs({
 
 const project   = join(root, "runners", "dotnet", "ChargyConformanceRunner", "ChargyConformanceRunner.csproj");
 const coreDir   = resolve(root, values["chargycore-net"]);
+// Styx, COSE.NET and DCC.NET must all use the same MetrologicalCBOR assembly;
+// COSE.NET would otherwise take the copy in its own submodule.
+const cborProject = join(coreDir, "..", "MetrologicalCBOR.NET", "MetrologicalCBOR", "MetrologicalCBOR.csproj");
+if (existsSync(cborProject)) process.env.MetrologicalCBORProject ??= cborProject;
+
 const outputDir = join(root, "runners", "dotnet", "ChargyConformanceRunner", "bin", values.platform);
 
 execFileSync("dotnet", [ "build", project, "-c", "Release", "-nologo", "-v", "quiet",

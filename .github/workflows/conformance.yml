@@ -19,6 +19,10 @@ jobs:
         os: [windows-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
+    env:
+      # One MetrologicalCBOR assembly for Styx, COSE.NET and DCC.NET, in the restore as
+      # well as in run-dotnet.mjs, which builds without restoring.
+      MetrologicalCBORProject: ${{ github.workspace }}/libs/MetrologicalCBOR.NET/MetrologicalCBOR/MetrologicalCBOR.csproj
     steps:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7

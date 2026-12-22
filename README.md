@@ -14,7 +14,8 @@ vectors, and fails as soon as two platforms disagree.
 libs/                         git submodules
   ChargyCore.TS/  ChargyGUI.TS/  ChargyWebApp/   the code under test
   ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/
-  Styx/  Hermod/                                 ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod
+  Styx/  Hermod/  COSE.NET/  DCC.NET/            ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod, …
+  MetrologicalCBOR.NET/                          shared by Styx, COSE.NET and DCC.NET
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)
 corpus/vectors/*.vector.json  independent binary profiles, validated against versioned schemas
@@ -143,6 +144,7 @@ git -C _wt/poi checkout --detach 9a34ab33e8a0ef15217d4a175f8189a243b9451b
 (cd _wt/poi && npm ci --ignore-scripts && npm run build && npm pack --ignore-scripts)
 (cd _wt/report-ts && npm ci --ignore-scripts && npm install --no-save --ignore-scripts ../poi/*.tgz && npm run build)
 node scripts/run-all.mjs --setup --only ts-core
+export MetrologicalCBORProject="$PWD/libs/MetrologicalCBOR.NET/MetrologicalCBOR/MetrologicalCBOR.csproj"
 dotnet restore runners/dotnet/ChargyConformanceRunner
 ```
 
