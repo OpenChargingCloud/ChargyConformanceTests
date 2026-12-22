@@ -74,6 +74,17 @@ jobs:
           dotnet restore runners/dotnet/ChargyConformanceRunner
           echo "CHARGY_OFFLINE=1" >> "$GITHUB_ENV"
 
+      # npm cannot install Electron's sandbox helper as root:4755, and Ubuntu's
+      # AppArmor blocks the user namespaces Chromium would use instead. Without
+      # this step Electron refuses to start; the sandbox stays on.
+      - name: Set up the Electron sandbox
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sandbox=libs/ChargyDesktopApp/node_modules/electron/dist/chrome-sandbox
+          sudo chown root:root "$sandbox"
+          sudo chmod 4755 "$sandbox"
+
       - name: Isolated verification
         run: node scripts/run-all.mjs --reference
 
