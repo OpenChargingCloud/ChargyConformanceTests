@@ -74,9 +74,11 @@ export function compare(cases, platforms, outputs, scope = "differential") {
         }
         for (const [left, right] of [
             ["ts-core", "dotnet"],
+            ["ts-core", "rust"],
             ["ts-core", "ts-core-chromium"],
             ["report-ts", "report-chromium"],
             ["report-ts", "dotnet"],
+            ["report-ts", "rust"],
         ]) {
             if (observed[left] && observed[right]) {
                 check(left + " vs " + right, observed[left], observed[right]);

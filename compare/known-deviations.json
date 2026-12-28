@@ -22,6 +22,11 @@
       "platform": "^desktop-electron-http$",
       "referenceResult": "^{\"kind\":\"(?!ctr\"|live-link\")",
       "reason": "By design of the DesktopApp HTTP API: QUERY /convert only answers charge transparency records and live links. Anything else (a public key file, a URL, an error) is answered with HTTP 400 and a message, so there is no status to compare."
+    },
+    {
+      "platform": "^(web|desktop|mobile)-",
+      "vector": "^tampered:",
+      "reason": "The apps still use the released chargy-core 0.27.0, which does not compare all shown fields with the signed data and calls these edited records valid. Remove this entry when the apps use the first release with the fix (CHANGELOG.md of ChargyCore.TS, Security)."
     }
   ]
 }

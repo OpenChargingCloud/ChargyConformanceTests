@@ -98,7 +98,7 @@ export function preflight(seen = new Set()) {
         assert(v.required.includes("openssl"), v.id + " requires independent verification");
         for (const runner of v.required)
             assert(
-                ["openssl", "ts-core", "dotnet", "ts-core-chromium", "report-ts", "report-chromium"].includes(runner),
+                ["openssl", "ts-core", "dotnet", "rust", "ts-core-chromium", "report-ts", "report-chromium"].includes(runner),
                 runner,
             );
         inputs(v);

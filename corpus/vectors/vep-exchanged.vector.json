@@ -10,6 +10,7 @@
   "algorithm": "ES384 / SHA-384 / P-384 / fixed 48+48 / COSE key thumbprint",
   "required": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],

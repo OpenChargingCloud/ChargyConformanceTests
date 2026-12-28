@@ -11,7 +11,7 @@
 
 // Builds corpus/manifest.json: the list of test vectors every platform runs.
 //
-// Three sources:
+// Four sources:
 //
 //  1. "golden" vectors: every expect*VerificationReport*(...) call in the
 //     ChargyCore.TS test suite. These carry the exact input files (some vectors
@@ -25,6 +25,10 @@
 //
 //  3. Reference vectors have immutable IDs and independent expectations.
 //     Preflight checks all IDs before adding any of them to the manifest.
+//
+//  4. "tampered" vectors: exported records edited afterwards. The signed data in
+//     them still verifies, but no platform may call the session valid. See
+//     corpus/build-tampered.mjs.
 //
 //     node corpus/build-manifest.mjs
 
@@ -180,6 +184,19 @@ for (const { vector, path, descriptorSha256, oracleSha256 } of preflight(seenIds
                 descriptor:path, descriptorSha256, oracleSha256, files:vector.files, tags:[vector.profile] });
 }
 
+// --- 4. Exported records edited afterwards --------------------------------------
+
+for (const { id, path, valid } of JSON.parse(readFileSync(join(root, "corpus", "tampered", "index.json"), "utf8")))
+    addVector({
+        id,
+        source: "corpus/build-tampered.mjs",
+        kind:   "tampered",
+        mode:   "binary",
+        files:  [{ name: path.split("/").at(-1), path }],
+        valid,
+        tags:   [ "tampered" ]
+    });
+
 function tagsOf(fixture) {
     const tags = [ fixture.split("/")[0] ];
     if (fixture.startsWith("CTR-EV/"))
@@ -200,4 +217,5 @@ writeFileSync(join(root, "corpus", "manifest.json"), JSON.stringify(manifest, nu
 console.log(`corpus/manifest.json: ${vectors.length} vectors ` +
             `(${vectors.filter(v => v.kind === "golden").length} golden, ` +
             `${vectors.filter(v => v.kind === "fixture").length} fixture, ` +
-            `${vectors.filter(v => v.kind === "reference").length} reference)`);
+            `${vectors.filter(v => v.kind === "reference").length} reference, ` +
+            `${vectors.filter(v => v.kind === "tampered").length} tampered)`);

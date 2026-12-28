@@ -5022,7 +5022,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-eq.vector.json",
-      "descriptorSha256": "98550459e8574345d54c7ab9ebeb2022116a5c8dbd5b253342a90dc42330e412",
+      "descriptorSha256": "43103de78ff4ef4c6ddeaaffc42e25a2966e3244067eca2d3577072c760d387a",
       "oracleSha256": "d6cd7d85ee46f887bf898d33202acee0fd2bcbc19cd0b9a90ba860adecfd0e29",
       "files": [
         {
@@ -5044,7 +5044,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-eq2.vector.json",
-      "descriptorSha256": "63fad0fa32a667bfba76f7c72677fe3b8b36e79a6a50809e9263f5884093c531",
+      "descriptorSha256": "a3674f0e19dcda874d4450cfdcd9417f7502cd66ab69294f4fbdd448df9f6acc",
       "oracleSha256": "e4694a21b55e319539538518fe8a161d41cf20db65d33feec48789d10a0bda02",
       "files": [
         {
@@ -5066,7 +5066,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-ge.vector.json",
-      "descriptorSha256": "e4444662634244bc564481b01333d1425bed69765e8f1f8be781554f00114abb",
+      "descriptorSha256": "c36d9abb15ff69bc0ca2fd8729caf2fa8d104c1573109c6cbd057740bb0a2e4c",
       "oracleSha256": "c5e6fbd6ce1dc86770c59a0c5d57072a2df3666ae5466e9efe8d8d2cb68fa3e7",
       "files": [
         {
@@ -5088,7 +5088,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-gt.vector.json",
-      "descriptorSha256": "e14a772226abe1b8f33e5a9b8484aff5714229990e311f474d5ac4dae2679b50",
+      "descriptorSha256": "7988fb08e2d6ffb55ab6d1d8f070a5ef884a925df01f239d10144232b79f8de6",
       "oracleSha256": "0630431fec346e33c64f7e2bf858fc055cbdf00fb28eccc71229d22b2b4678f7",
       "files": [
         {
@@ -5110,7 +5110,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-le.vector.json",
-      "descriptorSha256": "12b61fa154f5cdc7f62f86b4490c4912479dcbb037f427bc6e228b5209a6f080",
+      "descriptorSha256": "a17e798775c0993f534c88a642de3810ddbb0dfdc7b5d40c4f28ea20046dfbc0",
       "oracleSha256": "d75bd9f50b943f93a8ee4fa17eb63bcd4b3cca33283ba5e4bd0e54d25a2b9a7d",
       "files": [
         {
@@ -5132,7 +5132,7 @@
       "mode": "binary",
       "profile": "chargeit",
       "descriptor": "corpus/vectors/chargeit-lt.vector.json",
-      "descriptorSha256": "2439a5614d0df3145aa428e29114cb17c24eacd26dce98b886a2cc71dd8c3716",
+      "descriptorSha256": "12d2669209f3cbb07791cf0130539d1fe5f66fd92db30d523e2afb0dc9e1798e",
       "oracleSha256": "c464d9f6f9e383dc243a31dae149552af3f8e6cc39184340f17ba574ed521fa6",
       "files": [
         {
@@ -5154,7 +5154,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-collision.vector.json",
-      "descriptorSha256": "121618a5ad3a59cfe90255eef69ee1c219923fbd19d78585e1f1063152a7b5f9",
+      "descriptorSha256": "9dbe7f5e7220d6c088fa1dffe5899559b52ff63a462794b6d09668b7bb2e6286",
       "oracleSha256": "808efd1b51eaa99683e723d1ffc06ca2ed0bcc27af8b05001d3f1febedffa1a4",
       "files": [
         {
@@ -5176,7 +5176,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-default.vector.json",
-      "descriptorSha256": "e91fa8bfb5f908ca882d2d882d2c12e0a9869d0fe01f6a3d9f5573540d98dfac",
+      "descriptorSha256": "f7283dd045170353c465b32d2ca235a873ad0e3e78d57f28d52ed3c0d883adb3",
       "oracleSha256": "da91683c1aed8b617a23bf73a5e605ba18a5cdb6f5a22038261eb312b19ec37d",
       "files": [
         {
@@ -5198,7 +5198,7 @@
       "mode": "binary",
       "profile": "cose",
       "descriptor": "corpus/vectors/ctr-ev-counter.vector.json",
-      "descriptorSha256": "adadc507f46869503319ce7532f1077b2eb2e602e779d772b50bd9362f3364da",
+      "descriptorSha256": "55c63eaf3c992b979282ac0b203a55488d3bdddf1cc36e792566e86d3581c56c",
       "oracleSha256": "0629f59ad7b5447a616378429746de4b88bac091be59d8c07fdc15fb58e9a16f",
       "files": [
         {
@@ -5228,7 +5228,7 @@
       "mode": "binary",
       "profile": "cose",
       "descriptor": "corpus/vectors/ctr-ev-primary.vector.json",
-      "descriptorSha256": "31079633616aba72b25c94c65dec3821c53f2c3416f3c6d56c8587d657d6be22",
+      "descriptorSha256": "d58a06bb6fe9945b1341b430a3cad3bc5f11fb0df390d4a41339bd99c45eb336",
       "oracleSha256": "22318760992c6320bc6ec61a9a7ed90b1919369d990b89843c4288e267c0c501",
       "files": [
         {
@@ -5258,7 +5258,7 @@
       "mode": "binary",
       "profile": "cose",
       "descriptor": "corpus/vectors/ctr-ev-valid.vector.json",
-      "descriptorSha256": "5049b483b78e9d3e89a4f98a4090da0a31cf297a2706060472dbf8572f4c2b67",
+      "descriptorSha256": "e189b448eb8808af87ccd864439ca5f79f384b15be3db482573e3a2adb397897",
       "oracleSha256": "2eea4d3c24c02f435f3ba5576a6aaa87144614f1215d46b5f786aa6ede0115d0",
       "files": [
         {
@@ -5288,7 +5288,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-explicit.vector.json",
-      "descriptorSha256": "43f9451ca45b252ba0042e957245d8b5e5dc0886824297e80ba38b5dfe163fea",
+      "descriptorSha256": "185aa2aa704ec7d509c90a9d10536f0f52a9987cfb77d4991ac8ccf4514f67b3",
       "oracleSha256": "56effb72ba9746cab595d2bcc80c1c7bc8ffff48259f3f53083306e1c871f6fb",
       "files": [
         {
@@ -5310,7 +5310,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-external-conflict-reversed.vector.json",
-      "descriptorSha256": "5d9c4106cdd0cf7903eb09ec364edbfd1f1f7ce34e886f7c0a2b72a4f123e04a",
+      "descriptorSha256": "61bc1e9a908617030a027457260e736030bb1a43866c522056ddac410edb8189",
       "oracleSha256": "2bd8a8c8273ccb71114befaa797e196b517a957422cb35e05c98abb38b23e128",
       "files": [
         {
@@ -5340,7 +5340,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-external-conflict.vector.json",
-      "descriptorSha256": "a8eabde8b267213f9ff1fbdb97a8ae84eb286fbe2ee6693693370c1c8557cc07",
+      "descriptorSha256": "4e94597a8e70c2ea9179f71bee27bdd39f7683cd44325f880d43b548d2d38f12",
       "oracleSha256": "88e41a13d29c532671412d7d9c313eaa985dadbc5c5f5ad509250d8bbf1b6d32",
       "files": [
         {
@@ -5370,7 +5370,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-external.vector.json",
-      "descriptorSha256": "7c89a93f3f6b6c383eee19720be12958fd8f3de654fc2ad69d2bd0cbe4592353",
+      "descriptorSha256": "4a21ead3611c23a649c2b36a85b22a329b46d7d72d35c9cb969d830dec1e2992",
       "oracleSha256": "90f918b07157e11f05974b8ce34c6b0e30bfa6a3dee8ba8db72a8d5d5f91d54a",
       "files": [
         {
@@ -5400,7 +5400,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-mismatch.vector.json",
-      "descriptorSha256": "c59bdec21c536430985fbb47ff91677680b4b2561c28378f2b9c0a90d6ecbf90",
+      "descriptorSha256": "a33261a02777c31f7607dab583e2a165c47f60c9c8972230385d27fdee7393bd",
       "oracleSha256": "a901ebb602fd389527643806285687ff4918d302858a5b097d592b04f470fedb",
       "files": [
         {
@@ -5422,7 +5422,7 @@
       "mode": "binary",
       "profile": "ctr",
       "descriptor": "corpus/vectors/ctr-reverse.vector.json",
-      "descriptorSha256": "482f81ec47ce2ceac990b6362c3d80c6979d3b17ed23c8bc29cb50a5cb8ba651",
+      "descriptorSha256": "cd47f5ae4562872aaff2ce984efc3e7111cd60f281ebf6b14fa8278feba147a9",
       "oracleSha256": "54df6fd074d3ba77afc74b38e32483593a961297a7b07d03788bee8bc2b4851f",
       "files": [
         {
@@ -5444,7 +5444,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-bidirectional.vector.json",
-      "descriptorSha256": "f1c5a9a7344ee7efc756380e4239b4076ca4092d4a0bfcb81bb29829f8e9ab9d",
+      "descriptorSha256": "8c5ac55a00472b991e0024125ecf6bc87addf13bcf81c91e4fafd98e5c29f8d7",
       "oracleSha256": "dd2eace44008c672b77e817806fc712fa29e30e8b6455c70903e9d93eb91d2c5",
       "files": [
         {
@@ -5466,7 +5466,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-conflict.vector.json",
-      "descriptorSha256": "4f6292cdb51b535b8c6ee5bc2a19dc3593879672f0b15aeac825784d77f2f7b1",
+      "descriptorSha256": "e4a28f1b6be6c11d77f91597ebe1517bdbc69fdfbdae2af1b1e74bc624da25d6",
       "oracleSha256": "641ec4461883a4ba3792a47fd6870490e2978149b8e07d0a0d388d1aa56d41f6",
       "files": [
         {
@@ -5488,7 +5488,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-large.vector.json",
-      "descriptorSha256": "f5e48329dcc89fdaefd3172e99535158f0418ba40f9606895714ca126b7bffd1",
+      "descriptorSha256": "6cd2042cc18015f976fe35834639fa4ede7379c55bdc5902eb5297eaaa14d6ef",
       "oracleSha256": "c444f768f932a09eb9eada1b0f98441ab24221f72341a87a823726f470a6b251",
       "files": [
         {
@@ -5510,7 +5510,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-scaled.vector.json",
-      "descriptorSha256": "a556798a16136b216c6c75b4de33ff47de8d6d7839c7e647d2304749c4d004be",
+      "descriptorSha256": "f58b6931c321f3b8e70e4f41e0f850807ddbc6e54631d99fa5ce34c8a756b5ea",
       "oracleSha256": "fa618ad711711bde647fc04c8fdd727b620f175fbf2594f5a00311c6ae515859",
       "files": [
         {
@@ -5928,7 +5928,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-invalid-der.vector.json",
-      "descriptorSha256": "35afd15bfe34e15e509f21985c749c29e320cf1b69bbf39449ff6ffb4065ffef",
+      "descriptorSha256": "c2197b087fbc5ba25ab97d89d11fed8762f1967c01a504c6bb3167e694751d94",
       "oracleSha256": "eb4c8407d18cff4acebb3675b9e04ddf070634813447a274a77f94ae8e0364aa",
       "files": [
         {
@@ -5958,7 +5958,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-no-key.vector.json",
-      "descriptorSha256": "f171172083ad1036c5e351a33b2f05a527dad0adfd04a0383a3a2d20944d2bae",
+      "descriptorSha256": "92932a79fbd9b6f702424044b5182a4f00ecb5e4bf2dd0507a726d59df47a241",
       "oracleSha256": "d9f32c8b61ffd729deecd9d7636ac86f184d3db2740395aebcc94107643ad430",
       "files": [
         {
@@ -5980,7 +5980,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-p256-01-changed-reading.vector.json",
-      "descriptorSha256": "8223798a16c2c8536019539bb90533b5c2847c582d8ea1261a034f0ba2ba5939",
+      "descriptorSha256": "8c15dd69bb56e63c9a5f8551531df1b74cc5be390e79fd1aac17119bcce706ac",
       "oracleSha256": "3dbe1987d56f8b77d4de195fb07b596ce13c285128ba31da7602f4e733ca7ee9",
       "files": [
         {
@@ -6010,7 +6010,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-p256-01-valid.vector.json",
-      "descriptorSha256": "3a2ffa2f6c99bcaeb4c87bd1602641c593215f5303689b3338f54dcca27d545d",
+      "descriptorSha256": "1ef3446ef99cd843057e1cafa84b29d7648bdf4828c2c5d65c8bdf671fdc71cd",
       "oracleSha256": "8b33ae5c72d6105fe0ec020e836e1d25727715b81db2ab26fde6e321c2655ac4",
       "files": [
         {
@@ -6040,7 +6040,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-space-changed.vector.json",
-      "descriptorSha256": "ebcaa88b34b473b793945024e0bfaa5146379631cf3275206a35a20da7778427",
+      "descriptorSha256": "b77840b1cab24eee8faf1262775f9519e56f9b3a5e04530e15359941ee3c4a2a",
       "oracleSha256": "5fead2c2e662b11b710d308347f103a50b9404f0d41f750c25e19885fd49c044",
       "files": [
         {
@@ -6070,7 +6070,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-space.vector.json",
-      "descriptorSha256": "9f4bd0edbe7d48929572134e839d9c76835d74f13c1f8262d3171ff5076a20a3",
+      "descriptorSha256": "81ff371e2d1ef00cc387f8bc9417ff532cda494d04071dd4148d7307a8283eed",
       "oracleSha256": "723958ac13ebd7cd5b67775f1907b97b20e45d7fc309b792a5ff263aafcdcb32",
       "files": [
         {
@@ -6100,7 +6100,7 @@
       "mode": "binary",
       "profile": "ocmf",
       "descriptor": "corpus/vectors/ocmf-wrong-key.vector.json",
-      "descriptorSha256": "76e51b6ff48ec7217c717d5fac10bed4ed601aedf438c36e60ff1d353e1ba4ed",
+      "descriptorSha256": "53c9a545d132f9ef98c0e2495a25cf65bcdc3dd03dcce15e198586bd4c097784",
       "oracleSha256": "b0aebcb3cc5297c9b205bfb996adeb92b850089824a219c5b93b07e8f08ba707",
       "files": [
         {
@@ -6130,7 +6130,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p256-bad.vector.json",
-      "descriptorSha256": "49d05b0efd693ed1863e34c97215d1daeb2310a52c10ef267ea4cbae471669f2",
+      "descriptorSha256": "243e8e333adc87006e74dc35c667008b083abfee0e9302dd5f8eab4d9787b81c",
       "oracleSha256": "2a1de40154d70f3e1fb42eaf79da8f2d478acafe975e849ebba0891fa44fe39a",
       "files": [
         {
@@ -6152,7 +6152,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p256.vector.json",
-      "descriptorSha256": "23bfc6d9aa6f1b56a68450131fcac3f4bce275812fab12a586e060174df00933",
+      "descriptorSha256": "844c4c840f8dafbcc374c42cb6c660898ef8e8795f80064fcf6ee71177daf53f",
       "oracleSha256": "2bba47dd184fdb8eb60d8c13ccf1feda6cc35d293809b2d5cdc29bb3975523c4",
       "files": [
         {
@@ -6174,7 +6174,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p384-bad.vector.json",
-      "descriptorSha256": "c523d5d5e28d911e4fa94b842c3af7c991e0f3bacee30d094a82a3fdd2180130",
+      "descriptorSha256": "0941eb5e059d84d792b12d1e496586ef9bf8e5b68b87eb080c7207817e94125f",
       "oracleSha256": "49e17e49222469e3246e46ec3794a42be7dfe7fcf8ffd2fc42c1469df7e5e510",
       "files": [
         {
@@ -6196,7 +6196,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p384.vector.json",
-      "descriptorSha256": "9e4faaa47589d937f51792020f1c5e121b0763824ac15cc910f50b148cb696a4",
+      "descriptorSha256": "d8e6493c2e0d25157cabd9cb8aa3063e753af9eaa6d2d81fce7133306ee1a3e5",
       "oracleSha256": "9b0632326881894246f727d39ea793d1e0bb99e9cc506dd3d5dbebd14b178fc4",
       "files": [
         {
@@ -6218,7 +6218,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p521-bad.vector.json",
-      "descriptorSha256": "ce92a40aefb2c4ddde3dd75ab0189bb9acae04891e3adce385d62dd6dcf1a789",
+      "descriptorSha256": "e4190b83562d6cdcb70d9670ecf56db71fb4b4052d7e8ba53692f700c71da725",
       "oracleSha256": "d1e7cef992272a4cea2377f53f29dc0a074e03f91c62faa7a6488c50e708383e",
       "files": [
         {
@@ -6240,7 +6240,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ecdsa-p521.vector.json",
-      "descriptorSha256": "60bb7bb85d576d06da248cba2338225e753e89c17da8fe6fc533c6c2ad0f16b0",
+      "descriptorSha256": "915a20157d80cf23d3cecfb21f1274cb304da84087959b7262f31653d1d3fad5",
       "oracleSha256": "a8372f346d2afce9e5104d23afe0f8b0c4b63eb3d71b3b60d7207962d68748a0",
       "files": [
         {
@@ -6262,7 +6262,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ed25519-bad.vector.json",
-      "descriptorSha256": "08b1fe0813f3031847f2e2b3135be3b66db49d491cc9528f882ecb6b50d34ed8",
+      "descriptorSha256": "099c7692985226016b2699b5757d88cd2975682247d05b288ae9e19784118f3a",
       "oracleSha256": "6fac7b85c2695936df752af622731206339ef507f7ef4fc38b0b8a7313ba3758",
       "files": [
         {
@@ -6284,7 +6284,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ed25519.vector.json",
-      "descriptorSha256": "aace7112d93d3b97465f897497b6605fbeed5c0c4e06df54b1602b289b79ff84",
+      "descriptorSha256": "1e8c3acc040e9aab32f888b6dec5ba5d2c5bbcaed172d59335db03bfe6d5e8a0",
       "oracleSha256": "29a441aed5ed59cde521f886fc9b72e595600874b3e5fe87172f40d55a8dbe6b",
       "files": [
         {
@@ -6394,7 +6394,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ed448-bad.vector.json",
-      "descriptorSha256": "7b85d7e143fd91ae6852fff6bcb791b69e951c8f3b970e94dc565e5ca7980194",
+      "descriptorSha256": "6a4bb511ec3e81d1656196a65a05e5cc3d4c477af56d7737954a796c33226c21",
       "oracleSha256": "391c4365c2f3a0f2e744f1fa35f7917eea1779d682bd4a8fdfa785cb24623f9d",
       "files": [
         {
@@ -6416,7 +6416,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ed448.vector.json",
-      "descriptorSha256": "edcea16a090e8baa9a77450211e1d7fa720a4209891c688f80922144a98f62fd",
+      "descriptorSha256": "5e3fdfdc5fb72628fb96f0c74cd84c1748213d44a35c238dfa22953bf8a33ac9",
       "oracleSha256": "fe4f6412d4b3b58af38cb9eb00c2fce0ba8332b07e2931fb3b995cd81575f8d3",
       "files": [
         {
@@ -6482,7 +6482,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-44-bad.vector.json",
-      "descriptorSha256": "91dc6e960f12201e600db356b59a78b7d9bc24e6a127b7300a875146f953368c",
+      "descriptorSha256": "bf3531a1f0b5a244e48ae892aea9d0ea8851be85d205c48994dcf7639d9b606c",
       "oracleSha256": "785b7ad72a9b22f86212132c310bee03a216052ccbe27b45317f143a37125960",
       "files": [
         {
@@ -6504,7 +6504,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-44.vector.json",
-      "descriptorSha256": "7bf95a785bc3f94ee8985c40ab4e308aff77f182268956e817476bab0a692242",
+      "descriptorSha256": "486baec633bf7771cb69461f17b92e86363e85c85976733df2856eb261e8cde6",
       "oracleSha256": "ff91e2cbae92252c74c1d7c26c17bf1c21a844224dd63729da71018555c816e7",
       "files": [
         {
@@ -6526,7 +6526,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-65-bad.vector.json",
-      "descriptorSha256": "26f00e7f67f912818ab0340603ce305ea4c24e1510e259401afa9f4eae34cbd8",
+      "descriptorSha256": "99724c754af142bcde953493d9b630f6f40463219738da52033522e37a5c402f",
       "oracleSha256": "be005eb40b70b15888e6b1ca4861e11319592f29142f5a42523dabe7305d8173",
       "files": [
         {
@@ -6548,7 +6548,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-65.vector.json",
-      "descriptorSha256": "46038fd08a113e394adcff07a2a3a7582848d92e3a4d272452752577cdb559b2",
+      "descriptorSha256": "1dd9bd4a62456c62efaf1c3174c8ff4ada76780203dc7690ecc006636b047518",
       "oracleSha256": "396df16671a33152873a544125f3c78494af3db8031ba3d30657bcc9999a56a9",
       "files": [
         {
@@ -6570,7 +6570,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-87-bad.vector.json",
-      "descriptorSha256": "2a8f837b687df40cce534337cc3345112e50750c94dda63063ff4f21223dcaad",
+      "descriptorSha256": "e83fd0762d959bf0d8814542e6b6b9fc5ed41ee0bd31294ce209981f5d4c170f",
       "oracleSha256": "a64e4b104f0c8c951d2a97d35389983719f2625d6a41fd1fd8829dac928f1a89",
       "files": [
         {
@@ -6592,7 +6592,7 @@
       "mode": "binary",
       "profile": "suite",
       "descriptor": "corpus/vectors/suite-ml-dsa-87.vector.json",
-      "descriptorSha256": "c597ae70aceb84721e48ecf4ac1b98655968b4d9b1599a306d8667739653b895",
+      "descriptorSha256": "2e54313978088bb70e9c409c93efe23fec76f542a375049e6d5158d37f2c3f11",
       "oracleSha256": "7f3f4dcda4fca9d3189666df8c4dfef56029e591e65262670647f36a725b217c",
       "files": [
         {
@@ -6614,7 +6614,7 @@
       "mode": "binary",
       "profile": "trust",
       "descriptor": "corpus/vectors/trust-current.vector.json",
-      "descriptorSha256": "8b9e783a72f660014d89a86472c6564e524cd64b0897ba0bbc889428f9da3cb6",
+      "descriptorSha256": "c483ac36c7de5c9363d29510a841471a7a149fc945acc2db5a41231e90ca726e",
       "oracleSha256": "3a9b6e80e3c98919352b3307e8e287a6186af273beb67d580ea8d069b5787938",
       "files": [
         {
@@ -6636,7 +6636,7 @@
       "mode": "binary",
       "profile": "trust",
       "descriptor": "corpus/vectors/trust-expired.vector.json",
-      "descriptorSha256": "26e5a4dca1d925a4eecd45abdf4980859cac7f185b6691def5ac5f22428cfa72",
+      "descriptorSha256": "b7824a5f72527b301232623d62fe2c0f18c8b79442c226075b3dd331c18095e5",
       "oracleSha256": "2560f28662f57a2bd0b8e19ea314752f50dc2faf1e5a0a5c79b1e403db4928f4",
       "files": [
         {
@@ -6658,7 +6658,7 @@
       "mode": "binary",
       "profile": "trust",
       "descriptor": "corpus/vectors/trust-historical.vector.json",
-      "descriptorSha256": "5e837a79fd8b0e5bbace7b455fd08a357ba424cbd378207fa9d2466e749b3097",
+      "descriptorSha256": "5b27bffaaa5751b24a82cd8cd26984b53975c9611c81a2f1b2e337d553b1c38c",
       "oracleSha256": "955d201a72c0a5a752b4a620fc2d8ea5926020691e9639343212d7b7bb13f0d8",
       "files": [
         {
@@ -6724,7 +6724,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-exchanged.vector.json",
-      "descriptorSha256": "9947466f3703af0bf4e03c0403e40ffcbf6667b3796af489d8c9f236793c8a65",
+      "descriptorSha256": "e7a1379da1265c4095c773c78602986d4389d8b705131c228df707081ac4e0f4",
       "oracleSha256": "8f0d960a12011c0a593703221699ac732f01ad8529949a51ca801673dbfa7a5b",
       "files": [
         {
@@ -6746,7 +6746,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-input.vector.json",
-      "descriptorSha256": "049c7a24a5a477c21b8125b1f2e768e432b4eb9d7d99fa2f079cba2cb35caac1",
+      "descriptorSha256": "88b92bc3081a4e4fabe27c19fafeff1b58535fdbd3b888c482881b068fb13aa2",
       "oracleSha256": "1e20dce5fc1f201d458722a5e69d86f1bc2b6ad8a1414e084deee6fcdd79c31b",
       "files": [
         {
@@ -6768,7 +6768,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-log.vector.json",
-      "descriptorSha256": "2d2dc2843c1b04dee6989390a7787668e9f4311fb38f9edd041305bf56e4df77",
+      "descriptorSha256": "6ce7f045acfeb1b6d0816730362c457920f5696251ebb193cf56121cb198b32f",
       "oracleSha256": "158fe91780fe75e0d5fada07bdd47cd7d8caab47bfa674b36db950898a5ba8c1",
       "files": [
         {
@@ -6790,7 +6790,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-missing.vector.json",
-      "descriptorSha256": "e52e34833926e2117d3b90d11bfbdc806d34fe83117aa82362927cdd82a5b5b1",
+      "descriptorSha256": "f5084a05074e8c9da3fe4980dedb3f69eb9de95e5ce9541ab8882abd2891a7f2",
       "oracleSha256": "2bbe8426d02758226f43078efef3b94d1bc6d1f8acac2d6e957c260f9b724e19",
       "files": [
         {
@@ -6812,7 +6812,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-negative.vector.json",
-      "descriptorSha256": "fb9bea4dc22daa5148867bd6c7a5fb6dd92a9c434997371c60d316d7790e23a1",
+      "descriptorSha256": "30fc56472166cb744f2572351bbd6fcc8f35a45093f2f7edc4b230b96173e767",
       "oracleSha256": "17762424146d5330f7e84bfbbbea08024be278fbf88c6929bc547eb220d47387",
       "files": [
         {
@@ -6834,7 +6834,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-policy.vector.json",
-      "descriptorSha256": "9cd0aca8cc570e28d9e7968a1ac3b18be89fbd41acf0779df2429a42d49162b8",
+      "descriptorSha256": "c4ed3c8d86f590f6073eb5844b02a52e61a50807e904bf309ba4bf24fbaecc67",
       "oracleSha256": "6a63046bba2302c1467b319e0239b1e7ced0e09866d4fb5b78b8c35b3cccf7f0",
       "files": [
         {
@@ -6856,7 +6856,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-valid.vector.json",
-      "descriptorSha256": "36fa6bf7cf966fd72c1b06c486392f82f00d793febe720ed275ed56f3cddaaa2",
+      "descriptorSha256": "9a23e3055e2e94445b2c161032cfd001e1eb74668a89c7ca794fb442d6bd4194",
       "oracleSha256": "5ef4c616ae159931c0621d0542ef68a4e5669b0ddb9391b83914cc384d0395fb",
       "files": [
         {
@@ -6870,6 +6870,1830 @@
       ],
       "tags": [
         "audit"
+      ]
+    },
+    {
+      "id": "tampered:alfen/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/alfen/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/alfen/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/alfen/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/alfen/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/alfen/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/alfen/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/alfen/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/alfen/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/alfen/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/alfen/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/alfen/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/wrapped-seconds-index",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-seconds-index.chargy",
+          "path": "corpus/tampered/alfen/wrapped-seconds-index.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/wrapped-scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-scale.chargy",
+          "path": "corpus/tampered/alfen/wrapped-scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:alfen/wrapped-pagination",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-pagination.chargy",
+          "path": "corpus/tampered/alfen/wrapped-pagination.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/bsm/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/bsm/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/bsm/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/bsm/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/bsm/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/bsm/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/bsm/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/bsm/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/bsm/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/bsm/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/wrapped-value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-value.chargy",
+          "path": "corpus/tampered/bsm/wrapped-value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/meter-except-signed",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter-except-signed.chargy",
+          "path": "corpus/tampered/bsm/meter-except-signed.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/phenomenon-unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomenon-unit.chargy",
+          "path": "corpus/tampered/bsm/phenomenon-unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/phenomenon-scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomenon-scale.chargy",
+          "path": "corpus/tampered/bsm/phenomenon-scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:bsm/phenomenon-register",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomenon-register.chargy",
+          "path": "corpus/tampered/bsm/phenomenon-register.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/chargepoint/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/chargepoint/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/chargepoint/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/chargepoint/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/chargepoint/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/chargepoint/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/chargepoint/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/chargepoint/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/chargepoint/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/chargepoint/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/chargepoint/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/additional-reading",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "additional-reading.chargy",
+          "path": "corpus/tampered/chargepoint/additional-reading.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:chargepoint/order",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "order.chargy",
+          "path": "corpus/tampered/chargepoint/order.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/edl/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/edl/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/edl/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/edl/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/edl/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/edl/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/edl/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/edl/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/edl/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/edl/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/edl/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl/wrapped-seconds-index",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-seconds-index.chargy",
+          "path": "corpus/tampered/edl/wrapped-seconds-index.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/edl40/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/edl40/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/edl40/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/edl40/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/edl40/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/edl40/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/edl40/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/edl40/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/edl40/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/not-already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "not-already-scaled.chargy",
+          "path": "corpus/tampered/edl40/not-already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:edl40/without-original",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "without-original.chargy",
+          "path": "corpus/tampered/edl40/without-original.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/emh/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/emh/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/emh/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/emh/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/emh/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/emh/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/emh/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/emh/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/emh/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/emh/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/emh/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/wrapped-seconds-index",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-seconds-index.chargy",
+          "path": "corpus/tampered/emh/wrapped-seconds-index.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:emh/reading-unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "reading-unit.chargy",
+          "path": "corpus/tampered/emh/reading-unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/mennekes/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/mennekes/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/mennekes/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/mennekes/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/mennekes/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/mennekes/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/mennekes/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/mennekes/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/mennekes/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/already-scaled",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "already-scaled.chargy",
+          "path": "corpus/tampered/mennekes/already-scaled.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/wrapped-time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-time.chargy",
+          "path": "corpus/tampered/mennekes/wrapped-time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/wrapped-seconds-index",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-seconds-index.chargy",
+          "path": "corpus/tampered/mennekes/wrapped-seconds-index.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/wrapped-scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-scale.chargy",
+          "path": "corpus/tampered/mennekes/wrapped-scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:mennekes/wrapped-pagination",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "wrapped-pagination.chargy",
+          "path": "corpus/tampered/mennekes/wrapped-pagination.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/ocmf/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/ocmf/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/ocmf/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/ocmf/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/ocmf/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/ocmf/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/ocmf/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/ocmf/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/ocmf/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/value-without-document",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value-without-document.chargy",
+          "path": "corpus/tampered/ocmf/value-without-document.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/value-without-original",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value-without-original.chargy",
+          "path": "corpus/tampered/ocmf/value-without-original.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:ocmf/public-key-value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "public-key-value.chargy",
+          "path": "corpus/tampered/ocmf/public-key-value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/unchanged",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unchanged.chargy",
+          "path": "corpus/tampered/pcdf/unchanged.chargy"
+        }
+      ],
+      "valid": true,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/value",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "value.chargy",
+          "path": "corpus/tampered/pcdf/value.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/time",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "time.chargy",
+          "path": "corpus/tampered/pcdf/time.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/unit",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "unit.chargy",
+          "path": "corpus/tampered/pcdf/unit.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/scale",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "scale.chargy",
+          "path": "corpus/tampered/pcdf/scale.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/obis",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "obis.chargy",
+          "path": "corpus/tampered/pcdf/obis.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "meter.chargy",
+          "path": "corpus/tampered/pcdf/meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/session-meter",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "session-meter.chargy",
+          "path": "corpus/tampered/pcdf/session-meter.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/phenomena",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "phenomena.chargy",
+          "path": "corpus/tampered/pcdf/phenomena.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
+      ]
+    },
+    {
+      "id": "tampered:pcdf/without-original",
+      "source": "corpus/build-tampered.mjs",
+      "kind": "tampered",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "without-original.chargy",
+          "path": "corpus/tampered/pcdf/without-original.chargy"
+        }
+      ],
+      "valid": false,
+      "tags": [
+        "tampered"
       ]
     }
   ]

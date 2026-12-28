@@ -4,3 +4,4 @@ results/
 npmci-*.log
 runners/dotnet/**/bin/
 runners/dotnet/**/obj/
+runners/rust/target/

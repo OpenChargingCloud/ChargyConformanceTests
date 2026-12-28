@@ -11,6 +11,7 @@
   "required": [
     "openssl",
     "dotnet",
+    "rust",
     "report-ts",
     "report-chromium"
   ],

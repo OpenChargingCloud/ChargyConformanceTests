@@ -2,8 +2,8 @@
 
 Chargy verifies charge transparency records (German *Eichrecht*) on many
 platforms — in the browser (ChargyWebApp), in Electron (ChargyDesktopApp), in
-the Android and iOS web views of Cordova (ChargyMobileApp) and in .NET
-(ChargyCore.NET). A user must get the same answer from each of them: the same
+the Android and iOS web views of Cordova (ChargyMobileApp), in .NET
+(ChargyCore.NET) and in Rust (ChargyCore.RS). A user must get the same answer from each of them: the same
 sessions, the same meter readings, and above all the same verdict on every
 signature. This repository checks exactly that, on one shared corpus of test
 vectors, and fails as soon as two platforms disagree.
@@ -13,11 +13,12 @@ vectors, and fails as soon as two platforms disagree.
 ```
 libs/                         git submodules
   ChargyCore.TS/  ChargyGUI.TS/  ChargyWebApp/   the code under test
-  ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/
+  ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/  ChargyCore.RS/
   Styx/  Hermod/  COSE.NET/  DCC.NET/            ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod, …
   MetrologicalCBOR.NET/                          shared by Styx, COSE.NET and DCC.NET
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)
+corpus/tampered/              exported records edited afterwards, built by corpus/build-tampered.mjs
 corpus/vectors/*.vector.json  independent binary profiles, validated against versioned schemas
 runners/common/canonical.mjs  THE canonical result - the one shape every runner produces
 runners/common/execute.mjs    how a vector is handed to ChargyCore.TS (Node and browser alike)
@@ -25,6 +26,7 @@ runners/node/                 ChargyCore.TS in Node.js
 runners/browser/              ChargyCore.TS browser build in Chromium / WebKit / Firefox (Playwright)
 runners/desktop/              the real DesktopApp (Electron, headless, HTTP API) as a black box
 runners/dotnet/               ChargyCore.NET (C# console runner + Canonical.cs)
+runners/rust/                 ChargyCore.RS (Rust console runner + canonical.rs)
 compare/compare.mjs           compares all results, writes results/conformance-report.{md,json}
 compare/report.mjs            canonical result -> golden *.expected.txt report text
 compare/known-deviations.json understood, accepted differences (keep short!)
@@ -43,6 +45,13 @@ copied, so no checkout can touch the signed bytes):
   does), optional validation rules, and the `*.expected.txt` golden report;
 * **fixture vectors** – every other fixture file on its own, as raw bytes.
 
+A third category exists only here:
+
+* **tampered vectors** (`corpus/tampered/`) – records exported by an application
+  and edited afterwards, for every signed format. The signed meter data in them
+  is untouched and still verifies, but the record shows another value, time,
+  unit, scale, OBIS code or meter. Each format also has its unedited export.
+
 ## Platforms
 
 | Platform | What runs | Why |
@@ -54,6 +63,7 @@ copied, so no checkout can touch the signed bytes):
 | `desktop-electron-http` | **the real DesktopApp**: Electron started with `--nogui --http`, every vector sent to `QUERY /convert` | black-box test of the application |
 | `mobile-android-chromium`, `mobile-ios-webkit` | the chargy-core ChargyMobileApp ships, in Chromium (Android System WebView) and WebKit (WKWebView) | |
 | `dotnet` | ChargyCore.NET submodule (or any checkout: `--chargycore-net <dir>`) | |
+| `rust` | ChargyCore.RS submodule (or any checkout: `--chargycore-rs <dir>`) | |
 
 Per vector, `compare.mjs` checks:
 
@@ -66,13 +76,15 @@ Per vector, `compare.mjs` checks:
    in the released chargy-core 0.19.2) counts as *n/a*, not as a failure. It is
    detected from the engine itself, not from its version number: ChargyCore.TS
    master still calls itself 0.19.2.
+4. **Tampering** – no platform, the reference included, calls a tampered vector
+   valid, and the unedited export stays valid.
 
 Differences listed in `compare/known-deviations.json` are reported but do not
 fail the run; every other difference does (exit code 1).
 
 ## Running
 
-For the full suite, follow the [preparation instructions](#prepare-once-with-network-access). For regressions only, use Node.js ≥ 22, .NET SDK 11 and Git.
+For the full suite, follow the [preparation instructions](#prepare-once-with-network-access). For regressions only, use Node.js ≥ 22, .NET SDK 11, Rust ≥ 1.89 and Git.
 
 ```powershell
 git clone --recurse-submodules <this repository>
@@ -86,7 +98,7 @@ node scripts/run-all.mjs --setup --only ts-core
 node scripts/run-all.mjs --quick
 ```
 
-`--quick` runs only Node, Chromium and .NET (under a minute); `--only dotnet,web-webkit`
+`--quick` runs only Node, Chromium, .NET and Rust (under a minute once everything is built); `--only dotnet,web-webkit`
 picks platforms. Single runners can be called directly, e.g. testing a
 ChargyCore.NET branch from another checkout:
 
@@ -111,7 +123,8 @@ A runner only has to write `results/<platform>.json`:
 ```
 
 The canonical shape is documented at the top of `runners/common/canonical.mjs`;
-`runners/dotnet/ChargyConformanceRunner/Canonical.cs` is its C# twin.
+`runners/dotnet/ChargyConformanceRunner/Canonical.cs` and
+`runners/rust/src/canonical.rs` are its twins in C# and Rust.
 
 ## License
 
@@ -123,7 +136,7 @@ See [P14.md](P14.md) for the German and English reviewer records, byte derivatio
 
 ### Prepare once with network access
 
-Use a clean checkout at the reviewed revision with the recorded gitlinks. Do not update to remote branch tips. Use Node 24 or 26, Git, OpenSSL 3.5.9 with the default provider and .NET SDK 11. Set `OPENSSL_BIN` to an absolute executable path if needed. Windows automatically prefers Git's native UCRT64 executable. The CI workflow pins the Linux OpenSSL source.
+Use a clean checkout at the reviewed revision with the recorded gitlinks. Do not update to remote branch tips. Use Node 24 or 26, Git, OpenSSL 3.5.9 with the default provider and .NET SDK 11 and, for all platforms, Rust. Set `OPENSSL_BIN` to an absolute executable path if needed. Windows automatically prefers Git's native UCRT64 executable. The CI workflow pins the Linux OpenSSL source.
 
 For the isolated run only the root npm dependencies, the TS fixture checkout, Git, Node and OpenSSL are needed. No Core build or application is loaded.
 
@@ -133,7 +146,7 @@ npm ci --ignore-scripts
 node scripts/run-all.mjs --reference
 ```
 
-For all platforms, also prepare the following from the repository root in Bash or Git Bash. The two additional checkouts supply report APIs and the WWCP verifier without changing either submodule. Keep the prebuilt trees, installed npm packages, NuGet cache and restore assets, Electron and Playwright binaries available on the target machine. Run the restore in the target checkout. Install browser OS dependencies during provisioning on Linux.
+For all platforms, also prepare the following from the repository root in Bash or Git Bash. The two additional checkouts supply report APIs and the WWCP verifier without changing either submodule. Keep the prebuilt trees, installed npm packages, NuGet cache and restore assets, Cargo cache, Electron and Playwright binaries available on the target machine. Run the restore in the target checkout. Install browser OS dependencies during provisioning on Linux.
 
 ```sh
 git submodule update --init --recursive
@@ -146,6 +159,7 @@ git -C _wt/poi checkout --detach 9a34ab33e8a0ef15217d4a175f8189a243b9451b
 node scripts/run-all.mjs --setup --only ts-core
 export MetrologicalCBORProject="$PWD/libs/MetrologicalCBOR.NET/MetrologicalCBOR/MetrologicalCBOR.csproj"
 dotnet restore runners/dotnet/ChargyConformanceRunner
+cargo fetch --manifest-path runners/rust/Cargo.toml
 ```
 
 ### Repeat offline
@@ -155,7 +169,7 @@ Disconnect external networking and allow loopback for local browser and desktop 
 | Command | Scope | Output under results/ |
 |---|---|---|
 | `node scripts/run-all.mjs --reference` | All independent checks, including negative cases | isolated/report.{json,md} |
-| `node scripts/run-all.mjs --differential` | Independent checks, both TS revisions on Node and Chromium, .NET | reference/report.{json,md} |
+| `node scripts/run-all.mjs --differential` | Independent checks, both TS revisions on Node and Chromium, .NET and Rust | reference/report.{json,md} |
 | `node scripts/run-all.mjs` | Legacy platforms plus differential checks, also report TS on Firefox and WebKit | full/report.{json,md} and conformance-report.md |
 | `node scripts/run-all.mjs --quick` | Existing quick regressions | conformance-report.md |
 | `node scripts/run-all.mjs --only dotnet,ts-core` | Existing two-platform comparison | conformance-report.md |

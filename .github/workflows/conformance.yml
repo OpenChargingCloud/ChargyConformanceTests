@@ -76,6 +76,7 @@ jobs:
           (cd _wt/report-ts && npm ci --ignore-scripts && npm install --no-save --ignore-scripts ../poi/*.tgz && npm run build)
           node scripts/run-all.mjs --setup --only ts-core
           dotnet restore runners/dotnet/ChargyConformanceRunner
+          cargo fetch --manifest-path runners/rust/Cargo.toml
           echo "CHARGY_OFFLINE=1" >> "$GITHUB_ENV"
 
       # npm cannot install Electron's sandbox helper as root:4755, and Ubuntu's

@@ -3,6 +3,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -11,6 +12,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -19,6 +21,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -27,6 +30,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -35,6 +39,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -43,6 +48,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -51,6 +57,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -59,6 +66,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -67,6 +75,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -75,6 +84,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -83,6 +93,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -91,6 +102,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -99,6 +111,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -107,6 +120,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -115,6 +129,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -123,6 +138,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -131,6 +147,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -139,6 +156,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -147,6 +165,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -155,6 +174,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -163,6 +183,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -203,6 +224,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -211,6 +233,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -235,6 +258,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -243,6 +267,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -251,6 +276,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -259,6 +285,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -267,6 +294,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -275,6 +303,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -373,6 +402,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -381,6 +411,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -389,6 +420,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -407,6 +439,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -415,6 +448,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -423,6 +457,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -431,6 +466,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -439,6 +475,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -447,6 +484,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -455,6 +493,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -463,6 +502,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -471,42 +511,50 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-valid": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-negative": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-input": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-missing": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-exchanged": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-policy": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "vep-log": [
     "openssl",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
@@ -514,6 +562,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -522,6 +571,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"
@@ -529,18 +579,21 @@
   "energy-large": [
     "openssl",
     "dotnet",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "energy-scaled": [
     "openssl",
     "dotnet",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
   "energy-conflict": [
     "openssl",
     "dotnet",
+    "rust",
     "report-ts",
     "report-chromium"
   ],
@@ -548,6 +601,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"

@@ -1,0 +1,686 @@
+[
+  {
+    "id": "tampered:alfen/unchanged",
+    "path": "corpus/tampered/alfen/unchanged.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": true
+  },
+  {
+    "id": "tampered:alfen/value",
+    "path": "corpus/tampered/alfen/value.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/time",
+    "path": "corpus/tampered/alfen/time.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/unit",
+    "path": "corpus/tampered/alfen/unit.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/scale",
+    "path": "corpus/tampered/alfen/scale.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/obis",
+    "path": "corpus/tampered/alfen/obis.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/meter",
+    "path": "corpus/tampered/alfen/meter.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/session-meter",
+    "path": "corpus/tampered/alfen/session-meter.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/phenomena",
+    "path": "corpus/tampered/alfen/phenomena.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/already-scaled",
+    "path": "corpus/tampered/alfen/already-scaled.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/wrapped-time",
+    "path": "corpus/tampered/alfen/wrapped-time.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/wrapped-seconds-index",
+    "path": "corpus/tampered/alfen/wrapped-seconds-index.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/wrapped-scale",
+    "path": "corpus/tampered/alfen/wrapped-scale.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:alfen/wrapped-pagination",
+    "path": "corpus/tampered/alfen/wrapped-pagination.chargy",
+    "from": "ALFEN/ALFEN-Testdata-03_SAFEXMLContainer.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/unchanged",
+    "path": "corpus/tampered/bsm/unchanged.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": true
+  },
+  {
+    "id": "tampered:bsm/value",
+    "path": "corpus/tampered/bsm/value.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/time",
+    "path": "corpus/tampered/bsm/time.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/unit",
+    "path": "corpus/tampered/bsm/unit.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/scale",
+    "path": "corpus/tampered/bsm/scale.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/obis",
+    "path": "corpus/tampered/bsm/obis.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/meter",
+    "path": "corpus/tampered/bsm/meter.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/session-meter",
+    "path": "corpus/tampered/bsm/session-meter.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/already-scaled",
+    "path": "corpus/tampered/bsm/already-scaled.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/wrapped-time",
+    "path": "corpus/tampered/bsm/wrapped-time.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/wrapped-value",
+    "path": "corpus/tampered/bsm/wrapped-value.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/meter-except-signed",
+    "path": "corpus/tampered/bsm/meter-except-signed.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/phenomenon-unit",
+    "path": "corpus/tampered/bsm/phenomenon-unit.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/phenomenon-scale",
+    "path": "corpus/tampered/bsm/phenomenon-scale.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:bsm/phenomenon-register",
+    "path": "corpus/tampered/bsm/phenomenon-register.chargy",
+    "from": "chargeIT/bsm/bsm-ws36a-good.json",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/unchanged",
+    "path": "corpus/tampered/chargepoint/unchanged.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": true
+  },
+  {
+    "id": "tampered:chargepoint/value",
+    "path": "corpus/tampered/chargepoint/value.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/time",
+    "path": "corpus/tampered/chargepoint/time.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/unit",
+    "path": "corpus/tampered/chargepoint/unit.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/scale",
+    "path": "corpus/tampered/chargepoint/scale.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/obis",
+    "path": "corpus/tampered/chargepoint/obis.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/meter",
+    "path": "corpus/tampered/chargepoint/meter.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/session-meter",
+    "path": "corpus/tampered/chargepoint/session-meter.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/phenomena",
+    "path": "corpus/tampered/chargepoint/phenomena.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/already-scaled",
+    "path": "corpus/tampered/chargepoint/already-scaled.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/wrapped-time",
+    "path": "corpus/tampered/chargepoint/wrapped-time.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/additional-reading",
+    "path": "corpus/tampered/chargepoint/additional-reading.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:chargepoint/order",
+    "path": "corpus/tampered/chargepoint/order.chargy",
+    "from": "ChargePoint/Testdata-2020-02/0024b1000002e300_2.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/unchanged",
+    "path": "corpus/tampered/edl/unchanged.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": true
+  },
+  {
+    "id": "tampered:edl/value",
+    "path": "corpus/tampered/edl/value.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/time",
+    "path": "corpus/tampered/edl/time.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/unit",
+    "path": "corpus/tampered/edl/unit.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/scale",
+    "path": "corpus/tampered/edl/scale.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/obis",
+    "path": "corpus/tampered/edl/obis.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/meter",
+    "path": "corpus/tampered/edl/meter.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/session-meter",
+    "path": "corpus/tampered/edl/session-meter.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/phenomena",
+    "path": "corpus/tampered/edl/phenomena.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/already-scaled",
+    "path": "corpus/tampered/edl/already-scaled.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/wrapped-time",
+    "path": "corpus/tampered/edl/wrapped-time.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl/wrapped-seconds-index",
+    "path": "corpus/tampered/edl/wrapped-seconds-index.chargy",
+    "from": "format-audit/edl.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/unchanged",
+    "path": "corpus/tampered/edl40/unchanged.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": true
+  },
+  {
+    "id": "tampered:edl40/value",
+    "path": "corpus/tampered/edl40/value.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/time",
+    "path": "corpus/tampered/edl40/time.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/unit",
+    "path": "corpus/tampered/edl40/unit.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/scale",
+    "path": "corpus/tampered/edl40/scale.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/obis",
+    "path": "corpus/tampered/edl40/obis.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/meter",
+    "path": "corpus/tampered/edl40/meter.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/session-meter",
+    "path": "corpus/tampered/edl40/session-meter.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/phenomena",
+    "path": "corpus/tampered/edl40/phenomena.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/not-already-scaled",
+    "path": "corpus/tampered/edl40/not-already-scaled.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:edl40/without-original",
+    "path": "corpus/tampered/edl40/without-original.chargy",
+    "from": "ISA_EDL40/isa-edl-40p-ok.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/unchanged",
+    "path": "corpus/tampered/emh/unchanged.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": true
+  },
+  {
+    "id": "tampered:emh/value",
+    "path": "corpus/tampered/emh/value.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/time",
+    "path": "corpus/tampered/emh/time.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/unit",
+    "path": "corpus/tampered/emh/unit.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/scale",
+    "path": "corpus/tampered/emh/scale.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/obis",
+    "path": "corpus/tampered/emh/obis.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/meter",
+    "path": "corpus/tampered/emh/meter.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/session-meter",
+    "path": "corpus/tampered/emh/session-meter.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/phenomena",
+    "path": "corpus/tampered/emh/phenomena.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/already-scaled",
+    "path": "corpus/tampered/emh/already-scaled.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/wrapped-time",
+    "path": "corpus/tampered/emh/wrapped-time.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/wrapped-seconds-index",
+    "path": "corpus/tampered/emh/wrapped-seconds-index.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:emh/reading-unit",
+    "path": "corpus/tampered/emh/reading-unit.chargy",
+    "from": "chargeIT/chargeIT-Testdata-02.chargy",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/unchanged",
+    "path": "corpus/tampered/mennekes/unchanged.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": true
+  },
+  {
+    "id": "tampered:mennekes/value",
+    "path": "corpus/tampered/mennekes/value.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/time",
+    "path": "corpus/tampered/mennekes/time.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/unit",
+    "path": "corpus/tampered/mennekes/unit.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/scale",
+    "path": "corpus/tampered/mennekes/scale.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/obis",
+    "path": "corpus/tampered/mennekes/obis.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/meter",
+    "path": "corpus/tampered/mennekes/meter.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/session-meter",
+    "path": "corpus/tampered/mennekes/session-meter.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/phenomena",
+    "path": "corpus/tampered/mennekes/phenomena.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/already-scaled",
+    "path": "corpus/tampered/mennekes/already-scaled.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/wrapped-time",
+    "path": "corpus/tampered/mennekes/wrapped-time.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/wrapped-seconds-index",
+    "path": "corpus/tampered/mennekes/wrapped-seconds-index.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/wrapped-scale",
+    "path": "corpus/tampered/mennekes/wrapped-scale.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:mennekes/wrapped-pagination",
+    "path": "corpus/tampered/mennekes/wrapped-pagination.chargy",
+    "from": "Mennekes/test1.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/unchanged",
+    "path": "corpus/tampered/ocmf/unchanged.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": true
+  },
+  {
+    "id": "tampered:ocmf/value",
+    "path": "corpus/tampered/ocmf/value.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/time",
+    "path": "corpus/tampered/ocmf/time.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/unit",
+    "path": "corpus/tampered/ocmf/unit.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/scale",
+    "path": "corpus/tampered/ocmf/scale.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/obis",
+    "path": "corpus/tampered/ocmf/obis.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/meter",
+    "path": "corpus/tampered/ocmf/meter.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/session-meter",
+    "path": "corpus/tampered/ocmf/session-meter.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/phenomena",
+    "path": "corpus/tampered/ocmf/phenomena.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/value-without-document",
+    "path": "corpus/tampered/ocmf/value-without-document.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/value-without-original",
+    "path": "corpus/tampered/ocmf/value-without-original.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:ocmf/public-key-value",
+    "path": "corpus/tampered/ocmf/public-key-value.chargy",
+    "from": "SAFE/SAFE-Testdata-02_emptyXMLNamespace.xml",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/unchanged",
+    "path": "corpus/tampered/pcdf/unchanged.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": true
+  },
+  {
+    "id": "tampered:pcdf/value",
+    "path": "corpus/tampered/pcdf/value.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/time",
+    "path": "corpus/tampered/pcdf/time.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/unit",
+    "path": "corpus/tampered/pcdf/unit.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/scale",
+    "path": "corpus/tampered/pcdf/scale.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/obis",
+    "path": "corpus/tampered/pcdf/obis.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/meter",
+    "path": "corpus/tampered/pcdf/meter.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/session-meter",
+    "path": "corpus/tampered/pcdf/session-meter.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/phenomena",
+    "path": "corpus/tampered/pcdf/phenomena.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  },
+  {
+    "id": "tampered:pcdf/without-original",
+    "path": "corpus/tampered/pcdf/without-original.chargy",
+    "from": "PCDF/pcdf-valid-session-01.pcdf",
+    "valid": false
+  }
+]

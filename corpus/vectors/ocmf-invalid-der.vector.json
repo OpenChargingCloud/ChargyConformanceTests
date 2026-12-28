@@ -12,6 +12,7 @@
     "openssl",
     "ts-core",
     "dotnet",
+    "rust",
     "ts-core-chromium",
     "report-ts",
     "report-chromium"

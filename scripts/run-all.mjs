@@ -12,7 +12,7 @@
 // Runs everything: corpus, every platform, comparison.
 //
 //     node scripts/run-all.mjs              all platforms
-//     node scripts/run-all.mjs --quick      Node + Chromium + .NET only (no WebKit/Firefox, no Electron)
+//     node scripts/run-all.mjs --quick      Node + Chromium + .NET + Rust only (no WebKit/Firefox, no Electron)
 //     node scripts/run-all.mjs --only dotnet,ts-core
 //     node scripts/run-all.mjs --setup      first install/build what the runners need
 //
@@ -98,7 +98,10 @@ const platforms = [
     // the real DesktopApp, as a black box
     { name: "desktop-electron-http",    quick: false, cmd: [ "runners/desktop/run-desktop-http.mjs" ] },
     // ChargyCore.NET
-    { name: "dotnet",                   quick: true,  cmd: [ "runners/dotnet/run-dotnet.mjs" ] }
+    { name: "dotnet",                   quick: true,  cmd: [ "runners/dotnet/run-dotnet.mjs" ] },
+
+    // ChargyCore.RS
+    { name: "rust",                     quick: true,  cmd: [ "runners/rust/run-rust.mjs" ] }
 ];
 
 const only = values.only?.split(",").map(name => name.trim());

@@ -20,36 +20,16 @@
 // wherever that package is installed - exactly the versions that application
 // ships with.
 
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
-import { createRequire } from "node:module";
 
 import { executeVector } from "../common/execute.mjs";
 import { CANONICAL_VERSION } from "../common/canonical.mjs";
+import { loadDOMParser } from "./dom-parser.mjs";
 
-const root = fileURLToPath(new URL("../..", import.meta.url));
-
-// @oozcitak/dom - the DOMParser the ChargyCore.TS test suite uses - is published
-// as extension-less ESM that only a bundler (there: vitest) can load. esbuild
-// turns it into one CommonJS file once, which Node then simply requires.
-async function loadDOMParser() {
-    const bundle = join(root, "node_modules", ".cache", "oozcitak-dom.cjs");
-    if (!existsSync(bundle)) {
-        const esbuild = await import("esbuild");
-        await esbuild.build({
-            stdin:       { contents: 'module.exports = require("@oozcitak/dom");', resolveDir: root },
-            bundle:      true,
-            platform:    "node",
-            format:      "cjs",
-            outfile:     bundle,
-            logLevel:    "silent"
-        });
-    }
-    return createRequire(import.meta.url)(bundle).DOMParser;
-}
-
+const root      = fileURLToPath(new URL("../..", import.meta.url));
 const DOMParser = await loadDOMParser();
 
 const { values } = parseArgs({

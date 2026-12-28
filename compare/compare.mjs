@@ -13,7 +13,7 @@
 //
 //     node compare/compare.mjs [--reference ts-core] [--results results]
 //
-// Three questions per test vector:
+// Four questions per test vector:
 //
 //  1. Golden:      does each platform reproduce the *.expected.txt report
 //                  that ChargyCore.TS and ChargyCore.NET both maintain?
@@ -23,6 +23,10 @@
 //                  not have (e.g. CTR-EV in the released chargy-core 0.19.2)
 //                  is reported as "n/a", not as a failure - that is a release
 //                  question, not a conformance one.
+//
+//  4. Tampering:   a "tampered" vector is an exported record that was edited
+//                  afterwards. No platform may call it valid, the reference
+//                  included; its unedited export must stay valid.
 //
 // Differences listed in compare/known-deviations.json are reported, but do not
 // fail the run. Everything else does: the exit code is 1 as soon as one
@@ -142,6 +146,24 @@ function goldenCheck(vector, result) {
 
 }
 
+// --- Tampered records ------------------------------------------------------------
+
+// null when the verdict is right, else the wrong one.
+function tamperingCheck(vector, result) {
+
+    if (vector.kind !== "tampered")
+        return null;
+
+    const sessions = result.sessions ?? [];
+    const valid    = sessions.length > 0 && sessions.every(session => session.status === "ValidSignature");
+    const claimed  = sessions.some (session => session.status === "ValidSignature");
+
+    return (vector.valid ? valid : !claimed)
+               ? null
+               : { path: "/tampering", expected: vector.valid ? "valid" : "not valid", actual: sessions.map(session => session.status).join(", ") || result.kind };
+
+}
+
 // --- Run -----------------------------------------------------------------------
 
 const referenceById = new Map(reference.results.map(entry => [entry.id, entry.result]));
@@ -154,7 +176,8 @@ for (const platform of platforms) {
     const stats = { platform: platform.platform, engine: platform.engine, runtime: platform.runtime,
                     capabilities: platform.capabilities ?? [],
                     match: 0, known: 0, differs: 0, missing: 0, skipped: 0, notApplicable: 0,
-                    goldenPass: 0, goldenFail: 0, goldenKnown: 0 };
+                    goldenPass: 0, goldenFail: 0, goldenKnown: 0,
+                    tamperingPass: 0, tamperingFail: 0, tamperingKnown: 0 };
 
     for (const vector of manifest.vectors) {
 
@@ -183,6 +206,19 @@ for (const platform of platforms) {
             else {
                 stats.goldenFail++;
                 details.push({ platform: platform.platform, vector: vector.id, type: "golden", known: false, lines: golden.lines });
+            }
+        }
+
+        // 4. Tampering
+        const tampering = tamperingCheck(vector, result);
+        if (vector.kind === "tampered") {
+            if (tampering === null)
+                stats.tamperingPass++;
+            else {
+                const known = knownDeviation(platform.platform, vector.id, tampering.path);
+                stats[known ? "tamperingKnown" : "tamperingFail"]++;
+                details.push({ platform: platform.platform, vector: vector.id, type: "tampering", known: known !== undefined,
+                               ...(known ? { reason: known.reason } : {}), differences: [ tampering ] });
             }
         }
 
@@ -224,7 +260,7 @@ for (const platform of platforms) {
 
 // --- Output --------------------------------------------------------------------
 
-const failed = summary.some(stats => stats.differs > 0 || stats.goldenFail > 0);
+const failed = summary.some(stats => stats.differs > 0 || stats.goldenFail > 0 || stats.tamperingFail > 0);
 
 const md = [];
 md.push("# Chargy conformance report");
@@ -233,12 +269,12 @@ md.push(`Reference: **${reference.platform}** (${reference.engine?.name ?? ""} $
 md.push(`Vectors: ${manifest.vectors.length} (${manifest.vectors.filter(v => v.expected).length} with golden report)  `);
 md.push(`Verdict: **${failed ? "FAILED" : "PASSED"}**`);
 md.push("");
-md.push("| Platform | Engine | Runtime | = reference | known deviation | **differs** | n/a (capability) | golden ✓ | golden known | **golden ✗** |");
-md.push("|---|---|---|---:|---:|---:|---:|---:|---:|---:|");
+md.push("| Platform | Engine | Runtime | = reference | known deviation | **differs** | n/a (capability) | golden ✓ | golden known | **golden ✗** | tampering ✓ | tampering known | **tampering ✗** |");
+md.push("|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|");
 for (const s of summary)
     md.push(`| ${s.platform} | ${s.engine?.name ?? ""} ${s.engine?.version ?? ""} | ${s.runtime ?? ""} | ` +
             `${s.platform === reference.platform ? "(reference)" : s.match} | ${s.known} | ${s.differs} | ${s.notApplicable} | ` +
-            `${s.goldenPass} | ${s.goldenKnown} | ${s.goldenFail} |`);
+            `${s.goldenPass} | ${s.goldenKnown} | ${s.goldenFail} | ${s.tamperingPass} | ${s.tamperingKnown} | ${s.tamperingFail} |`);
 md.push("");
 
 const unexpected = details.filter(d => !d.known);

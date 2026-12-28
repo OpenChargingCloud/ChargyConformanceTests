@@ -31,3 +31,6 @@
 [submodule "MetrologicalCBOR.NET"]
 	path = libs/MetrologicalCBOR.NET
 	url = https://github.com/Vanaheimr/MetrologicalCBOR.NET.git
+[submodule "ChargyCore.RS"]
+	path = libs/ChargyCore.RS
+	url = https://github.com/OpenChargingCloud/ChargyCore.RS.git

@@ -1,0 +1,18 @@
+[package]
+name = "chargy-conformance-runner"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+description = "Runs the conformance corpus against ChargyCore.RS"
+
+[dependencies]
+chargy-core = { path = "../../libs/ChargyCore.RS" }
+regex = "1"
+
+[profile.release]
+debug-assertions = true
+overflow-checks = true
+
+# Not part of any workspace around it.
+[workspace]
