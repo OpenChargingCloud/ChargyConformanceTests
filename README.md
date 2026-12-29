@@ -15,6 +15,7 @@ libs/                         git submodules
   ChargyCore.TS/  ChargyGUI.TS/  ChargyWebApp/   the code under test
   ChargyDesktopApp/  ChargyMobileApp/  ChargyCore.NET/  ChargyCore.RS/
   Styx/  Hermod/  COSE.NET/  DCC.NET/            ChargyCore.NET references them as ..\..\Styx, ..\..\Hermod, …
+  TOTP.NET/                                      referenced by Hermod
   MetrologicalCBOR.NET/                          shared by Styx, COSE.NET and DCC.NET
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)

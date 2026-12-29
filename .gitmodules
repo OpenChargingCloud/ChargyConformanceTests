@@ -34,3 +34,6 @@
 [submodule "ChargyCore.RS"]
 	path = libs/ChargyCore.RS
 	url = https://github.com/OpenChargingCloud/ChargyCore.RS.git
+[submodule "TOTP.NET"]
+	path = libs/TOTP.NET
+	url = https://github.com/Vanaheimr/TOTP.NET.git

@@ -4372,6 +4372,21 @@
       ]
     },
     {
+      "id": "fixture:VerificationReport/chargycore-rs-v7.json",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/chargycore-rs-v7.json",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/chargycore-rs-v7.json"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
       "id": "fixture:VerificationReport/historical.embedded.report.json",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",

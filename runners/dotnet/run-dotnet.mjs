@@ -15,7 +15,7 @@
 //
 // --chargycore-net defaults to the libs/ChargyCore.NET submodule. Any other checkout
 // works, as long as the repositories its projects reference sit next to it:
-// Styx, Hermod, COSE.NET, DCC.NET and MetrologicalCBOR.NET.
+// Styx, Hermod, TOTP.NET, COSE.NET, DCC.NET and MetrologicalCBOR.NET.
 
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
