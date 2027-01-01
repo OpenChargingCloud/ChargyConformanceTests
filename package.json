@@ -13,7 +13,8 @@
     "run:ts-core": "node runners/node/run-core.mjs --platform ts-core --core libs/ChargyCore.TS",
     "run:browser": "node runners/browser/run-browser.mjs",
     "run:dotnet": "node runners/dotnet/run-dotnet.mjs",
-    "run:desktop-cli": "node runners/desktop/run-desktop-cli.mjs",
+    "run:rust": "node runners/rust/run-rust.mjs",
+    "run:desktop-http": "node runners/desktop/run-desktop-http.mjs",
     "compare": "node compare/compare.mjs",
     "test": "node scripts/run-all.mjs",
     "test:quick": "node scripts/run-all.mjs --quick"
