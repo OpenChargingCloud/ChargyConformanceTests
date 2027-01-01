@@ -73,10 +73,9 @@ Per vector, `compare.mjs` checks:
 2. **Conformance** – the canonical result equals the reference's, field by field
    (kind, warnings, errors, sessions, EVSE, meter, every measurement value with
    timestamp, value, signature count and status, CTR-EV verification results).
-3. **Capability** – a vector that needs something an engine does not have (CTR-EV
-   in the released chargy-core 0.19.2) counts as *n/a*, not as a failure. It is
-   detected from the engine itself, not from its version number: ChargyCore.TS
-   master still calls itself 0.19.2.
+3. **Capability** – a vector that needs something an engine does not have counts
+   as *n/a*, not as a failure. It is detected from the engine itself, not from its
+   version number: an unreleased master can carry the number of the last release.
 4. **Tampering** – no platform, the reference included, calls a tampered vector
    valid, and the unedited export stays valid.
 
@@ -177,6 +176,6 @@ Disconnect external networking and allow loopback for local browser and desktop 
 
 On headless Linux prefix the complete run with `xvfb-run -a`. CI compares both OS artifacts using `node compare/cross-os.mjs <windows-report.json> <linux-report.json>`. It checks input hashes, commits and every comparison row. Runtime versions and paths remain in each individual report.
 
-`corpus/required.json` and the matching vector lists declare mandatory runners before execution. The isolated run requires OpenSSL for every vector. Full runs apply report-chromium requirements to Firefox and WebKit as well. Unsupported combinations are counted separately. Missing required platforms, cases, algorithms, schema failures, incorrect results and runner failures fail the command. An expected rejection passes. The legacy comparison can print PASSED before an overall failure. Check the process exit status.
+`corpus/required.json` and the matching vector lists declare mandatory runners before execution. The isolated run requires OpenSSL for every vector. Full runs apply report-chromium requirements to Firefox and WebKit as well. Unsupported combinations are counted separately. Missing required platforms, cases, algorithms, schema failures, incorrect results and runner failures fail the command. An expected rejection passes. The checked out ChargyCore.TS (Node and Chromium) and ChargyCore.NET have to pass every vector. ChargyCore.RS has to pass 54 of them. The other 26 need a WWCP verifier (18 `hybrid-*`, two `trust-*`) or Ed25519ctx, Ed25519ph and Ed448ph (six `suite-*`), which it does not have. The legacy comparison can print PASSED before an overall failure. Check the process exit status.
 
 Each report directory contains native platform outputs and the comparison projection. JSON Pointer paths are relative to the row's expected and actual objects. The empty pointer identifies a whole-result failure. The first difference follows the oracle's recorded field order and array order. The Markdown table abbreviates long values. Use the JSON for complete traces. The report lists unprojected intermediate fields explicitly. A matching semantic field does not prove that the Core exposed the corresponding internal bytes.

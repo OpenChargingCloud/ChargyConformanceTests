@@ -10,6 +10,9 @@
   "algorithm": "MLDSA65-ECDSA-P384-SHA512",
   "required": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],

@@ -10,8 +10,10 @@
   "algorithm": "No signature. Exact integer arithmetic.",
   "required": [
     "openssl",
+    "ts-core",
     "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],

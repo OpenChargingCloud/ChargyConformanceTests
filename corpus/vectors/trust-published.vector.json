@@ -10,6 +10,9 @@
   "algorithm": "ECDSA-P256 SHA-256 DER",
   "required": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],

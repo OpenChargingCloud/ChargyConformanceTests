@@ -5481,7 +5481,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-conflict.vector.json",
-      "descriptorSha256": "e4a28f1b6be6c11d77f91597ebe1517bdbc69fdfbdae2af1b1e74bc624da25d6",
+      "descriptorSha256": "22d2dbe3ebc2b7eae4b69457bfc2d96bd23af759b5becdd94fb4fbe293f92ae0",
       "oracleSha256": "641ec4461883a4ba3792a47fd6870490e2978149b8e07d0a0d388d1aa56d41f6",
       "files": [
         {
@@ -5503,7 +5503,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-large.vector.json",
-      "descriptorSha256": "6cd2042cc18015f976fe35834639fa4ede7379c55bdc5902eb5297eaaa14d6ef",
+      "descriptorSha256": "8aacc1c69eb0517fb51b516818bff6ea4e5d3efe792bb38f071e025595a39a55",
       "oracleSha256": "c444f768f932a09eb9eada1b0f98441ab24221f72341a87a823726f470a6b251",
       "files": [
         {
@@ -5525,7 +5525,7 @@
       "mode": "binary",
       "profile": "energy",
       "descriptor": "corpus/vectors/energy-scaled.vector.json",
-      "descriptorSha256": "f58b6931c321f3b8e70e4f41e0f850807ddbc6e54631d99fa5ce34c8a756b5ea",
+      "descriptorSha256": "88228ed766b5eba8797375e0c3bfd89b784a978a01742835a9af45b2190a9731",
       "oracleSha256": "fa618ad711711bde647fc04c8fdd727b620f175fbf2594f5a00311c6ae515859",
       "files": [
         {
@@ -5547,7 +5547,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-classical.vector.json",
-      "descriptorSha256": "dbc1533d7bbdc0de90c8832258eb47809128635b7bcdcb864ba9b8cbf18e35c1",
+      "descriptorSha256": "41097f976600ae05d301d006a238e005be2ecef3ab1996cf2b7b278ce6eb191d",
       "oracleSha256": "6bf2c4b8e990135f1b578f44287377a7830b07aaf277432f47d8438f5ac2077a",
       "files": [
         {
@@ -5569,7 +5569,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-path.vector.json",
-      "descriptorSha256": "59137359dce27156cd197a256f6182bc089842d29a4aa7024dd3807b2b4205e5",
+      "descriptorSha256": "c1eeaf6a29b2b7a8975ea3fd0e76ce50dab8085bf3dc86550f253f18062e4900",
       "oracleSha256": "7e8df5dcbfc92d15a5413aac6bd3fbf48ee123a19235798557e1dcc4b7146ad5",
       "files": [
         {
@@ -5591,7 +5591,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-pq.vector.json",
-      "descriptorSha256": "fe68e2ad73d351be04f059edcb736c4bc970387d0f39ea7d586e7986f766ac5c",
+      "descriptorSha256": "c55f6e48df6bdb0ff5ce8c24b2ff3a1ebcdae406a0ceee40283bfe1be03e0ee1",
       "oracleSha256": "a6386afd118024e111566ac021281597c456a27d1b45993ffedc68561525e6a6",
       "files": [
         {
@@ -5613,7 +5613,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-publication.vector.json",
-      "descriptorSha256": "286ba65accda07acdc39ffe8b59b153c06cb1d5dc1f0d2d23b834b434addd874",
+      "descriptorSha256": "1c857fce3050dfac00e54d6bce0f457672190f40e358ab7a3043bafcd3a20215",
       "oracleSha256": "60e7a53c72251466d16dafc97c3c208a025272c29c2d8570c39d67c43f049342",
       "files": [
         {
@@ -5635,7 +5635,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512-quorum.vector.json",
-      "descriptorSha256": "cdb1ba8276931098297579904a9d4fdf053d9250e00bc5372bd2ef10eadb970b",
+      "descriptorSha256": "c2b190ea0fedcd89e794050a7bb6589fd87bb9faff85c5bb6fbeeb1b321e7403",
       "oracleSha256": "4dcfced2a2d9ad253e83b49ab63f7a4e2466f62764809c37bf718d6d384422f5",
       "files": [
         {
@@ -5657,7 +5657,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa44-ed25519-sha512.vector.json",
-      "descriptorSha256": "0babc52df82cbb34ae1aff13adc1518902825b99a59c4bc7e7ac13e54711d9a7",
+      "descriptorSha256": "72dbdbcd7b6a90662ef1d31495cc1124cdabd453a6bed24c368870aeb1343876",
       "oracleSha256": "ac6182d0abf296ffbb80da5b2325620b3843f495bc05e025c3ca9597a27a4dc6",
       "files": [
         {
@@ -5679,7 +5679,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512-classical.vector.json",
-      "descriptorSha256": "892cd86aaf2df944997eb97a4c4c851716d18dc32ea3e5703410f1180238c0f8",
+      "descriptorSha256": "500a4fbbcfec1cf9aea0bbe3b5fb4d45bb734d24ea08ae67f0c44e2938e255b4",
       "oracleSha256": "10dc3b96c80b01ca5887a4e3e8a543a7aae42d5db1df0c3b04da31d21b5c6592",
       "files": [
         {
@@ -5701,7 +5701,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512-pq.vector.json",
-      "descriptorSha256": "c60b131d3d4eb157072a8a9a23553d7dcc416c7d0f3b926a0998f21e2cf1ee46",
+      "descriptorSha256": "617bde6ed090cc6ce70fd1eecadc37f64831f6235257d50f4eb62ea866e1b607",
       "oracleSha256": "25660058e1b0df8ef90b2e44c7ddc40231a0ee1047db9cd21050a4eb056e4447",
       "files": [
         {
@@ -5723,7 +5723,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ecdsa-p384-sha512.vector.json",
-      "descriptorSha256": "65eed7cac0af4925a163fca9d419ea238b9e2f81c7f286ad185866beed2cd684",
+      "descriptorSha256": "fb64ae68a86a0dc2ba201f93698da60d9c4491595714db0e022211021759823d",
       "oracleSha256": "2e46352dbb517828ea0235cb574d20055beb8b8f89785ca7bc11e5f5a827fa7b",
       "files": [
         {
@@ -5745,7 +5745,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512-classical.vector.json",
-      "descriptorSha256": "d3a97a0ccbe5bba3774c84faf4907dbbce046d8478bb2ec5c97431ea28250cac",
+      "descriptorSha256": "249a093c32083679067f1bf467ab8a3f52f0f759e166b816d616b03604796380",
       "oracleSha256": "a1c441acb008ba969de66c2cad01db72a77868529290aa5cb1e21a08a8814b6f",
       "files": [
         {
@@ -5767,7 +5767,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512-pq.vector.json",
-      "descriptorSha256": "680f8fa6849019bb1c0d8ab3c7df3e538118928123d094323bf27ad69026abb9",
+      "descriptorSha256": "3c45a616641ee1bbe108d239a59899a5d52d5446fd690af57b5e48bc596bb3c3",
       "oracleSha256": "12d56b7bd13811ad09d6582c01b29084825632b68c37bfc5fc47a0aa029ffdb8",
       "files": [
         {
@@ -5789,7 +5789,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa65-ed25519-sha512.vector.json",
-      "descriptorSha256": "697faf29e113f16a49ab7a24060e65324c6d67c93215dd7afca9dc2866ec3a63",
+      "descriptorSha256": "0bd941b0ce89cf78c16a6ac17069fedcee42a18d510306c44263e1985afcc850",
       "oracleSha256": "de641750f3eef3a607a64a028fa0b2ff2ec7d8a8330cde46511b9b47fc70183e",
       "files": [
         {
@@ -5811,7 +5811,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512-classical.vector.json",
-      "descriptorSha256": "46c7a55acd1a801e4210e893123ec87baab55082a6652fdec48935b9969962d2",
+      "descriptorSha256": "7b0556265e5374bded6d1f9d4c6090cc288d6b1ad390006626841729d1b51550",
       "oracleSha256": "8ff2a87e1f66b0a07cfccf8995a3396a5d951fd147b5e35240dcae539a077131",
       "files": [
         {
@@ -5833,7 +5833,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512-pq.vector.json",
-      "descriptorSha256": "c1967052871cefba6be82085f9fde674975019c21d2ce8e0a4f3e1fdc073d7c5",
+      "descriptorSha256": "dc73ac965544f0a50bc52bf1a65f562a69dd72f27d43e9ceb052015292d29ad8",
       "oracleSha256": "a57e58615169c394915e59ff007da02c4896f85b69d4808d0ddcae57c3894efc",
       "files": [
         {
@@ -5855,7 +5855,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ecdsa-p384-sha512.vector.json",
-      "descriptorSha256": "de0baec0d7ffb920318761b5e851e6ccc78c1c8b3063a9240e40120b7bab7f1b",
+      "descriptorSha256": "fb6a1e7805fee8f00bd2f02642893a893658b4fd058197270d0273c401150204",
       "oracleSha256": "32a817ab773c9089aeb431f1911695d8f8940c4de9859173276e844672268187",
       "files": [
         {
@@ -5877,7 +5877,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256-classical.vector.json",
-      "descriptorSha256": "80f45336bec6a935578016551a4bdb50d2b0be4dc8e5e43f2e0da410f6140a51",
+      "descriptorSha256": "80e40897433746c45f89840ae22c37f68eb737e05c09c7712ab3ab51d1f6bfc0",
       "oracleSha256": "323da3293f73bbc8b20be3ff8ce6b6872a4ee8ee2c9cd1a52433e2634072c32b",
       "files": [
         {
@@ -5899,7 +5899,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256-pq.vector.json",
-      "descriptorSha256": "aed0916ba5f5f07c6dd54a7da8bcca72d74bcb5836049f27a51a3af1e572816c",
+      "descriptorSha256": "27dcc9ee472d6c531869c87d7a273330b9611b7d7b041a6554b1ab61e31b43a4",
       "oracleSha256": "388be3a03bee972603b5f3b0dee327ea4ad334d7a077fc931dba3a3500224afc",
       "files": [
         {
@@ -5921,7 +5921,7 @@
       "mode": "binary",
       "profile": "composite",
       "descriptor": "corpus/vectors/hybrid-mldsa87-ed448-shake256.vector.json",
-      "descriptorSha256": "c195c2a4358bbf07a42c219b855674d20fc30c11afbf1d1f0d1621e5179bea86",
+      "descriptorSha256": "7996227c038dd9cc2f0d267d5e6291901502644ca3dcbd407d6b4afa0eb8b101",
       "oracleSha256": "58f296b0cda7e7adaa7578d7289e53ca9710907d4658d529ecd1ed41d6ab2225",
       "files": [
         {
@@ -6695,7 +6695,7 @@
       "mode": "binary",
       "profile": "trust",
       "descriptor": "corpus/vectors/trust-published.vector.json",
-      "descriptorSha256": "725953cd90994647541667a24bffce407b8b592b6b8ee93f14b26b21c5838536",
+      "descriptorSha256": "d2353e598a8b64ea7463e115cbacd81cb8e111112c9bf1494b124e5426b2e2a6",
       "oracleSha256": "ff15843100ad747861c0c449037897dd1a1a5d6ffe74aaa3ef4129eb1a131acd",
       "files": [
         {
@@ -6717,7 +6717,7 @@
       "mode": "binary",
       "profile": "trust",
       "descriptor": "corpus/vectors/trust-wrong-anchor.vector.json",
-      "descriptorSha256": "09783df0ab6d129087b300aceee172e6c0d3a9503b24002e10dbc9fcd454f883",
+      "descriptorSha256": "dc0925c7d330385ecbd1fc0c263564fb70375e1402432dfe4c03de06b3b8f9bd",
       "oracleSha256": "c2472b1216a271a83b2433880ea4898dc6ed771ef563b4d8d3e850e8fe14e4e2",
       "files": [
         {
@@ -6739,7 +6739,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-exchanged.vector.json",
-      "descriptorSha256": "e7a1379da1265c4095c773c78602986d4389d8b705131c228df707081ac4e0f4",
+      "descriptorSha256": "40a5bef8564337217127230e35e6b28cd60b9cc8f592bdf0c7cfbcfce430f8c8",
       "oracleSha256": "8f0d960a12011c0a593703221699ac732f01ad8529949a51ca801673dbfa7a5b",
       "files": [
         {
@@ -6761,7 +6761,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-input.vector.json",
-      "descriptorSha256": "88b92bc3081a4e4fabe27c19fafeff1b58535fdbd3b888c482881b068fb13aa2",
+      "descriptorSha256": "24efd6d671f7cee777fd5d8a3fd12ed3bbca0229113ad886f8db56e59b186db1",
       "oracleSha256": "1e20dce5fc1f201d458722a5e69d86f1bc2b6ad8a1414e084deee6fcdd79c31b",
       "files": [
         {
@@ -6783,7 +6783,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-log.vector.json",
-      "descriptorSha256": "6ce7f045acfeb1b6d0816730362c457920f5696251ebb193cf56121cb198b32f",
+      "descriptorSha256": "97ecff97b67b17b12845adc98b45bc4c99e40eca1457e267ee7c649356f3f2f1",
       "oracleSha256": "158fe91780fe75e0d5fada07bdd47cd7d8caab47bfa674b36db950898a5ba8c1",
       "files": [
         {
@@ -6805,7 +6805,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-missing.vector.json",
-      "descriptorSha256": "f5084a05074e8c9da3fe4980dedb3f69eb9de95e5ce9541ab8882abd2891a7f2",
+      "descriptorSha256": "65d4b3e0bce7df3f080fcc8967be83f2df95d06da155e392f3869b8d3a925712",
       "oracleSha256": "2bbe8426d02758226f43078efef3b94d1bc6d1f8acac2d6e957c260f9b724e19",
       "files": [
         {
@@ -6827,7 +6827,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-negative.vector.json",
-      "descriptorSha256": "30fc56472166cb744f2572351bbd6fcc8f35a45093f2f7edc4b230b96173e767",
+      "descriptorSha256": "e05fafa3069192110ecd39a839e2a7431490a2cfec72481d46025348742e906c",
       "oracleSha256": "17762424146d5330f7e84bfbbbea08024be278fbf88c6929bc547eb220d47387",
       "files": [
         {
@@ -6849,7 +6849,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-policy.vector.json",
-      "descriptorSha256": "c4ed3c8d86f590f6073eb5844b02a52e61a50807e904bf309ba4bf24fbaecc67",
+      "descriptorSha256": "ace0b0a96fcecaedb084751f8d8e823cc5904b613437ac5b74f70b209d14968c",
       "oracleSha256": "6a63046bba2302c1467b319e0239b1e7ced0e09866d4fb5b78b8c35b3cccf7f0",
       "files": [
         {
@@ -6871,7 +6871,7 @@
       "mode": "binary",
       "profile": "audit",
       "descriptor": "corpus/vectors/vep-valid.vector.json",
-      "descriptorSha256": "9a23e3055e2e94445b2c161032cfd001e1eb74668a89c7ca794fb442d6bd4194",
+      "descriptorSha256": "9de08a9cb87b77bd3389e7b1d464f07dad49885be3c03176726a03af2aec215f",
       "oracleSha256": "5ef4c616ae159931c0621d0542ef68a4e5669b0ddb9391b83914cc384d0395fb",
       "files": [
         {

@@ -310,91 +310,145 @@
   ],
   "hybrid-mldsa44-ed25519-sha512": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa44-ed25519-sha512-pq": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa44-ed25519-sha512-classical": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa44-ed25519-sha512-path": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa44-ed25519-sha512-publication": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa44-ed25519-sha512-quorum": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ecdsa-p384-sha512": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ecdsa-p384-sha512-pq": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ecdsa-p384-sha512-classical": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ed25519-sha512": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ed25519-sha512-pq": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa65-ed25519-sha512-classical": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ecdsa-p384-sha512": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ecdsa-p384-sha512-pq": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ecdsa-p384-sha512-classical": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ed448-shake256": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ed448-shake256-pq": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "hybrid-mldsa87-ed448-shake256-classical": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
@@ -427,11 +481,17 @@
   ],
   "trust-published": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "trust-wrong-anchor": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
@@ -518,43 +578,64 @@
   ],
   "vep-valid": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-negative": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-input": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-missing": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-exchanged": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-policy": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "vep-log": [
     "openssl",
+    "ts-core",
+    "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
@@ -578,22 +659,28 @@
   ],
   "energy-large": [
     "openssl",
+    "ts-core",
     "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "energy-scaled": [
     "openssl",
+    "ts-core",
     "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
   "energy-conflict": [
     "openssl",
+    "ts-core",
     "dotnet",
     "rust",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],

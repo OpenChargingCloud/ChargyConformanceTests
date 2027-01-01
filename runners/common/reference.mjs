@@ -41,8 +41,13 @@ export async function executeReference(core, chargy, v, files) {
                 approvedPolicySha256: v.policy.approved,
             });
             const reading = opened.report.sessions[0].measurements[0].readings[0].status;
+            // The packages come from the report build. Its name and version are part of the
+            // report, so another version can only repeat the policy and the findings. A core
+            // that does not tell them apart has to repeat the whole report.
+            const sameFindings =
+                typeof replay.findingsMatch === "boolean" ? replay.policyMatches && replay.findingsMatch : replay.reproduced;
             const accepted =
-                opened.manifestSignature === "verified" && opened.reportSignature === "verified" && replay.reproduced;
+                opened.manifestSignature === "verified" && opened.reportSignature === "verified" && sameFindings;
             return { id, native: { opened, replay }, actual: { accepted, reading }, result: { kind: "audit" } };
         } catch (e) {
             const error = String(e.message);

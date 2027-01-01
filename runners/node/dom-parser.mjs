@@ -9,7 +9,7 @@
  *     http://www.gnu.org/licenses/agpl.html
  */
 
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,7 +20,9 @@ const root = fileURLToPath(new URL("../..", import.meta.url));
 // as extension-less ESM that only a bundler (there: vitest) can load. esbuild
 // turns it into one CommonJS file once, which Node then simply requires.
 export async function loadDOMParser() {
-    const bundle = join(root, "node_modules", ".cache", "oozcitak-dom.cjs");
+    // npm keeps the cache when it updates the package, so the file names its version.
+    const { version } = JSON.parse(readFileSync(join(root, "node_modules", "@oozcitak", "dom", "package.json"), "utf8"));
+    const bundle = join(root, "node_modules", ".cache", `oozcitak-dom-${version}.cjs`);
     if (!existsSync(bundle)) {
         const esbuild = await import("esbuild");
         await esbuild.build({

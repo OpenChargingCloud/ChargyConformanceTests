@@ -180,6 +180,14 @@ namespace cloud.charging.open.chargy.conformance
                         continue;
                     }
 
+                    if (reference && (String?) vector["profile"] == "audit")
+                    {
+                        row["actual"] = await ReferenceTrust.Package(files.Single().Data, (JObject) vector["policy"]!, row);
+                        row["result"] = new JObject { ["kind"] = "audit" };
+                        results.Add(row);
+                        continue;
+                    }
+
                     var validationRules = reference && vector["policy"] is JObject policy && policy["chargingSession"] is not null
                                               ? ValidationRules.Parse(policy)
                                               : vector["validationRules"]?.Value<String>() is String rulesPath
@@ -213,11 +221,14 @@ namespace cloud.charging.open.chargy.conformance
                                 "InplausibleMeasurement" => false,
                                 _ => throw new InvalidDataException("Plausibility not evaluated")
                             };
-                        if ((String?) vector["profile"] == "trust")
+                        if ((String?) vector["profile"] is "trust" or "composite")
                         {
                             actual.Remove("digests");
-                            actual["keyTrust"] = ReferenceTrust.Evaluate(record.ChargingSessions.Single(),
-                                (JObject)vector["policy"]!["binding"]!, row);
+                            actual["keyTrust"] = vector["policy"]!["provider"] is JObject provider
+                                ? await ReferenceTrust.Published(files, provider,
+                                      vector["evaluatedAt"]!.ToObject<DateTimeOffset>(), row)
+                                : ReferenceTrust.Evaluate(record.ChargingSessions.Single(),
+                                      (JObject)vector["policy"]!["binding"]!, row);
                         }
                         row["actual"] = actual;
                     }

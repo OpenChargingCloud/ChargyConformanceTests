@@ -10,6 +10,9 @@
   "algorithm": "MLDSA87-Ed448-SHAKE256",
   "required": [
     "openssl",
+    "ts-core",
+    "dotnet",
+    "ts-core-chromium",
     "report-ts",
     "report-chromium"
   ],
