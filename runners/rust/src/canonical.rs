@@ -93,6 +93,8 @@ fn session(session: &Value) -> Value {
                 "value": text(value, "value"),
                 "signatures": value.items("signatures").len(),
                 "status": status(value, "result"),
+                "errors": value.get("result").into_iter().flat_map(|result| result.items("errors"))
+                    .map(|error| text(error, "code")).collect::<Vec<_>>(),
             })).collect::<Vec<_>>(),
         })).collect::<Vec<_>>(),
         "ev": session.get("evVerificationResult").filter(|ev| !ev.is_null()).map(ev),

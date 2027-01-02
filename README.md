@@ -72,7 +72,8 @@ Per vector, `compare.mjs` checks:
    `*.expected.txt` both ChargyCore.TS and ChargyCore.NET maintain.
 2. **Conformance** – the canonical result equals the reference's, field by field
    (kind, warnings, errors, sessions, EVSE, meter, every measurement value with
-   timestamp, value, signature count and status, CTR-EV verification results).
+   timestamp, value, signature count, status and error codes, CTR-EV verification
+   results).
 3. **Capability** – a vector that needs something an engine does not have counts
    as *n/a*, not as a failure. It is detected from the engine itself, not from its
    version number: an unreleased master can carry the number of the last release.
@@ -117,7 +118,7 @@ The report lands in `results/conformance-report.md`.
 A runner only has to write `results/<platform>.json`:
 
 ```json
-{ "canonicalVersion": 1, "platform": "…", "runtime": "…",
+{ "canonicalVersion": 2, "platform": "…", "runtime": "…",
   "engine": { "name": "…", "version": "…" }, "capabilities": [ "ctr-ev" ],
   "results": [ { "id": "<vector id>", "ms": 12, "result": { …canonical… } } ] }
 ```

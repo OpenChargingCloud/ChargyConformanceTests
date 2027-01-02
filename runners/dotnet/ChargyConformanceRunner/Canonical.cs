@@ -121,7 +121,8 @@ namespace cloud.charging.open.chargy.conformance
                                new JProperty("timestamp",   value.Timestamp),
                                new JProperty("value",       Number(value.Value)),
                                new JProperty("signatures",  value.Signatures.Count),
-                               new JProperty("status",      value.Result?.Status.AsText())
+                               new JProperty("status",      value.Result?.Status.AsText()),
+                               new JProperty("errors",      new JArray((value.Result?.Errors ?? []).Select(error => error.Code)))
                            ))))
                        )))),
                        new JProperty("ev",            EV(session))

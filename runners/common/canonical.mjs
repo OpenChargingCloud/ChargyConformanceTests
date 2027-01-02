@@ -34,7 +34,7 @@
 //       id, evseId, meterId, status,
 //       measurements: [ {
 //           name, obis, status,
-//           values: [ { timestamp, value, signatures, status } ]
+//           values: [ { timestamp, value, signatures, status, errors: [code] } ]
 //       } ],
 //       ev: { status, electricVehicleId, vehicleResolved, findings: [code], ... } | null
 //   } ],
@@ -48,7 +48,7 @@
 //   error
 // }
 
-export const CANONICAL_VERSION = 1;
+export const CANONICAL_VERSION = 2;
 
 function englishText(text) {
 
@@ -198,7 +198,8 @@ export function canonicalize(core, result) {
                         timestamp:   stringOrNull(value.timestamp),
                         value:       numberText(value.value),
                         signatures:  (value.signatures ?? []).length,
-                        status:      stringOrNull(value.result?.status)
+                        status:      stringOrNull(value.result?.status),
+                        errors:      (value.result?.errors ?? []).map(error => stringOrNull(error?.code))
                     }))
                 })),
                 ev:            canonicalEV(session.evVerificationResult)
