@@ -113,6 +113,7 @@ namespace cloud.charging.open.chargy.conformance
                                                                   ? session.Measurements[0].EnergyMeterId
                                                                   : null)),
                        new JProperty("status",        session.VerificationResult?.Status.AsText()),
+                       new JProperty("errors",        new JArray((session.VerificationResult?.Errors ?? []).Select(error => error.Code))),
                        new JProperty("measurements",  new JArray(session.Measurements.Select(measurement => new JObject(
                            new JProperty("name",    measurement.Name),
                            new JProperty("obis",    measurement.OBIS),

@@ -20,6 +20,7 @@ libs/                         git submodules
 
 corpus/build-manifest.mjs     builds corpus/manifest.json (the test vectors)
 corpus/tampered/              exported records edited afterwards, built by corpus/build-tampered.mjs
+corpus/keys/                  separate and unusable public keys, built by corpus/build-keys.mjs
 corpus/vectors/*.vector.json  independent binary profiles, validated against versioned schemas
 runners/common/canonical.mjs  THE canonical result - the one shape every runner produces
 runners/common/execute.mjs    how a vector is handed to ChargyCore.TS (Node and browser alike)
@@ -46,12 +47,16 @@ copied, so no checkout can touch the signed bytes):
   does), optional validation rules, and the `*.expected.txt` golden report;
 * **fixture vectors** – every other fixture file on its own, as raw bytes.
 
-A third category exists only here:
+Two more categories exist only here:
 
 * **tampered vectors** (`corpus/tampered/`) – records exported by an application
   and edited afterwards, for every signed format. The signed meter data in them
   is untouched and still verifies, but the record shows another value, time,
   unit, scale, OBIS code or meter. Each format also has its unedited export.
+* **keys vectors** (`corpus/keys/`) – documents that come with several public key
+  files, keys that cannot be used and signatures that cannot be checked. It is
+  known which key signed which document, so each vector states the status and the
+  error codes of every session.
 
 ## Platforms
 
@@ -72,13 +77,15 @@ Per vector, `compare.mjs` checks:
    `*.expected.txt` both ChargyCore.TS and ChargyCore.NET maintain.
 2. **Conformance** – the canonical result equals the reference's, field by field
    (kind, warnings, errors, sessions, EVSE, meter, every measurement value with
-   timestamp, value, signature count, status and error codes, CTR-EV verification
-   results).
+   timestamp, value, signature count, status and error codes, the error codes of
+   the session, CTR-EV verification results).
 3. **Capability** – a vector that needs something an engine does not have counts
    as *n/a*, not as a failure. It is detected from the engine itself, not from its
    version number: an unreleased master can carry the number of the last release.
 4. **Tampering** – no platform, the reference included, calls a tampered vector
    valid, and the unedited export stays valid.
+5. **Keys** – every platform, the reference included, gives the status and the
+   error codes that a keys vector states.
 
 Differences listed in `compare/known-deviations.json` are reported but do not
 fail the run; every other difference does (exit code 1).
@@ -118,7 +125,7 @@ The report lands in `results/conformance-report.md`.
 A runner only has to write `results/<platform>.json`:
 
 ```json
-{ "canonicalVersion": 2, "platform": "…", "runtime": "…",
+{ "canonicalVersion": 3, "platform": "…", "runtime": "…",
   "engine": { "name": "…", "version": "…" }, "capabilities": [ "ctr-ev" ],
   "results": [ { "id": "<vector id>", "ms": 12, "result": { …canonical… } } ] }
 ```

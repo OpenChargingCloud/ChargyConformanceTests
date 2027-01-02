@@ -95,7 +95,7 @@ fn main() -> Result<()> {
     let errors = results.iter().filter(|row| row["result"]["kind"] == "error" || row.get("error").is_some()).count();
     let count = results.len();
     let output = json!({
-        "canonicalVersion": 2,
+        "canonicalVersion": 3,
         "platform": platform,
         "runtime": format!("Rust, {} {}", std::env::consts::OS, std::env::consts::ARCH),
         "engine": { "name": "ChargyCore.RS", "version": chargy_core::VERSION },

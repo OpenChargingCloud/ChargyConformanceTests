@@ -4372,6 +4372,21 @@
       ]
     },
     {
+      "id": "fixture:VerificationReport/changed-record-v0-22-2.vep",
+      "source": "libs/ChargyCore.TS/tests/fixtures",
+      "kind": "fixture",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "VerificationReport/changed-record-v0-22-2.vep",
+          "path": "libs/ChargyCore.TS/tests/fixtures/VerificationReport/changed-record-v0-22-2.vep"
+        }
+      ],
+      "tags": [
+        "VerificationReport"
+      ]
+    },
+    {
       "id": "fixture:VerificationReport/chargycore-rs-v7.json",
       "source": "libs/ChargyCore.TS/tests/fixtures",
       "kind": "fixture",
@@ -8709,6 +8724,2593 @@
       "valid": false,
       "tags": [
         "tampered"
+      ]
+    },
+    {
+      "id": "keys:ocmf/documents-first",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "b.ocmf",
+          "path": "corpus/keys/files/b.ocmf"
+        },
+        {
+          "name": "c.ocmf",
+          "path": "corpus/keys/files/c.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "other-public-key.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/keys-first",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "other-public-key.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "b.ocmf",
+          "path": "corpus/keys/files/b.ocmf"
+        },
+        {
+          "name": "c.ocmf",
+          "path": "corpus/keys/files/c.ocmf"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/keys-reversed",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "other-public-key.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        },
+        {
+          "name": "c.ocmf",
+          "path": "corpus/keys/files/c.ocmf"
+        },
+        {
+          "name": "b.ocmf",
+          "path": "corpus/keys/files/b.ocmf"
+        },
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/one-key-two-documents-unnamed",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "a-second.ocmf",
+          "path": "corpus/keys/files/a-second.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/one-key-two-documents-named-after-one",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "a-second.ocmf",
+          "path": "corpus/keys/files/a-second.ocmf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/one-key-two-documents-named-after-none",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "a-second.ocmf",
+          "path": "corpus/keys/files/a-second.ocmf"
+        },
+        {
+          "name": "meter_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/two-keys-with-one-name",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "1/a_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "2/a_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/no-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "b.ocmf",
+          "path": "corpus/keys/files/b.ocmf"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound",
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/changed-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a-changed.ocmf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMismatch"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/changed-beside-unchanged",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a-changed.ocmf",
+          "path": "corpus/keys/files/a-changed.ocmf"
+        },
+        {
+          "name": "b.ocmf",
+          "path": "corpus/keys/files/b.ocmf"
+        },
+        {
+          "name": "1_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "2_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/changed-other-algorithm-last",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a-changed.ocmf",
+          "path": "corpus/keys/files/a-changed.ocmf"
+        },
+        {
+          "name": "1_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "2_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/changed-other-algorithm-first",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a-changed.ocmf",
+          "path": "corpus/keys/files/a-changed.ocmf"
+        },
+        {
+          "name": "1_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "2_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/foreign-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMismatch"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/foreign-key-other-algorithm",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/foreign-keys-other-algorithms",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "c_publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_NoSuppliedKeyFits Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/archives-own-keys",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "own-keys-1.tar.gz",
+          "path": "corpus/keys/files/own-keys-1.tar.gz"
+        },
+        {
+          "name": "own-keys-2.tar.gz",
+          "path": "corpus/keys/files/own-keys-2.tar.gz"
+        }
+      ],
+      "sessions": [
+        "ValidSignature",
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/archives-swapped-keys",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "swapped-keys-1.tar.gz",
+          "path": "corpus/keys/files/swapped-keys-1.tar.gz"
+        },
+        {
+          "name": "swapped-keys-2.tar.gz",
+          "path": "corpus/keys/files/swapped-keys-2.tar.gz"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMismatch",
+        "InvalidSignature Verification_SignatureMismatch"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/2000-attempts",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "999-documents.ocmf",
+          "path": "corpus/keys/files/999-documents.ocmf"
+        },
+        {
+          "name": "x_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "other_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/2002-attempts-other-name",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "1000-documents.ocmf",
+          "path": "corpus/keys/files/1000-documents.ocmf"
+        },
+        {
+          "name": "x_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "other_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf/2002-attempts-same-name",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.ocmf",
+          "path": "corpus/keys/files/a.ocmf"
+        },
+        {
+          "name": "1000-documents.ocmf",
+          "path": "corpus/keys/files/1000-documents.ocmf"
+        },
+        {
+          "name": "x_publicKey.txt",
+          "path": "corpus/keys/files/d.key"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-usable",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-usable.chargy",
+          "path": "corpus/keys/files/key-ecdsa-usable.chargy"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-wrong-length",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-wrong-length.chargy",
+          "path": "corpus/keys/files/key-ecdsa-wrong-length.chargy"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-no-hex",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-no-hex.chargy",
+          "path": "corpus/keys/files/key-ecdsa-no-hex.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-no-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-no-base64.chargy",
+          "path": "corpus/keys/files/key-ecdsa-no-base64.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-no-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-no-encoding.chargy",
+          "path": "corpus/keys/files/key-ecdsa-no-encoding.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ecdsa-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ecdsa-empty.chargy",
+          "path": "corpus/keys/files/key-ecdsa-empty.chargy"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-usable",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-usable.chargy",
+          "path": "corpus/keys/files/key-ed25519-usable.chargy"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-wrong-length",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-wrong-length.chargy",
+          "path": "corpus/keys/files/key-ed25519-wrong-length.chargy"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-no-hex",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-no-hex.chargy",
+          "path": "corpus/keys/files/key-ed25519-no-hex.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-no-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-no-base64.chargy",
+          "path": "corpus/keys/files/key-ed25519-no-base64.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-no-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-no-encoding.chargy",
+          "path": "corpus/keys/files/key-ed25519-no-encoding.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed25519-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed25519-empty.chargy",
+          "path": "corpus/keys/files/key-ed25519-empty.chargy"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-usable",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-usable.chargy",
+          "path": "corpus/keys/files/key-ed448-usable.chargy"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-wrong-length",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-wrong-length.chargy",
+          "path": "corpus/keys/files/key-ed448-wrong-length.chargy"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-no-hex",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-no-hex.chargy",
+          "path": "corpus/keys/files/key-ed448-no-hex.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-no-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-no-base64.chargy",
+          "path": "corpus/keys/files/key-ed448-no-base64.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-no-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-no-encoding.chargy",
+          "path": "corpus/keys/files/key-ed448-no-encoding.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ed448-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ed448-empty.chargy",
+          "path": "corpus/keys/files/key-ed448-empty.chargy"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-usable",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-usable.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-usable.chargy"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-wrong-length",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-wrong-length.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-wrong-length.chargy"
+        }
+      ],
+      "sessions": [
+        "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-no-hex",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-no-hex.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-no-hex.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-no-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-no-base64.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-no-base64.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-no-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-no-encoding.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-no-encoding.chargy"
+        }
+      ],
+      "sessions": [
+        "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-key/ml-dsa-44-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "key-ml-dsa-44-empty.chargy",
+          "path": "corpus/keys/files/key-ml-dsa-44-empty.chargy"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-algorithm-no-der",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-algorithm-no-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-algorithm-no-der.ocmf"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-algorithm-no-der-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-algorithm-no-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-algorithm-no-der.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-algorithm-der",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-algorithm-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-algorithm-der.ocmf"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-algorithm-der-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-algorithm-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-algorithm-der.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-no-der",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-no-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-no-der.ocmf"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-no-der-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-no-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-no-der.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-der",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-der.ocmf"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-der-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-der.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-der.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-eddsa",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-eddsa.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-eddsa.ocmf"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-eddsa-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-eddsa.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-eddsa.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-composite",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-composite.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-composite.ocmf"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/unknown-encoding-composite-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-unknown-encoding-composite.ocmf",
+          "path": "corpus/keys/files/signature-unknown-encoding-composite.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/no-der",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-no-der.ocmf",
+          "path": "corpus/keys/files/signature-no-der.ocmf"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-signature/no-der-with-its-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "signature-no-der.ocmf",
+          "path": "corpus/keys/files/signature-no-der.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-capital-letters",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-capital-letters.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-capital-letters.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-empty-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-empty-encoding.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-empty-encoding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-white-space-around",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-white-space-around.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-white-space-around.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64.ocmf",
+          "path": "corpus/keys/files/notation-a-base64.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-white-space-around",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-white-space-around.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-white-space-around.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-several-lines",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-several-lines.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-several-lines.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-letters-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-letters-behind.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-letters-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-digit-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-digit-behind.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-digit-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-space-within",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-space-within.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-space-within.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-prefix",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-prefix.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-prefix.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-hex-no-break-space-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-hex-no-break-space-behind.ocmf",
+          "path": "corpus/keys/files/notation-a-hex-no-break-space-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-without-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-without-encoding.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-without-encoding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-character-within",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-character-within.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-character-within.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-characters-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-characters-behind.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-characters-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-wrong-padding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-wrong-padding.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-wrong-padding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-base64-url-alphabet",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-base64-url-alphabet.ocmf",
+          "path": "corpus/keys/files/notation-a-base64-url-alphabet.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-list-of-bytes",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-list-of-bytes.ocmf",
+          "path": "corpus/keys/files/notation-a-list-of-bytes.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-list-of-bytes-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-list-of-bytes-base64.ocmf",
+          "path": "corpus/keys/files/notation-a-list-of-bytes-base64.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-number",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-number.ocmf",
+          "path": "corpus/keys/files/notation-a-number.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-object",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-object.ocmf",
+          "path": "corpus/keys/files/notation-a-object.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-null",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-null.ocmf",
+          "path": "corpus/keys/files/notation-a-null.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-empty.ocmf",
+          "path": "corpus/keys/files/notation-a-empty.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/a-only-white-space",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-a-only-white-space.ocmf",
+          "path": "corpus/keys/files/notation-a-only-white-space.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-capital-letters",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-capital-letters.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-capital-letters.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-empty-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-empty-encoding.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-empty-encoding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-white-space-around",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-white-space-around.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-white-space-around.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64.ocmf",
+          "path": "corpus/keys/files/notation-c-base64.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-white-space-around",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-white-space-around.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-white-space-around.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-several-lines",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-several-lines.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-several-lines.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-letters-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-letters-behind.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-letters-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-digit-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-digit-behind.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-digit-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-space-within",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-space-within.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-space-within.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-prefix",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-prefix.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-prefix.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-hex-no-break-space-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-hex-no-break-space-behind.ocmf",
+          "path": "corpus/keys/files/notation-c-hex-no-break-space-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-without-encoding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-without-encoding.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-without-encoding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-character-within",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-character-within.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-character-within.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-characters-behind",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-characters-behind.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-characters-behind.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-wrong-padding",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-wrong-padding.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-wrong-padding.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-base64-url-alphabet",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-base64-url-alphabet.ocmf",
+          "path": "corpus/keys/files/notation-c-base64-url-alphabet.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-list-of-bytes",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-list-of-bytes.ocmf",
+          "path": "corpus/keys/files/notation-c-list-of-bytes.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-list-of-bytes-base64",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-list-of-bytes-base64.ocmf",
+          "path": "corpus/keys/files/notation-c-list-of-bytes-base64.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-number",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-number.ocmf",
+          "path": "corpus/keys/files/notation-c-number.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-object",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-object.ocmf",
+          "path": "corpus/keys/files/notation-c-object.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-null",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-null.ocmf",
+          "path": "corpus/keys/files/notation-c-null.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-empty",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-empty.ocmf",
+          "path": "corpus/keys/files/notation-c-empty.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:ocmf-notation/c-only-white-space",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "notation-c-only-white-space.ocmf",
+          "path": "corpus/keys/files/notation-c-only-white-space.ocmf"
+        },
+        {
+          "name": "publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_SignatureMalformed"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:pcdf/foreign-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.pcdf",
+          "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:pcdf/own-key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.pcdf",
+          "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/pcdf.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:pcdf/foreign-key-with-its-name",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "a.pcdf",
+          "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+        },
+        {
+          "name": "a_publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/key",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "key.pem",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/foreign-keys-first",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "0024b10000027b29_1-publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "c_publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        },
+        {
+          "name": "key.pem",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+        },
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/foreign-keys-last",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "key.pem",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+        },
+        {
+          "name": "0024b10000027b29_1-publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        },
+        {
+          "name": "b_publicKey.txt",
+          "path": "corpus/keys/files/b.key"
+        },
+        {
+          "name": "c_publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/foreign-key-only",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "0024b10000027b29_1-publicKey.txt",
+          "path": "corpus/keys/files/a.key"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature Verification_NoSuppliedKeyFits"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/broken-key-first",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "broken.chargy",
+          "path": "corpus/keys/files/chargepoint-no-point.key.chargy"
+        },
+        {
+          "name": "key.pem",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+        },
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/broken-key-only",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "broken.chargy",
+          "path": "corpus/keys/files/chargepoint-no-point.key.chargy"
+        }
+      ],
+      "sessions": [
+        "InvalidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/this-evse",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "key.chargy",
+          "path": "corpus/keys/files/chargepoint-this-evse.key.chargy"
+        }
+      ],
+      "sessions": [
+        "ValidSignature"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/other-evse",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "key.chargy",
+          "path": "corpus/keys/files/chargepoint-other-evse.key.chargy"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
+      ]
+    },
+    {
+      "id": "keys:chargepoint/other-algorithm",
+      "source": "corpus/build-keys.mjs",
+      "kind": "keys",
+      "mode": "binary",
+      "files": [
+        {
+          "name": "payload.tar.bz2",
+          "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+        },
+        {
+          "name": "c_publicKey.txt",
+          "path": "corpus/keys/files/c.key"
+        }
+      ],
+      "sessions": [
+        "PublicKeyNotFound"
+      ],
+      "tags": [
+        "keys"
       ]
     }
   ]

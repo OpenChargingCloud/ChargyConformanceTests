@@ -2,3 +2,4 @@ corpus/bytes/** -text
 corpus/**/*.json text eol=lf
 corpus/*.json text eol=lf
 corpus/tampered/** -text
+corpus/keys/files/** -text

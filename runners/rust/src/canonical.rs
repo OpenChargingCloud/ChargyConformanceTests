@@ -68,6 +68,10 @@ fn status(value: &Value, result: &str) -> Option<String> {
     text(value.get(result)?, "status")
 }
 
+fn codes(value: &Value, result: &str) -> Vec<Option<String>> {
+    value.get(result).into_iter().flat_map(|result| result.items("errors")).map(|error| text(error, "code")).collect()
+}
+
 fn record(record: &Record) -> Value {
     json!({
         "kind": "ctr",
@@ -84,6 +88,7 @@ fn session(session: &Value) -> Value {
         "evseId": text(session, "EVSEId"),
         "meterId": text(session, "meterId").or_else(|| text(session.items("measurements").next()?, "energyMeterId")),
         "status": status(session, "verificationResult"),
+        "errors": codes(session, "verificationResult"),
         "measurements": session.items("measurements").map(|measurement| json!({
             "name": text(measurement, "name"),
             "obis": text(measurement, "obis"),
@@ -93,8 +98,7 @@ fn session(session: &Value) -> Value {
                 "value": text(value, "value"),
                 "signatures": value.items("signatures").len(),
                 "status": status(value, "result"),
-                "errors": value.get("result").into_iter().flat_map(|result| result.items("errors"))
-                    .map(|error| text(error, "code")).collect::<Vec<_>>(),
+                "errors": codes(value, "result"),
             })).collect::<Vec<_>>(),
         })).collect::<Vec<_>>(),
         "ev": session.get("evVerificationResult").filter(|ev| !ev.is_null()).map(ev),

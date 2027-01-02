@@ -249,7 +249,7 @@ namespace cloud.charging.open.chargy.conformance
             var chargyAssembly = typeof(ContentFormatDetector).Assembly;
 
             var output = new JObject(
-                             new JProperty("canonicalVersion",  2),
+                             new JProperty("canonicalVersion",  3),
                              new JProperty("platform",          platform),
                              new JProperty("runtime",           $".NET {Environment.Version}"),
                              new JProperty("engine",            new JObject(

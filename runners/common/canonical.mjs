@@ -31,7 +31,7 @@
 //   warnings:  [ { level, message } ],          message = English text
 //   errors:    [ message ],                     record-level errors
 //   sessions:  [ {
-//       id, evseId, meterId, status,
+//       id, evseId, meterId, status, errors: [code],
 //       measurements: [ {
 //           name, obis, status,
 //           values: [ { timestamp, value, signatures, status, errors: [code] } ]
@@ -48,7 +48,7 @@
 //   error
 // }
 
-export const CANONICAL_VERSION = 2;
+export const CANONICAL_VERSION = 3;
 
 function englishText(text) {
 
@@ -190,6 +190,7 @@ export function canonicalize(core, result) {
                 evseId:        stringOrNull(session.EVSEId),
                 meterId:       stringOrNull(session.meterId ?? measurements[0]?.energyMeterId),
                 status:        stringOrNull(session.verificationResult?.status),
+                errors:        (session.verificationResult?.errors ?? []).map(error => stringOrNull(error?.code)),
                 measurements:  measurements.map(measurement => ({
                     name:    stringOrNull(measurement.name),
                     obis:    stringOrNull(measurement.obis),

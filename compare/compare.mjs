@@ -13,7 +13,7 @@
 //
 //     node compare/compare.mjs [--reference ts-core] [--results results]
 //
-// Four questions per test vector:
+// Five questions per test vector:
 //
 //  1. Golden:      does each platform reproduce the *.expected.txt report
 //                  that ChargyCore.TS and ChargyCore.NET both maintain?
@@ -27,6 +27,10 @@
 //  4. Tampering:   a "tampered" vector is an exported record that was edited
 //                  afterwards. No platform may call it valid, the reference
 //                  included; its unedited export must stay valid.
+//
+//  5. Keys:        a "keys" vector states the status and the error codes of
+//                  every session. All platforms have to give them, the
+//                  reference included.
 //
 // Differences listed in compare/known-deviations.json are reported, but do not
 // fail the run. Everything else does: the exit code is 1 as soon as one
@@ -164,6 +168,27 @@ function tamperingCheck(vector, result) {
 
 }
 
+// --- Separate and unusable public keys ----------------------------------------------
+
+// The order of the sessions does not matter, nor where a format puts its codes.
+function keysCheck(vector, result) {
+
+    if (vector.kind !== "keys")
+        return null;
+
+    const answer   = session => [ session.status, ...new Set([ ...session.errors ?? [],
+                                  ...session.measurements.flatMap(measurement => measurement.values.flatMap(value => value.errors)) ].sort()) ].join(" ");
+    const expected = [ ...vector.sessions ].sort().join(", ");
+    const actual   = (result.sessions ?? []).map(answer).sort().join(", ");
+
+    return expected === actual
+               ? null
+               : { path: "/keys", expected: expected || "no session", actual: actual || result.kind };
+
+}
+
+const checks = { tampered: [ "tampering", tamperingCheck ], keys: [ "keys", keysCheck ] };
+
 // --- Run -----------------------------------------------------------------------
 
 const referenceById = new Map(reference.results.map(entry => [entry.id, entry.result]));
@@ -177,7 +202,8 @@ for (const platform of platforms) {
                     capabilities: platform.capabilities ?? [],
                     match: 0, known: 0, differs: 0, missing: 0, skipped: 0, notApplicable: 0,
                     goldenPass: 0, goldenFail: 0, goldenKnown: 0,
-                    tamperingPass: 0, tamperingFail: 0, tamperingKnown: 0 };
+                    tamperingPass: 0, tamperingFail: 0, tamperingKnown: 0,
+                    keysPass: 0, keysFail: 0, keysKnown: 0 };
 
     for (const vector of manifest.vectors) {
 
@@ -209,16 +235,17 @@ for (const platform of platforms) {
             }
         }
 
-        // 4. Tampering
-        const tampering = tamperingCheck(vector, result);
-        if (vector.kind === "tampered") {
-            if (tampering === null)
-                stats.tamperingPass++;
+        // 4. Tampering and 5. keys
+        if (checks[vector.kind]) {
+            const [type, check] = checks[vector.kind];
+            const wrong         = check(vector, result);
+            if (wrong === null)
+                stats[`${type}Pass`]++;
             else {
-                const known = knownDeviation(platform.platform, vector.id, tampering.path);
-                stats[known ? "tamperingKnown" : "tamperingFail"]++;
-                details.push({ platform: platform.platform, vector: vector.id, type: "tampering", known: known !== undefined,
-                               ...(known ? { reason: known.reason } : {}), differences: [ tampering ] });
+                const known = knownDeviation(platform.platform, vector.id, wrong.path);
+                stats[type + (known ? "Known" : "Fail")]++;
+                details.push({ platform: platform.platform, vector: vector.id, type, known: known !== undefined,
+                               ...(known ? { reason: known.reason } : {}), differences: [ wrong ] });
             }
         }
 
@@ -260,7 +287,7 @@ for (const platform of platforms) {
 
 // --- Output --------------------------------------------------------------------
 
-const failed = summary.some(stats => stats.differs > 0 || stats.goldenFail > 0 || stats.tamperingFail > 0);
+const failed = summary.some(stats => stats.differs > 0 || stats.goldenFail > 0 || stats.tamperingFail > 0 || stats.keysFail > 0);
 
 const md = [];
 md.push("# Chargy conformance report");
@@ -269,12 +296,13 @@ md.push(`Reference: **${reference.platform}** (${reference.engine?.name ?? ""} $
 md.push(`Vectors: ${manifest.vectors.length} (${manifest.vectors.filter(v => v.expected).length} with golden report)  `);
 md.push(`Verdict: **${failed ? "FAILED" : "PASSED"}**`);
 md.push("");
-md.push("| Platform | Engine | Runtime | = reference | known deviation | **differs** | n/a (capability) | golden ✓ | golden known | **golden ✗** | tampering ✓ | tampering known | **tampering ✗** |");
-md.push("|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|");
+md.push("| Platform | Engine | Runtime | = reference | known deviation | **differs** | n/a (capability) | golden ✓ | golden known | **golden ✗** | tampering ✓ | tampering known | **tampering ✗** | keys ✓ | keys known | **keys ✗** |");
+md.push("|---|---|---|" + "---:|".repeat(13));
 for (const s of summary)
     md.push(`| ${s.platform} | ${s.engine?.name ?? ""} ${s.engine?.version ?? ""} | ${s.runtime ?? ""} | ` +
             `${s.platform === reference.platform ? "(reference)" : s.match} | ${s.known} | ${s.differs} | ${s.notApplicable} | ` +
-            `${s.goldenPass} | ${s.goldenKnown} | ${s.goldenFail} | ${s.tamperingPass} | ${s.tamperingKnown} | ${s.tamperingFail} |`);
+            `${s.goldenPass} | ${s.goldenKnown} | ${s.goldenFail} | ${s.tamperingPass} | ${s.tamperingKnown} | ${s.tamperingFail} | ` +
+            `${s.keysPass} | ${s.keysKnown} | ${s.keysFail} |`);
 md.push("");
 
 const unexpected = details.filter(d => !d.known);

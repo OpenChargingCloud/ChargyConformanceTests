@@ -11,7 +11,7 @@
 
 // Builds corpus/manifest.json: the list of test vectors every platform runs.
 //
-// Four sources:
+// Five sources:
 //
 //  1. "golden" vectors: every expect*VerificationReport*(...) call in the
 //     ChargyCore.TS test suite. These carry the exact input files (some vectors
@@ -29,6 +29,9 @@
 //  4. "tampered" vectors: exported records edited afterwards. The signed data in
 //     them still verifies, but no platform may call the session valid. See
 //     corpus/build-tampered.mjs.
+//
+//  5. "keys" vectors: documents with separate public key files, and with keys that
+//     cannot be used or signatures that cannot be checked. Each states the right answer. See corpus/build-keys.mjs.
 //
 //     node corpus/build-manifest.mjs
 
@@ -197,6 +200,19 @@ for (const { id, path, valid } of JSON.parse(readFileSync(join(root, "corpus", "
         tags:   [ "tampered" ]
     });
 
+// --- 5. Separate and unusable public keys ------------------------------------------
+
+for (const { id, files, sessions } of JSON.parse(readFileSync(join(root, "corpus", "keys", "index.json"), "utf8")))
+    addVector({
+        id,
+        source: "corpus/build-keys.mjs",
+        kind:   "keys",
+        mode:   "binary",
+        files,
+        sessions,
+        tags:   [ "keys" ]
+    });
+
 function tagsOf(fixture) {
     const tags = [ fixture.split("/")[0] ];
     if (fixture.startsWith("CTR-EV/"))
@@ -218,4 +234,5 @@ console.log(`corpus/manifest.json: ${vectors.length} vectors ` +
             `(${vectors.filter(v => v.kind === "golden").length} golden, ` +
             `${vectors.filter(v => v.kind === "fixture").length} fixture, ` +
             `${vectors.filter(v => v.kind === "reference").length} reference, ` +
-            `${vectors.filter(v => v.kind === "tampered").length} tampered)`);
+            `${vectors.filter(v => v.kind === "tampered").length} tampered, ` +
+            `${vectors.filter(v => v.kind === "keys").length} keys)`);

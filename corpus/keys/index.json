@@ -1,0 +1,1893 @@
+[
+  {
+    "id": "keys:ocmf/documents-first",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "b.ocmf",
+        "path": "corpus/keys/files/b.ocmf"
+      },
+      {
+        "name": "c.ocmf",
+        "path": "corpus/keys/files/c.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "other-public-key.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/keys-first",
+    "files": [
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "other-public-key.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "b.ocmf",
+        "path": "corpus/keys/files/b.ocmf"
+      },
+      {
+        "name": "c.ocmf",
+        "path": "corpus/keys/files/c.ocmf"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/keys-reversed",
+    "files": [
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "other-public-key.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      },
+      {
+        "name": "c.ocmf",
+        "path": "corpus/keys/files/c.ocmf"
+      },
+      {
+        "name": "b.ocmf",
+        "path": "corpus/keys/files/b.ocmf"
+      },
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/one-key-two-documents-unnamed",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "a-second.ocmf",
+        "path": "corpus/keys/files/a-second.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/one-key-two-documents-named-after-one",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "a-second.ocmf",
+        "path": "corpus/keys/files/a-second.ocmf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/one-key-two-documents-named-after-none",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "a-second.ocmf",
+        "path": "corpus/keys/files/a-second.ocmf"
+      },
+      {
+        "name": "meter_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/two-keys-with-one-name",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "1/a_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "2/a_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/no-key",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "b.ocmf",
+        "path": "corpus/keys/files/b.ocmf"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound",
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf/changed-with-its-key",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a-changed.ocmf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMismatch"
+    ]
+  },
+  {
+    "id": "keys:ocmf/changed-beside-unchanged",
+    "files": [
+      {
+        "name": "a-changed.ocmf",
+        "path": "corpus/keys/files/a-changed.ocmf"
+      },
+      {
+        "name": "b.ocmf",
+        "path": "corpus/keys/files/b.ocmf"
+      },
+      {
+        "name": "1_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "2_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/changed-other-algorithm-last",
+    "files": [
+      {
+        "name": "a-changed.ocmf",
+        "path": "corpus/keys/files/a-changed.ocmf"
+      },
+      {
+        "name": "1_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "2_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch"
+    ]
+  },
+  {
+    "id": "keys:ocmf/changed-other-algorithm-first",
+    "files": [
+      {
+        "name": "a-changed.ocmf",
+        "path": "corpus/keys/files/a-changed.ocmf"
+      },
+      {
+        "name": "1_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "2_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_NoSuppliedKeyFits Verification_SignatureMismatch"
+    ]
+  },
+  {
+    "id": "keys:ocmf/foreign-key",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMismatch"
+    ]
+  },
+  {
+    "id": "keys:ocmf/foreign-key-other-algorithm",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf/foreign-keys-other-algorithms",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "c_publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_NoSuppliedKeyFits Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf/archives-own-keys",
+    "files": [
+      {
+        "name": "own-keys-1.tar.gz",
+        "path": "corpus/keys/files/own-keys-1.tar.gz"
+      },
+      {
+        "name": "own-keys-2.tar.gz",
+        "path": "corpus/keys/files/own-keys-2.tar.gz"
+      }
+    ],
+    "sessions": [
+      "ValidSignature",
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/archives-swapped-keys",
+    "files": [
+      {
+        "name": "swapped-keys-1.tar.gz",
+        "path": "corpus/keys/files/swapped-keys-1.tar.gz"
+      },
+      {
+        "name": "swapped-keys-2.tar.gz",
+        "path": "corpus/keys/files/swapped-keys-2.tar.gz"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMismatch",
+      "InvalidSignature Verification_SignatureMismatch"
+    ]
+  },
+  {
+    "id": "keys:ocmf/2000-attempts",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "999-documents.ocmf",
+        "path": "corpus/keys/files/999-documents.ocmf"
+      },
+      {
+        "name": "x_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "other_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf/2002-attempts-other-name",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "1000-documents.ocmf",
+        "path": "corpus/keys/files/1000-documents.ocmf"
+      },
+      {
+        "name": "x_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "other_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf/2002-attempts-same-name",
+    "files": [
+      {
+        "name": "a.ocmf",
+        "path": "corpus/keys/files/a.ocmf"
+      },
+      {
+        "name": "1000-documents.ocmf",
+        "path": "corpus/keys/files/1000-documents.ocmf"
+      },
+      {
+        "name": "x_publicKey.txt",
+        "path": "corpus/keys/files/d.key"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-usable",
+    "files": [
+      {
+        "name": "key-ecdsa-usable.chargy",
+        "path": "corpus/keys/files/key-ecdsa-usable.chargy"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-wrong-length",
+    "files": [
+      {
+        "name": "key-ecdsa-wrong-length.chargy",
+        "path": "corpus/keys/files/key-ecdsa-wrong-length.chargy"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-no-hex",
+    "files": [
+      {
+        "name": "key-ecdsa-no-hex.chargy",
+        "path": "corpus/keys/files/key-ecdsa-no-hex.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-no-base64",
+    "files": [
+      {
+        "name": "key-ecdsa-no-base64.chargy",
+        "path": "corpus/keys/files/key-ecdsa-no-base64.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-no-encoding",
+    "files": [
+      {
+        "name": "key-ecdsa-no-encoding.chargy",
+        "path": "corpus/keys/files/key-ecdsa-no-encoding.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ecdsa-empty",
+    "files": [
+      {
+        "name": "key-ecdsa-empty.chargy",
+        "path": "corpus/keys/files/key-ecdsa-empty.chargy"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-usable",
+    "files": [
+      {
+        "name": "key-ed25519-usable.chargy",
+        "path": "corpus/keys/files/key-ed25519-usable.chargy"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-wrong-length",
+    "files": [
+      {
+        "name": "key-ed25519-wrong-length.chargy",
+        "path": "corpus/keys/files/key-ed25519-wrong-length.chargy"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-no-hex",
+    "files": [
+      {
+        "name": "key-ed25519-no-hex.chargy",
+        "path": "corpus/keys/files/key-ed25519-no-hex.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-no-base64",
+    "files": [
+      {
+        "name": "key-ed25519-no-base64.chargy",
+        "path": "corpus/keys/files/key-ed25519-no-base64.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-no-encoding",
+    "files": [
+      {
+        "name": "key-ed25519-no-encoding.chargy",
+        "path": "corpus/keys/files/key-ed25519-no-encoding.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed25519-empty",
+    "files": [
+      {
+        "name": "key-ed25519-empty.chargy",
+        "path": "corpus/keys/files/key-ed25519-empty.chargy"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-usable",
+    "files": [
+      {
+        "name": "key-ed448-usable.chargy",
+        "path": "corpus/keys/files/key-ed448-usable.chargy"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-wrong-length",
+    "files": [
+      {
+        "name": "key-ed448-wrong-length.chargy",
+        "path": "corpus/keys/files/key-ed448-wrong-length.chargy"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-no-hex",
+    "files": [
+      {
+        "name": "key-ed448-no-hex.chargy",
+        "path": "corpus/keys/files/key-ed448-no-hex.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-no-base64",
+    "files": [
+      {
+        "name": "key-ed448-no-base64.chargy",
+        "path": "corpus/keys/files/key-ed448-no-base64.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-no-encoding",
+    "files": [
+      {
+        "name": "key-ed448-no-encoding.chargy",
+        "path": "corpus/keys/files/key-ed448-no-encoding.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ed448-empty",
+    "files": [
+      {
+        "name": "key-ed448-empty.chargy",
+        "path": "corpus/keys/files/key-ed448-empty.chargy"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-usable",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-usable.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-usable.chargy"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-wrong-length",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-wrong-length.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-wrong-length.chargy"
+      }
+    ],
+    "sessions": [
+      "InvalidPublicKey Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-no-hex",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-no-hex.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-no-hex.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-no-base64",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-no-base64.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-no-base64.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-no-encoding",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-no-encoding.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-no-encoding.chargy"
+      }
+    ],
+    "sessions": [
+      "UnknownPublicKeyFormat Verification_PublicKeyDecodingFailed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-key/ml-dsa-44-empty",
+    "files": [
+      {
+        "name": "key-ml-dsa-44-empty.chargy",
+        "path": "corpus/keys/files/key-ml-dsa-44-empty.chargy"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-algorithm-no-der",
+    "files": [
+      {
+        "name": "signature-unknown-algorithm-no-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-algorithm-no-der.ocmf"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-algorithm-no-der-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-algorithm-no-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-algorithm-no-der.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-algorithm-der",
+    "files": [
+      {
+        "name": "signature-unknown-algorithm-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-algorithm-der.ocmf"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-algorithm-der-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-algorithm-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-algorithm-der.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-no-der",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-no-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-no-der.ocmf"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-no-der-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-no-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-no-der.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-der",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-der.ocmf"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-der-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-der.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-der.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-eddsa",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-eddsa.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-eddsa.ocmf"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-eddsa-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-eddsa.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-eddsa.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "UnknownSignatureFormat Verification_UnknownSignatureFormat"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-composite",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-composite.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-composite.ocmf"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/unknown-encoding-composite-with-its-key",
+    "files": [
+      {
+        "name": "signature-unknown-encoding-composite.ocmf",
+        "path": "corpus/keys/files/signature-unknown-encoding-composite.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/no-der",
+    "files": [
+      {
+        "name": "signature-no-der.ocmf",
+        "path": "corpus/keys/files/signature-no-der.ocmf"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-signature/no-der-with-its-key",
+    "files": [
+      {
+        "name": "signature-no-der.ocmf",
+        "path": "corpus/keys/files/signature-no-der.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-capital-letters",
+    "files": [
+      {
+        "name": "notation-a-hex-capital-letters.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-capital-letters.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-empty-encoding",
+    "files": [
+      {
+        "name": "notation-a-hex-empty-encoding.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-empty-encoding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-white-space-around",
+    "files": [
+      {
+        "name": "notation-a-hex-white-space-around.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-white-space-around.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64",
+    "files": [
+      {
+        "name": "notation-a-base64.ocmf",
+        "path": "corpus/keys/files/notation-a-base64.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-white-space-around",
+    "files": [
+      {
+        "name": "notation-a-base64-white-space-around.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-white-space-around.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-several-lines",
+    "files": [
+      {
+        "name": "notation-a-base64-several-lines.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-several-lines.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-letters-behind",
+    "files": [
+      {
+        "name": "notation-a-hex-letters-behind.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-letters-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-digit-behind",
+    "files": [
+      {
+        "name": "notation-a-hex-digit-behind.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-digit-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-space-within",
+    "files": [
+      {
+        "name": "notation-a-hex-space-within.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-space-within.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-prefix",
+    "files": [
+      {
+        "name": "notation-a-hex-prefix.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-prefix.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-hex-no-break-space-behind",
+    "files": [
+      {
+        "name": "notation-a-hex-no-break-space-behind.ocmf",
+        "path": "corpus/keys/files/notation-a-hex-no-break-space-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-without-encoding",
+    "files": [
+      {
+        "name": "notation-a-base64-without-encoding.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-without-encoding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-character-within",
+    "files": [
+      {
+        "name": "notation-a-base64-character-within.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-character-within.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-characters-behind",
+    "files": [
+      {
+        "name": "notation-a-base64-characters-behind.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-characters-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-wrong-padding",
+    "files": [
+      {
+        "name": "notation-a-base64-wrong-padding.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-wrong-padding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-base64-url-alphabet",
+    "files": [
+      {
+        "name": "notation-a-base64-url-alphabet.ocmf",
+        "path": "corpus/keys/files/notation-a-base64-url-alphabet.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-list-of-bytes",
+    "files": [
+      {
+        "name": "notation-a-list-of-bytes.ocmf",
+        "path": "corpus/keys/files/notation-a-list-of-bytes.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-list-of-bytes-base64",
+    "files": [
+      {
+        "name": "notation-a-list-of-bytes-base64.ocmf",
+        "path": "corpus/keys/files/notation-a-list-of-bytes-base64.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-number",
+    "files": [
+      {
+        "name": "notation-a-number.ocmf",
+        "path": "corpus/keys/files/notation-a-number.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-object",
+    "files": [
+      {
+        "name": "notation-a-object.ocmf",
+        "path": "corpus/keys/files/notation-a-object.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-null",
+    "files": [
+      {
+        "name": "notation-a-null.ocmf",
+        "path": "corpus/keys/files/notation-a-null.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-empty",
+    "files": [
+      {
+        "name": "notation-a-empty.ocmf",
+        "path": "corpus/keys/files/notation-a-empty.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/a-only-white-space",
+    "files": [
+      {
+        "name": "notation-a-only-white-space.ocmf",
+        "path": "corpus/keys/files/notation-a-only-white-space.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-capital-letters",
+    "files": [
+      {
+        "name": "notation-c-hex-capital-letters.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-capital-letters.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-empty-encoding",
+    "files": [
+      {
+        "name": "notation-c-hex-empty-encoding.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-empty-encoding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-white-space-around",
+    "files": [
+      {
+        "name": "notation-c-hex-white-space-around.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-white-space-around.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64",
+    "files": [
+      {
+        "name": "notation-c-base64.ocmf",
+        "path": "corpus/keys/files/notation-c-base64.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-white-space-around",
+    "files": [
+      {
+        "name": "notation-c-base64-white-space-around.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-white-space-around.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-several-lines",
+    "files": [
+      {
+        "name": "notation-c-base64-several-lines.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-several-lines.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-letters-behind",
+    "files": [
+      {
+        "name": "notation-c-hex-letters-behind.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-letters-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-digit-behind",
+    "files": [
+      {
+        "name": "notation-c-hex-digit-behind.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-digit-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-space-within",
+    "files": [
+      {
+        "name": "notation-c-hex-space-within.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-space-within.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-prefix",
+    "files": [
+      {
+        "name": "notation-c-hex-prefix.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-prefix.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-hex-no-break-space-behind",
+    "files": [
+      {
+        "name": "notation-c-hex-no-break-space-behind.ocmf",
+        "path": "corpus/keys/files/notation-c-hex-no-break-space-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-without-encoding",
+    "files": [
+      {
+        "name": "notation-c-base64-without-encoding.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-without-encoding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-character-within",
+    "files": [
+      {
+        "name": "notation-c-base64-character-within.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-character-within.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-characters-behind",
+    "files": [
+      {
+        "name": "notation-c-base64-characters-behind.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-characters-behind.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-wrong-padding",
+    "files": [
+      {
+        "name": "notation-c-base64-wrong-padding.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-wrong-padding.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-base64-url-alphabet",
+    "files": [
+      {
+        "name": "notation-c-base64-url-alphabet.ocmf",
+        "path": "corpus/keys/files/notation-c-base64-url-alphabet.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-list-of-bytes",
+    "files": [
+      {
+        "name": "notation-c-list-of-bytes.ocmf",
+        "path": "corpus/keys/files/notation-c-list-of-bytes.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-list-of-bytes-base64",
+    "files": [
+      {
+        "name": "notation-c-list-of-bytes-base64.ocmf",
+        "path": "corpus/keys/files/notation-c-list-of-bytes-base64.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-number",
+    "files": [
+      {
+        "name": "notation-c-number.ocmf",
+        "path": "corpus/keys/files/notation-c-number.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-object",
+    "files": [
+      {
+        "name": "notation-c-object.ocmf",
+        "path": "corpus/keys/files/notation-c-object.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-null",
+    "files": [
+      {
+        "name": "notation-c-null.ocmf",
+        "path": "corpus/keys/files/notation-c-null.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-empty",
+    "files": [
+      {
+        "name": "notation-c-empty.ocmf",
+        "path": "corpus/keys/files/notation-c-empty.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:ocmf-notation/c-only-white-space",
+    "files": [
+      {
+        "name": "notation-c-only-white-space.ocmf",
+        "path": "corpus/keys/files/notation-c-only-white-space.ocmf"
+      },
+      {
+        "name": "publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_SignatureMalformed"
+    ]
+  },
+  {
+    "id": "keys:pcdf/foreign-key",
+    "files": [
+      {
+        "name": "a.pcdf",
+        "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:pcdf/own-key",
+    "files": [
+      {
+        "name": "a.pcdf",
+        "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/pcdf.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:pcdf/foreign-key-with-its-name",
+    "files": [
+      {
+        "name": "a.pcdf",
+        "path": "libs/ChargyCore.TS/tests/fixtures/PCDF/pcdf-valid-session-01.pcdf"
+      },
+      {
+        "name": "a_publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": []
+  },
+  {
+    "id": "keys:chargepoint/key",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "key.pem",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/foreign-keys-first",
+    "files": [
+      {
+        "name": "0024b10000027b29_1-publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "c_publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      },
+      {
+        "name": "key.pem",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+      },
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/foreign-keys-last",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "key.pem",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+      },
+      {
+        "name": "0024b10000027b29_1-publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      },
+      {
+        "name": "b_publicKey.txt",
+        "path": "corpus/keys/files/b.key"
+      },
+      {
+        "name": "c_publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/foreign-key-only",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "0024b10000027b29_1-publicKey.txt",
+        "path": "corpus/keys/files/a.key"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature Verification_NoSuppliedKeyFits"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/broken-key-first",
+    "files": [
+      {
+        "name": "broken.chargy",
+        "path": "corpus/keys/files/chargepoint-no-point.key.chargy"
+      },
+      {
+        "name": "key.pem",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1-publicKey.pem"
+      },
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/broken-key-only",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "broken.chargy",
+        "path": "corpus/keys/files/chargepoint-no-point.key.chargy"
+      }
+    ],
+    "sessions": [
+      "InvalidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/this-evse",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "key.chargy",
+        "path": "corpus/keys/files/chargepoint-this-evse.key.chargy"
+      }
+    ],
+    "sessions": [
+      "ValidSignature"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/other-evse",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "key.chargy",
+        "path": "corpus/keys/files/chargepoint-other-evse.key.chargy"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  },
+  {
+    "id": "keys:chargepoint/other-algorithm",
+    "files": [
+      {
+        "name": "payload.tar.bz2",
+        "path": "libs/ChargyCore.TS/tests/fixtures/ChargePoint/Testdata-secp256r1/1/compressed/0024b10000027b29_1_121708795_payload.FLAT_SESSION.tar.bz2"
+      },
+      {
+        "name": "c_publicKey.txt",
+        "path": "corpus/keys/files/c.key"
+      }
+    ],
+    "sessions": [
+      "PublicKeyNotFound"
+    ]
+  }
+]
